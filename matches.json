@@ -266,7 +266,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2825/image",
         "team1Title": "Málaga CF",
         "team2Title": "Athletic Club",
-        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/um0kkq6pea/out/v1/49c2ad5a13d14c4a895fb77f23f93fcb/cenc.mpd|drmScheme=clearkey&drmLicense=c977d5dc5dd558690680f51ed66d948d:b8f0d19112c33479b9cfc6382beba457",
+        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/um0kkq6pea/out/v1/49c2ad5a13d14c4a895fb77f23f93fcb/cenc.mpd|drmScheme=clearkey&drmLicense=c977d5dc5dd558690680f51ed66d948d:b8f0d19112c33479b9cfc6382beba457,) LOW SERVER,,http://193.47.62.41/hls/KKKKAA.m3u8",
         "isHot": true
     },
     {
@@ -276,7 +276,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2972/image",
         "team1Title": "Excelsior",
         "team2Title": "SC Telstar",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "LOW SERVER,,http://193.47.62.41/hls/KKKKAAAAQQQ.m3u8",
         "isHot": true
     },
     {
@@ -286,7 +286,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3011/image",
         "team1Title": "Moreirense",
         "team2Title": "Santa Clara",
-        "streamLink": "",
+        "streamLink": "LOW SERVER,,http://193.47.62.41/hls/KKKKAAAA.m3u8",
         "isHot": true
     },
     {
@@ -296,7 +296,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3036/image",
         "team1Title": "FC Arouca",
         "team2Title": "Rio Ave",
-        "streamLink": "",
+        "streamLink": "LOW SERVER,,http://193.47.62.41/hls/KKKKAAA.m3u8",
         "isHot": true
     },
     {
