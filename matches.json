@@ -127,7 +127,7 @@
         "team1Title": "Frosinone",
         "team2Title": "Parma",
         "streamLink": "SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Indian Super League",
@@ -137,7 +137,7 @@
         "team1Title": "Chennaiyin FC",
         "team2Title": "Mumbai City FC",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Saudi Pro League",
