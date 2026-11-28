@@ -1,45 +1,5 @@
 [
     {
-        "eventTitle": "SNOOKER | UK Championship",
-        "matchTime": "2026-11-29 01:00:00",
-        "team1Logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "team2Logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "team1Title": "SNOOKER",
-        "team2Title": "SNOOKER",
-        "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) EUROSPORT EN - AQ,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kbjpsludyv/out/v1/a2cf27ad758a47449c083e3166f1c3a5/cenc.mpd|drmScheme=clearkey&drmLicense=9ada9d51e521ee51230960ef875b6f42:a8d895925ccabb044a2c9fa636a764f3,) EUROSPORT CZ - AQ,,https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) EUROSPORT RU - AQ,,https://spovt.ru/bpk-tv/000002478/tve/index.m3u8,) SD STREAM,,http://193.47.62.41/hls/SASASAAQQ.m3u8,) SD STREAM,,http://193.47.62.41/hls/SASASAAQ.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "DARTS | Player Championship FINAL",
-        "matchTime": "2026-11-29 01:00:00",
-        "team1Logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "team2Logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "team1Title": "Darts",
-        "team2Title": "Darts",
-        "streamLink": "SD STREAM,,http://193.47.62.55/hls/TFFF.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BOXING | GLORY RIVALS",
-        "matchTime": "2026-11-29 01:00:00",
-        "team1Logo": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
-        "team2Logo": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
-        "team1Title": "Ozcan",
-        "team2Title": "Afakir",
-        "streamLink": "GLORY,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/7hggjh4lik/out/v1/59001e970ee042d3808eca86ca255310/cenc.mpd|drmScheme=clearkey&drmLicense=1647b6ecdbd39db5ad18bbbb2287814e:2c18fd2e15cb13c931600e378ab17aa2",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | 2. Bundesliga",
-        "matchTime": "2026-11-29 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2581/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2541/image",
-        "team1Title": "VfL Osnabrück",
-        "team2Title": "Hannover 96",
-        "streamLink": "SKY BUNDESLIGA - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd|drmScheme=clearkey&drmLicense=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966,) LOW SERVER,,http://193.47.62.50/hls/F888AAAQQQQaa.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Serie A",
         "matchTime": "2026-11-29 01:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2697/image",
@@ -136,7 +96,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3437/image",
         "team1Title": "Washington Wizards",
         "team2Title": "Orlando Magic",
-        "streamLink": "Sky Top Event- AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+        "streamLink": "Sky Top Event- AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61323\\/load-playlist,) FHD STREAM,,https://www.rtmpcdn.com/live/381d9e69-dfab-4c0e-9ef4-ce5ed5735e28.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61322/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61322/simplefuturetower92/caxi,) SD STREAM,,http://193.47.62.50/hls/vrvrvr.m3u8",
         "isHot": true
     },
     {
@@ -146,7 +106,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3436/image",
         "team1Title": "Charlotte Hornets",
         "team2Title": "Brooklyn Nets",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61329\\/load-playlist,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61327/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61327/simplefuturetower92/caxi",
         "isHot": true
     },
     {
@@ -156,7 +116,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3694/image",
         "team1Title": "Florida Panthers",
         "team2Title": "Tampa Bay Lightning",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "SM IPTV Live,,Ok,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61328/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61328/simplefuturetower92/caxi",
         "isHot": true
     },
     {
@@ -167,7 +127,7 @@
         "team1Title": "FC Cincinnati",
         "team2Title": "Nashville SC",
         "streamLink": "SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
@@ -1387,6 +1347,36 @@
         "team1Title": "KABAYEL",
         "team2Title": "HYSA",
         "streamLink": "DAZN HD Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61247\\/load-playlist,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61248/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61248/simplefuturetower92/caxi,) SD STREAM,,http://193.47.62.55/hls/KIKIKIAA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SNOOKER | UK Championship",
+        "matchTime": "2026-11-29 01:00:00",
+        "team1Logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "team2Logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "team1Title": "SNOOKER",
+        "team2Title": "SNOOKER",
+        "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) EUROSPORT EN - AQ,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kbjpsludyv/out/v1/a2cf27ad758a47449c083e3166f1c3a5/cenc.mpd|drmScheme=clearkey&drmLicense=9ada9d51e521ee51230960ef875b6f42:a8d895925ccabb044a2c9fa636a764f3,) EUROSPORT CZ - AQ,,https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) EUROSPORT RU - AQ,,https://spovt.ru/bpk-tv/000002478/tve/index.m3u8,) SD STREAM,,http://193.47.62.41/hls/SASASAAQQ.m3u8,) SD STREAM,,http://193.47.62.41/hls/SASASAAQ.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "DARTS | Player Championship FINAL",
+        "matchTime": "2026-11-29 01:00:00",
+        "team1Logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "team2Logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "team1Title": "Darts",
+        "team2Title": "Darts",
+        "streamLink": "SD STREAM,,http://193.47.62.55/hls/TFFF.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BOXING | GLORY RIVALS",
+        "matchTime": "2026-11-29 01:00:00",
+        "team1Logo": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
+        "team2Logo": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
+        "team1Title": "Ozcan",
+        "team2Title": "Afakir",
+        "streamLink": "GLORY,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/7hggjh4lik/out/v1/59001e970ee042d3808eca86ca255310/cenc.mpd|drmScheme=clearkey&drmLicense=1647b6ecdbd39db5ad18bbbb2287814e:2c18fd2e15cb13c931600e378ab17aa2",
         "isHot": false
     }
 ]
