@@ -56,27 +56,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/21825/image",
         "team1Title": "Houston Dynamo",
         "team2Title": "San Jose Earthquakes",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "SM IPTV Live,,Ok,) SD STREAM,,http://193.47.62.50/hls/F888AAAQQQQ.m3u8",
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Serie A",
-        "matchTime": "2026-11-29 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2697/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2713/image",
-        "team1Title": "Inter",
-        "team2Title": "Genoa",
-        "streamLink": "SM IPTV Live,,Ok",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Ligue 1",
-        "matchTime": "2026-11-29 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1661/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1652/image",
-        "team1Title": "OGC Nice",
-        "team2Title": "Troyes",
-        "streamLink": "SM IPTV Live,,Ok",
+        "eventTitle": "FOOTBALL | 2. Bundesliga",
+        "matchTime": "2026-11-29 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2581/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2541/image",
+        "team1Title": "VfL Osnabrück",
+        "team2Title": "Hannover 96",
+        "streamLink": "SKY BUNDESLIGA - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd|drmScheme=clearkey&drmLicense=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966,) LOW SERVER,,http://193.47.62.50/hls/F888AAAQQQQaa.m3u8",
         "isHot": true
     },
     {
@@ -86,7 +76,27 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1656/image",
         "team1Title": "Paris Saint-Germain",
         "team2Title": "Lorient",
-        "streamLink": "beIN SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
+        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iosa11slym/out/v1/997204310ad147b0b6ff82b271fb9973/cenc.mpd|drmScheme=clearkey&drmLicense=89956aaf15db3d850c990ebb7ad3753b:b17f2dd553d1a0001eb2062d3e89723a,) beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zalscfkmgz/out/v1/d201b484a6c2462f93f0657d0830da86/cenc.mpd|drmScheme=clearkey&drmLicense=49e47fc5f1dd849c1ff3b13478f997b3:08d1b66dc74815a6cf2fd9e352683571,) beIN SPORTS ES - AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) LOW SERVER,,http://193.47.62.50/hls/giiiaa.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-11-29 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2697/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2713/image",
+        "team1Title": "Inter",
+        "team2Title": "Genoa",
+        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vjgblhqg4e/out/v1/73111f2c71d64ee49763a5b2fe0f548c/cenc.mpd|drmScheme=clearkey&drmLicense=a956e7d36e105545ad105a84e504b17a:1ae82a08a3682865e58b866966ff6e29,) PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vxphftcacq/out/v1/e7d40316d6e94da3bccd41feb8221579/cenc.mpd|drmScheme=clearkey&drmLicense=d9b908ea4f0da6f8d9161c79de082390:3850d01fc645ce710cda957d77236f67,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7,) PEACOCK ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eph7jzwpo0/out/v1/9373f6abfd094e92a5e11be76a6fac71/cenc.mpd|drmScheme=clearkey&drmLicense=923313b1f03837058ef434711fbcd754:32897814daac427f2257d82e957c2f29,) DAZN ITALIA - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csoafsmhaj/out/v1/5871a11b7dc04e48851c91b007c4cca0/cenc.mpd|drmScheme=clearkey&drmLicense=8ff4d4ddc6d2c83fc6f752d9dd905304:5f4feb36b57833d758c87d6e420ab6e4,) beIN ENGLISH - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) FUBO SPORTS HD,,https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|drmScheme=clearkey&drmLicense=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1,) SPORT 1 CZ - AQ,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61294\\/load-playlist-multi,) LOW SERVER,,http://193.47.62.50/hls/giiiaaqqq.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Ligue 1",
+        "matchTime": "2026-11-29 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1661/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1652/image",
+        "team1Title": "OGC Nice",
+        "team2Title": "Troyes",
+        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ab3qv8lw6t/out/v1/4f0c9a2e5a9649149cc1809592f23ef9/cenc.mpd|drmScheme=clearkey&drmLicense=835dc8c596af09a4eb181bc8644eef43:22825b882bb213fce28990e47760cdeb,) LOW SERVER,,http://193.47.62.50/hls/giiia.m3u8",
         "isHot": true
     },
     {
@@ -96,7 +106,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1643/image",
         "team1Title": "Le Mans",
         "team2Title": "LOSC Lille",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u3sitiwrdh/out/v1/1a8b58d863a4491c840558e369c7f9ad/cenc.mpd|drmScheme=clearkey&drmLicense=b8278f54637512093cbf0e5173098006:7cec3d5c9813fdc82ae1f965e11801e5,) beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/widvcbyhyu/out/v1/f2b6e6971f8842418e19cba76875c208/cenc.mpd|drmScheme=clearkey&drmLicense=6fb0ddc7e384e78dea1868457c21fc7d:88f26e97ed7f41070644f8519fd4d2ae,) LOW SERVER,,http://193.47.62.50/hls/giii.m3u8",
         "isHot": true
     },
     {
@@ -106,7 +116,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1659/image",
         "team1Title": "Le Havre",
         "team2Title": "RC Strasbourg",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r8y7vvoval/out/v1/771eb68ad6ae4be98197193dba86ad6f/cenc.mpd|drmScheme=clearkey&drmLicense=52f8b206bf5fb5c7cfb8684b598aaaf4:a6bd77f2a7ef47d7484ca01c1d99c334,) beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ppucta932p/out/v1/e91cb5403bad44fe8826aaea007c652e/cenc.mpd|drmScheme=clearkey&drmLicense=4b17f5cd91d6b9dde66cf11dac2c7805:ffc6dd5e62c688c5f8e131649df94a2d,) SD STREAM,,http://193.47.62.50/hls/F888AAAQQQQaaa.m3u8",
         "isHot": true
     },
     {
@@ -116,7 +126,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2885/image",
         "team1Title": "Real Madrid",
         "team2Title": "Deportivo Alavés",
-        "streamLink": "TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) beIN ENGLISH - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca,) D SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) CAZETV - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|drmScheme=clearkey&drmLicense=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4",
+        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ygfug1shxj/out/v1/93ba7474ae0244039bec850154d4b244/cenc.mpd|drmScheme=clearkey&drmLicense=f77dc77e68829af856efb7e25bca045e:8dd9b4428e1e659b059133f9fe33c568,) TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) beIN ENGLISH - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca,) D SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) CAZETV - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|drmScheme=clearkey&drmLicense=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4,) FANCODE HD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd|drmScheme=clearkey&drmLicense=286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f,) ESPN DEPORTES HD,,https://chatgpt.hereisman.net/playlist/61298/load-playlist-multi?,) BeIN Arabic HD,,https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8,) SM IPTV HD,,https://www.rtmpcdn.com/live/migu5.m3u8,) BeIN Arabic SD,,https://ylp.akhbarnewscdn.store/cdn/master.m3u8,) LOW SERVER,,http://193.47.62.44/hls/FNNN.m3u8",
         "isHot": true
     },
     {
@@ -130,6 +140,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-11-29 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2831/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/24360/image",
+        "team1Title": "Real Valladolid",
+        "team2Title": "Real Sociedad B",
+        "streamLink": "LaLiga Hypermotion,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Liga Portugal Betclic",
         "matchTime": "2026-11-29 02:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3009/image",
@@ -137,7 +157,7 @@
         "team1Title": "Vitória SC",
         "team2Title": "CF Estrela Amadora",
         "streamLink": "SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -1097,86 +1117,6 @@
         "team1Title": "England",
         "team2Title": "New Zealand",
         "streamLink": "STARZPLAY RUGBY AQ,,https://hoast-plm.shop/playztv/links.php?id=starzrugby.mpd|drmScheme=clearkey&drmLicense=8828eee88101104595dfcfc9a7962afc:446853911ec94183d3a4a673192afd21,) SD STREAM,,http://193.47.62.44/hls/R777AAAAAA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-11-28 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/32/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/40/image",
-        "team1Title": "Ipswich Town",
-        "team2Title": "Aston Villa",
-        "streamLink": "FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jn2ofkx3at/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd|drmScheme=clearkey&drmLicense=ea52c5a01f5735dc8b82f6b6acae8583:73a08638449831101e9f36e009a33615,) SKY SPORTS PL - AQ,,https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https,) USA NETWORK HD,,https://chatgpt.hereisman.net/playlist/61269/load-playlist-multi?,) HD SERVER,,https://www.rtmpcdn.com/live/5a9cda05-3611-4759-b0d1-70ccde703dc3.m3u8,) LOW SERVER,,http://193.47.62.59/hls/D3333.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga 2",
-        "matchTime": "2026-11-28 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2839/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2854/image",
-        "team1Title": "Eibar",
-        "team2Title": "Burgos Club de Fútbol",
-        "streamLink": "LaLiga Hypermotion,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4251118_english_hls_b52a318e9f33808_1ta-di_h264/index.m3u8,) SD STREAM,,http://193.47.62.50/hls/FVFVFVAA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-11-28 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34469/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/56021/image",
-        "team1Title": "Al-Ahli",
-        "team2Title": "Al-Taawoun",
-        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nu9lmcfehr/out/v1/a64019ce0dec406a8cb5887d9cf4c656/cenc.mpd|drmScheme=clearkey&drmLicense=fa97cd41f480c64d263549038b855fd2:bd9ab8735a2ac117c4f77d9862510d8c,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4250973_english_hls_357cacc57522237_1ta-di_h264/index.m3u8,) LOW SERVER,,http://193.47.62.50/hls/FVFVFVAAAA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | MLS",
-        "matchTime": "2026-11-28 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/404108/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2505/image",
-        "team1Title": "Charlotte FC",
-        "team2Title": "Chicago Fire",
-        "streamLink": "SD STREAM,,http://193.47.62.50/hls/FVFVFVA.m3u8,) SD STREAM,,https://www.rtmpcdn.com/live/6bb289ec-5111-4049-8994-590f323f1825.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-11-28 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2677/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2674/image",
-        "team1Title": "VfB Stuttgart",
-        "team2Title": "Eintracht Frankfurt",
-        "streamLink": "SKY BUNDESLIGA - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd|drmScheme=clearkey&drmLicense=28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8,) Sky Top Event- AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61270\\/load-playlist-multi,) HD SERVER,,https://pl.playlist6.space/playlist/61270/simplefuturetower92/caxi,) SD STREAM,,http://193.47.62.50/hls/FVFVFVAAAAQQQ.m3u8,) SD STREAM,,https://www.rtmpcdn.com/live/39ffee4f-8788-4d4d-8b25-0f93654418bc.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga",
-        "matchTime": "2026-11-28 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2846/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2836/image",
-        "team1Title": "Elche",
-        "team2Title": "Atlético Madrid",
-        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fj6jbnbap5/out/v1/50e273cb673144cead55dc926a6a1626/cenc.mpd|drmScheme=clearkey&drmLicense=2c7b5426bb1b2d35b84d652350fb9657:d66f5bf62b19bb7d3a3cb2eda943283c,) beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) PREMIER SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8,) ESPN DEPORTES HD,,https://chatgpt.hereisman.net/playlist/61271/load-playlist-multi?,) HD SERVER,,https://pl.playlist6.space/playlist/61271/simplefuturetower92/caxi,) SD STREAM,,http://193.47.62.50/hls/FVFVFVAAAAQQQQ.m3u8,) SD STREAM,,https://www.rtmpcdn.com/live/86b34f09-f23d-44fd-8bcd-de8778ca1703.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Scottish Premiership",
-        "matchTime": "2026-11-28 23:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2346/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2354/image",
-        "team1Title": "Motherwell",
-        "team2Title": "Hibernian",
-        "streamLink": "PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) SPORTDIGITAL FUSSBALL 2 AQ,,https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8,) SD STREAM,,http://193.47.62.41/hls/HTTTT.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
-        "matchTime": "2026-11-28 23:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2952/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2979/image",
-        "team1Title": "PSV Eindhoven",
-        "team2Title": "Go Ahead Eagles",
-        "streamLink": "SPORTDIGITAL FUSSBALL - AQ,,https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
         "isHot": false
     }
 ]
