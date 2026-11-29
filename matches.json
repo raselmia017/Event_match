@@ -1,25 +1,5 @@
 [
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-11-29 05:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3430/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3436/image",
-        "team1Title": "Charlotte Hornets",
-        "team2Title": "Brooklyn Nets",
-        "streamLink": "SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61329\\/load-playlist,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61327/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61327/simplefuturetower92/caxi",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-11-29 05:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3687/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3694/image",
-        "team1Title": "Florida Panthers",
-        "team2Title": "Tampa Bay Lightning",
-        "streamLink": "SM IPTV Live,,Ok,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61328/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61328/simplefuturetower92/caxi",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | MLS",
         "matchTime": "2026-11-29 05:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/215167/image",
@@ -237,7 +217,7 @@
         "team1Title": "Portland Timbers",
         "team2Title": "FC Dallas",
         "streamLink": "TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "CRICKET | Women's Big Bash League",
@@ -1377,6 +1357,26 @@
         "team1Title": "Washington Wizards",
         "team2Title": "Orlando Magic",
         "streamLink": "Sky Top Event- AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61323\\/load-playlist,) FHD STREAM,,https://www.rtmpcdn.com/live/381d9e69-dfab-4c0e-9ef4-ce5ed5735e28.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61322/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61322/simplefuturetower92/caxi,) SD STREAM,,http://193.47.62.50/hls/vrvrvr.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-11-29 05:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3430/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3436/image",
+        "team1Title": "Charlotte Hornets",
+        "team2Title": "Brooklyn Nets",
+        "streamLink": "SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61329\\/load-playlist,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61327/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61327/simplefuturetower92/caxi",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-11-29 05:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3687/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3694/image",
+        "team1Title": "Florida Panthers",
+        "team2Title": "Tampa Bay Lightning",
+        "streamLink": "SM IPTV Live,,Ok,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61328/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61328/simplefuturetower92/caxi",
         "isHot": false
     }
 ]
