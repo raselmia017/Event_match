@@ -140,26 +140,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-11-30 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34643/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34602/image",
-        "team1Title": "Dayton Flyers",
-        "team2Title": "Memphis Tigers",
-        "streamLink": "SERVER+ HD,,https://chatgpt.hereisman.net/playlist/61426/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Europe",
-        "matchTime": "2026-11-30 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6139/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6129/image",
-        "team1Title": "Serbia",
-        "team2Title": "Italy",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61427/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Eliteserien",
         "matchTime": "2026-11-30 00:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/1164/image",
@@ -170,16 +150,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-11-30 00:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2681/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2673/image",
-        "team1Title": "Bayer 04 Leverkusen",
-        "team2Title": "Borussia Dortmund",
-        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3nnv0tmpor/out/v1/7cd4846c6a8d46199dca89653838853a/cenc.mpd|drmScheme=clearkey&drmLicense=f7ea4cb797113dba3e664e5be1a2c179:ed96de11b35d2bae6e50eca90f2dcc2c,) SporTV BR FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b,) DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bdeeqle04m/out/v1/551fa55f119a4612954b3e93b5befee3/cenc.mpd|drmScheme=clearkey&drmLicense=208ca4b35b82a1d591fb58630398a478:55112aab795d74916283fa882970738e,) SERVER+ HD,,https://chatgpt.hereisman.net/playlist/61436/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3nnv0tmpor/out/v1/7cd4846c6a8d46199dca89653838853a/cenc.mpd|drmScheme=clearkey&drmLicense=f7ea4cb797113dba3e664e5be1a2c179:ed96de11b35d2bae6e50eca90f2dcc2c,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bdeeqle04m/out/v1/551fa55f119a4612954b3e93b5befee3/cenc.mpd|drmScheme=clearkey&drmLicense=208ca4b35b82a1d591fb58630398a478:55112aab795d74916283fa882970738e,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61436\\/load-playlist-multi,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61436/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61436/simplefuturetower92/caxi",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
         "matchTime": "2026-11-30 00:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/86760/image",
@@ -187,6 +157,16 @@
         "team1Title": "UIC Flames",
         "team2Title": "Canisius Golden Griffins",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61437/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-11-30 00:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2681/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2673/image",
+        "team1Title": "Bayer 04 Leverkusen",
+        "team2Title": "Borussia Dortmund",
+        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3nnv0tmpor/out/v1/7cd4846c6a8d46199dca89653838853a/cenc.mpd|drmScheme=clearkey&drmLicense=f7ea4cb797113dba3e664e5be1a2c179:ed96de11b35d2bae6e50eca90f2dcc2c,) SporTV BR FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b,) DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bdeeqle04m/out/v1/551fa55f119a4612954b3e93b5befee3/cenc.mpd|drmScheme=clearkey&drmLicense=208ca4b35b82a1d591fb58630398a478:55112aab795d74916283fa882970738e,) SERVER+ HD,,https://chatgpt.hereisman.net/playlist/61436/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3nnv0tmpor/out/v1/7cd4846c6a8d46199dca89653838853a/cenc.mpd|drmScheme=clearkey&drmLicense=f7ea4cb797113dba3e664e5be1a2c179:ed96de11b35d2bae6e50eca90f2dcc2c,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bdeeqle04m/out/v1/551fa55f119a4612954b3e93b5befee3/cenc.mpd|drmScheme=clearkey&drmLicense=208ca4b35b82a1d591fb58630398a478:55112aab795d74916283fa882970738e,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61436\\/load-playlist-multi,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61436/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61436/simplefuturetower92/caxi",
         "isHot": true
     },
     {
@@ -557,7 +537,7 @@
         "team1Title": "Corinthians",
         "team2Title": "Grêmio",
         "streamLink": "SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "CRICKET | International",
@@ -567,7 +547,7 @@
         "team1Title": "New Zealand",
         "team2Title": "India",
         "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) PRIME HINDI FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwofc4xchl/out/v1/f2f030885f6849579314204d300aeab4/cenc.mpd|drmScheme=clearkey&drmLicense=acc1325a5ada1a650a409ad7b8e2bd1d:09beddbbcd157542c53bd38f2043d9aa,) WILLOW SPORTS FHD.,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd|drmScheme=clearkey&drmLicense=28fafa9deef54ae5492c4bacec4323e3:34ccd3400fc55f457c135d10d1fa2124,) PRIME ENGLISH FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ytedwlmfmu/out/v1/46d8f424c9fb434493a36fd0723c79cc/cenc.mpd|drmScheme=clearkey&drmLicense=8b0bfabddc868dc016c128cb56e73fb9:d6b586cdd03fc15d134bb412c2d0f8e3,) WILLOW ALT,,https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd|drmScheme=clearkey&drmLicense=28fafa9deef54ae5492c4bacec4323e3:34ccd3400fc55f457c135d10d1fa2124,) TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/qaqaqa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SONYLIV ENG - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b,) WILLOW S2 - AQ,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd|drmScheme=clearkey&drmLicense=28fafa9deef54ae5492c4bacec4323e3:34ccd3400fc55f457c135d10d1fa2124,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) SONYLIV HIN - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b,) SONYLIV TAM - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b,) SONYLIV TEL - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b,) SONYLIV KAN - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -577,7 +557,7 @@
         "team1Title": "Boston Bruins",
         "team2Title": "Vancouver Canucks",
         "streamLink": "PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) PREMIER SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -587,7 +567,7 @@
         "team1Title": "Utah Jazz",
         "team2Title": "Phoenix Suns",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
@@ -2047,6 +2027,26 @@
         "team1Title": "FC Rapid București",
         "team2Title": "FC Botoșani",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/QYYYA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-11-30 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34643/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34602/image",
+        "team1Title": "Dayton Flyers",
+        "team2Title": "Memphis Tigers",
+        "streamLink": "SERVER+ HD,,https://chatgpt.hereisman.net/playlist/61426/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Europe",
+        "matchTime": "2026-11-30 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6139/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6129/image",
+        "team1Title": "Serbia",
+        "team2Title": "Italy",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61427/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
