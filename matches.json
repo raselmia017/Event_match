@@ -86,7 +86,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187756/image",
         "team1Title": "Pakistan A",
         "team2Title": "Sri Lanka A",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3uxhuzodcn/out/v1/8f53b7480cd745f7ac57af55fe7d9e3a/cenc.mpd|drmScheme=clearkey&drmLicense=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906,) PRIME VIDEO FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovkadj973b/out/v1/76cef486047b4ff8a3320103c3915de9/cenc.mpd|drmScheme=clearkey&drmLicense=da2563c4ea4756ab2a5bf7b5597b6278:e2ca2eef1d99b032edf2353434752bab,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/3uxhuzodcn/out/v1/8f53b7480cd745f7ac57af55fe7d9e3a/cenc.mpd|drmScheme=clearkey&drmLicense=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906,) STARZPLAY FHD,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) SonyLiv HINDI SD,,http://c8.vfruitfairy.com/Hindi/index.m3u8,) SonyLiv ENG SD,,http://c8.vfruitfairy.com/ICCWomen1/index.m3u8,) WILLOW - AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd|drmScheme=clearkey&drmLicense=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906,) SONYLIV PPV AQ [Multi Audio],,https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ovkadj973b/out/v1/76cef486047b4ff8a3320103c3915de9/cenc.mpd|drmScheme=clearkey&drmLicense=da2563c4ea4756ab2a5bf7b5597b6278:e2ca2eef1d99b032edf2353434752bab,) WILLOW S2 - AQ,,https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd|drmScheme=clearkey&drmLicense=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906,) SONYLIV ENG - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b,) TAMASHA AQ,,https://cdn06khi-n.tamashaweb.com:8087/appcast/ACC-men-AC26-abr/playlist.m3u8,) PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8,) SONYLIV HIN - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b,) SONYLIV TAM - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b,) SONYLIV TEL - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b,) SONYLIV KAN - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
+        "streamLink": "PRIME MULTI AUDIO,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e0gmx4gkk2/out/v1/7d798042f4fb4f4cb72c5d7ffe5e2a33/cenc.mpd|drmScheme=clearkey&drmLicense=da2563c4ea4756ab2a5bf7b5597b6278:e2ca2eef1d99b032edf2353434752bab,) WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3uxhuzodcn/out/v1/8f53b7480cd745f7ac57af55fe7d9e3a/cenc.mpd|drmScheme=clearkey&drmLicense=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906,) PRIME VIDEO FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovkadj973b/out/v1/76cef486047b4ff8a3320103c3915de9/cenc.mpd|drmScheme=clearkey&drmLicense=da2563c4ea4756ab2a5bf7b5597b6278:e2ca2eef1d99b032edf2353434752bab,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/3uxhuzodcn/out/v1/8f53b7480cd745f7ac57af55fe7d9e3a/cenc.mpd|drmScheme=clearkey&drmLicense=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906,) STARZPLAY FHD,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) SonyLiv HINDI SD,,http://c8.vfruitfairy.com/Hindi/index.m3u8,) SonyLiv ENG SD,,http://c8.vfruitfairy.com/ICCWomen1/index.m3u8,) WILLOW - AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd|drmScheme=clearkey&drmLicense=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906,) SONYLIV PPV AQ [Multi Audio],,https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ovkadj973b/out/v1/76cef486047b4ff8a3320103c3915de9/cenc.mpd|drmScheme=clearkey&drmLicense=da2563c4ea4756ab2a5bf7b5597b6278:e2ca2eef1d99b032edf2353434752bab,) WILLOW S2 - AQ,,https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd|drmScheme=clearkey&drmLicense=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906,) SONYLIV ENG - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b,) TAMASHA AQ,,https://cdn06khi-n.tamashaweb.com:8087/appcast/ACC-men-AC26-abr/playlist.m3u8,) PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8,) SONYLIV HIN - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b,) SONYLIV TAM - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b,) SONYLIV TEL - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b,) SONYLIV KAN - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
         "isHot": true
     },
     {
@@ -96,7 +96,7 @@
         "team2Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
         "team1Title": "ILT20",
         "team2Title": "ILT20",
-        "streamLink": "WILLOW CRICBUZZ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fs86hqxpju/out/v1/acacc18cc18944ae823b5d1a177bee29/cenc.mpd|drmScheme=clearkey&drmLicense=8a3760700764c7ec2b666fe60d9e1afa:4a8304da04c679d8e7ce96d85c92fa8f,) TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fs86hqxpju/out/v1/acacc18cc18944ae823b5d1a177bee29/cenc.mpd|drmScheme=clearkey&drmLicense=8a3760700764c7ec2b666fe60d9e1afa:4a8304da04c679d8e7ce96d85c92fa8f,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8,) TNT1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) TNT3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835",
+        "streamLink": "WILLOW CRICBUZZ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xglb5v11g7/out/v1/4cb44758b0d9416687220af679b0f6b8/cenc.mpd|drmScheme=clearkey&drmLicense=28e9ba662d3bd7186890bd87e9645d6c:d578f8b8b305687ec77544a7a7081df5,) TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xglb5v11g7/out/v1/4cb44758b0d9416687220af679b0f6b8/cenc.mpd|drmScheme=clearkey&drmLicense=28e9ba662d3bd7186890bd87e9645d6c:d578f8b8b305687ec77544a7a7081df5,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8,) TNT1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) TNT3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835",
         "isHot": true
     },
     {
@@ -146,17 +146,7 @@
         "team2Logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
         "team1Title": "Formula 1",
         "team2Title": "Formula 1",
-        "streamLink": "FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) SporTV3 BR FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|drmScheme=clearkey&drmLicense=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3,) SKY SPORT F1 FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd|drmScheme=clearkey&drmLicense=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2,) FORMULA TV HD,,https://chatgpt.hereisman.net/playlist/61118/load-playlist-multi?|Referer=https://gooz.aapmains.net,) TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN SPORTS HD,,https://chatgpt.hereisman.net/playlist/61118/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST FHD,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/87ba1d75-349e-448d-93ae-e6c2feb7fb13/master.m3u8,) FORMULA+ HD,,https://admin2.formaturamaxi.com.br/f1.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/TFFFAAAQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SKY F1 (ITALY),,https://g006-lin-it-cmaf-prd-ak.pcdn07.cssott02.com/v~a-0-0_e~1791804090_s~35174801-9c9a-4ac6-8180-bcceaba6c98a_u~fe3b84cbbdf5bc565dd1012e5306ba8dc943c4ee57b1c5b2555a972552c5c85df5468f3aaf797d103da27a492f48c64a_l~70_x~743ee2be13010752947f25f2eda5b1b044b9c8690dcbb5f1493a82650dd39ca2/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd|drmScheme=clearkey&drmLicense=1118d83348830358060d408a72f56f29:648378946f2f70f43af47ff9bf3e329b,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) Sportv 3 BR - AQ,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|drmScheme=clearkey&drmLicense=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3,) CANAL5 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4,) AUVIO SPORTS - AQ,,https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/5b82531f.isml/.mpd?t=2026-11-28T17:48:00.000|drmScheme=clearkey&drmLicense=0d5077c4da0c4a0489264261ddf4c16a:6bcf2f3f8db620d8b26e8283f8a70e18,) SETANTA SPORTS AQ,,https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8,) Sportscast FHD,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/10aebb0b-9c74-4664-abd9-acc9085c27e8/master.m3u8,) SKY SPORTS HD,,https://edgestream3.pro/hls/hbfkazbkaznc49.m3u8?,) RUSSIAN FEED,,https://bl.rutube.ru/livestream/a1fd78e2a2feb33f0fef612d1e89d2fb/index.m3u8?s=dZh7JGBoPLF3dWOFCuCQ7Q&e=1785073158&scheme=https,) SKY SPORT HD,,https://chatgpt.hereisman.net/playlist/58439/load-playlist?,) ELEVEN SPORTS,,https://r.e.blueonline.tv/l/tvsmart/live/eds/Eleven_Sport_1/DHD/Manifest.mpd|drmScheme=clearkey&drmLicense=69021095220f3c0eae9bc24215fd692b:eb58cfe0458ed0b48f7351fa3393ad59",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Russian Premier League",
-        "matchTime": "2026-11-29 18:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2326/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34425/image",
-        "team1Title": "FC Rostov",
-        "team2Title": "FC Krasnodar",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/RR111AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) SporTV3 BR FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|drmScheme=clearkey&drmLicense=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3,) SKY SPORT F1 FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd|drmScheme=clearkey&drmLicense=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2,) FORMULA TV HD,,https://chatgpt.hereisman.net/playlist/61118/load-playlist-multi?|Referer=https://gooz.aapmains.net,) TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN SPORTS HD,,https://chatgpt.hereisman.net/playlist/61118/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) FORMULA HD 2,,https://chatgpt.hereisman.net/playlist/61383/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) FORMULA+ HD,,https://admin2.formaturamaxi.com.br/f1.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/TFFFAAAQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SKY F1 (ITALY),,https://g006-lin-it-cmaf-prd-ak.pcdn07.cssott02.com/v~a-0-0_e~1791804090_s~35174801-9c9a-4ac6-8180-bcceaba6c98a_u~fe3b84cbbdf5bc565dd1012e5306ba8dc943c4ee57b1c5b2555a972552c5c85df5468f3aaf797d103da27a492f48c64a_l~70_x~743ee2be13010752947f25f2eda5b1b044b9c8690dcbb5f1493a82650dd39ca2/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd|drmScheme=clearkey&drmLicense=1118d83348830358060d408a72f56f29:648378946f2f70f43af47ff9bf3e329b,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) Sportv 3 BR - AQ,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|drmScheme=clearkey&drmLicense=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3,) CANAL5 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4,) AUVIO SPORTS - AQ,,https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/5b82531f.isml/.mpd?t=2026-11-28T17:48:00.000|drmScheme=clearkey&drmLicense=0d5077c4da0c4a0489264261ddf4c16a:6bcf2f3f8db620d8b26e8283f8a70e18,) SETANTA SPORTS AQ,,https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8,) Sportscast FHD,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/10aebb0b-9c74-4664-abd9-acc9085c27e8/master.m3u8,) SKY SPORTS HD,,https://edgestream3.pro/hls/hbfkazbkaznc49.m3u8?,) RUSSIAN FEED,,https://bl.rutube.ru/livestream/a1fd78e2a2feb33f0fef612d1e89d2fb/index.m3u8?s=dZh7JGBoPLF3dWOFCuCQ7Q&e=1785073158&scheme=https,) SKY SPORT HD,,https://chatgpt.hereisman.net/playlist/58439/load-playlist?,) ELEVEN SPORTS,,https://r.e.blueonline.tv/l/tvsmart/live/eds/Eleven_Sport_1/DHD/Manifest.mpd|drmScheme=clearkey&drmLicense=69021095220f3c0eae9bc24215fd692b:eb58cfe0458ed0b48f7351fa3393ad59",
         "isHot": true
     },
     {
@@ -167,16 +157,6 @@
         "team1Title": "SpVgg Greuther Fürth",
         "team2Title": "Arminia Bielefeld",
         "streamLink": "SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd|drmScheme=clearkey&drmLicense=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f,) SERVER TV+ HD,,http://193.47.62.41/hls/RR111AAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SKY BUNDESLIGA - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd|drmScheme=clearkey&drmLicense=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | 2. Bundesliga",
-        "matchTime": "2026-11-29 18:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2557/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2524/image",
-        "team1Title": "Eintracht Braunschweig",
-        "team2Title": "VfL Wolfsburg",
-        "streamLink": "SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd|drmScheme=clearkey&drmLicense=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e",
         "isHot": true
     },
     {
@@ -266,16 +246,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/353799/image",
         "team1Title": "Maniema Union",
         "team2Title": "Singida Black Stars SC",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Asia & Oceania",
-        "matchTime": "2026-11-29 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6137/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6130/image",
-        "team1Title": "Qatar",
-        "team2Title": "Japan",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": true
     },
@@ -536,7 +506,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/39/image",
         "team1Title": "Brighton & Hove Albion",
         "team2Title": "Newcastle United",
-        "streamLink": "FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zwr8siqs5d/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd|drmScheme=clearkey&drmLicense=e413865a6bba00e895bcf8dd9cf55d58:4a0eed03f9e13b48d1e4839b9d21d837,) SKY SPORT PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s2r7qtpwwh/out/v1/cb9c8a4389b148889a2d4fc0e1b7b490/cenc.mpd|drmScheme=clearkey&drmLicense=73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1,) USA NETWORK HD,,https://chatgpt.hereisman.net/playlist/61390/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/K888.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zwr8siqs5d/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd|drmScheme=clearkey&drmLicense=e413865a6bba00e895bcf8dd9cf55d58:4a0eed03f9e13b48d1e4839b9d21d837,) SKY SPORT PL - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s2r7qtpwwh/out/v1/cb9c8a4389b148889a2d4fc0e1b7b490/cenc.mpd|drmScheme=clearkey&drmLicense=73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1,) SKY SPORTS PL - AQ,,https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https,) SETANTA SPORTS RU AQ,,https://spovt.ru/bpk-tv/000004498/tve/index.m3u8,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61390\\/load-playlist-multi",
+        "streamLink": "FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zwr8siqs5d/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd|drmScheme=clearkey&drmLicense=e413865a6bba00e895bcf8dd9cf55d58:4a0eed03f9e13b48d1e4839b9d21d837,) SKY SPORT PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s2r7qtpwwh/out/v1/cb9c8a4389b148889a2d4fc0e1b7b490/cenc.mpd|drmScheme=clearkey&drmLicense=73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1,) USA NETWORK HD,,https://chatgpt.hereisman.net/playlist/61390/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/K888.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zwr8siqs5d/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd|drmScheme=clearkey&drmLicense=e413865a6bba00e895bcf8dd9cf55d58:4a0eed03f9e13b48d1e4839b9d21d837,) SKY SPORT PL - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s2r7qtpwwh/out/v1/cb9c8a4389b148889a2d4fc0e1b7b490/cenc.mpd|drmScheme=clearkey&drmLicense=73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1,) SKY SPORTS PL - AQ,,https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https,) SETANTA SPORTS RU AQ,,https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61390\\/load-playlist-multi",
         "isHot": true
     },
     {
@@ -556,7 +526,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/36360/image",
         "team1Title": "SC Freiburg",
         "team2Title": "RB Leipzig",
-        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hehbiwrk56/out/v1/60dfc27f9d4c413688b2cc38dc1cc846/cenc.mpd|drmScheme=clearkey&drmLicense=cec3acb68096bad7c369651fe5e17f3b:76bbd572d790288e82649e33b0b1ab75,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/A444AAA.m3u8|Referer=http://www.fawanews.sc/,) DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7msjgkynyq/out/v1/2281c516ee2c44c8a2ad7bd55bc12b25/cenc.mpd|drmScheme=clearkey&drmLicense=6c1ad8dd877731d318acdf3b7a2c3a37:123776cbe0d25e91ef27a436710b6e0c",
+        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hehbiwrk56/out/v1/60dfc27f9d4c413688b2cc38dc1cc846/cenc.mpd|drmScheme=clearkey&drmLicense=cec3acb68096bad7c369651fe5e17f3b:76bbd572d790288e82649e33b0b1ab75,) DISNEY HD,,https://www.rtmpcdn.com/live/c11dad6f-f733-4365-8d14-e6d0d374a14b.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/A444AAA.m3u8|Referer=http://www.fawanews.sc/,) DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7msjgkynyq/out/v1/2281c516ee2c44c8a2ad7bd55bc12b25/cenc.mpd|drmScheme=clearkey&drmLicense=6c1ad8dd877731d318acdf3b7a2c3a37:123776cbe0d25e91ef27a436710b6e0c",
         "isHot": true
     },
     {
@@ -586,7 +556,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/61584/image",
         "team1Title": "Great Britain",
         "team2Title": "Switzerland",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61381/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -606,7 +576,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2832/image",
         "team1Title": "FC Barcelona",
         "team2Title": "Deportivo de A Coruña",
-        "streamLink": "PREMIER SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) D SPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) CazéTV BR FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|drmScheme=clearkey&drmLicense=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4",
+        "streamLink": "PREMIER SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) D SPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) CazéTV BR FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|drmScheme=clearkey&drmLicense=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4,) ESPN DEPORTES+ HD,,https://chatgpt.hereisman.net/playlist/61395/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/HHNNNA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61395\\/load-playlist-multi,) BeIN Arabic HD,,https://ylp.akhbarnewscdn.store/cdn/master.m3u8",
         "isHot": true
     },
     {
@@ -626,7 +596,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/7497/image",
         "team1Title": "Georgia",
         "team2Title": "Portugal",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61402/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -636,8 +606,8 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2950/image",
         "team1Title": "PEC Zwolle",
         "team2Title": "AZ Alkmaar",
-        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": false
+        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SM IPTV Live,,Ok",
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | FIBA EuroBasket Qual.",
@@ -647,7 +617,7 @@
         "team1Title": "Romania",
         "team2Title": "Denmark",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | South African Premier Division",
@@ -657,7 +627,7 @@
         "team1Title": "Sekhukhune United",
         "team2Title": "Siwelele FC",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Trendyol Süper Lig",
@@ -667,7 +637,7 @@
         "team1Title": "Fenerbahçe",
         "team2Title": "Erzurumspor FK",
         "streamLink": "beIN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Europe",
@@ -677,7 +647,7 @@
         "team1Title": "Türkiye",
         "team2Title": "Iceland",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Asia & Oceania",
@@ -687,7 +657,7 @@
         "team1Title": "Saudi Arabia",
         "team2Title": "South Korea",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Ligue 1",
@@ -712,10 +682,10 @@
     {
         "eventTitle": "FOOTBALL | Premier League",
         "matchTime": "2026-11-29 22:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/42/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/17/image",
-        "team1Title": "Arsenal",
-        "team2Title": "Manchester City",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/17/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/42/image",
+        "team1Title": "Manchester City",
+        "team2Title": "Arsenal",
         "streamLink": "FUBO SPORTS ALT,,https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|drmScheme=clearkey&drmLicense=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1,) SKY TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SKY SPORTS EPL,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) USA NETWORK HD,,https://chatgpt.hereisman.net/playlist/61390/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
@@ -726,7 +696,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2600/image",
         "team1Title": "TSG Hoffenheim",
         "team2Title": "FC Augsburg",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1016,7 +986,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2955/image",
         "team1Title": "NEC Nijmegen",
         "team2Title": "FC Twente",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "streamLink": "SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -1316,7 +1286,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5539/image",
         "team1Title": "Portland Trail Blazers",
         "team2Title": "New Orleans Pelicans",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -1972,11 +1942,11 @@
     {
         "eventTitle": "FOOTBALL | Serie A",
         "matchTime": "2026-11-29 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2713/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/325685/image",
-        "team1Title": "Genoa",
-        "team2Title": "Inter",
-        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vjgblhqg4e/out/v1/73111f2c71d64ee49763a5b2fe0f548c/cenc.mpd|drmScheme=clearkey&drmLicense=a956e7d36e105545ad105a84e504b17a:1ae82a08a3682865e58b866966ff6e29,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7,) BEIN3 SPORTS FHD.,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) DAZN ITALIA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csoafsmhaj/out/v1/5871a11b7dc04e48851c91b007c4cca0/cenc.mpd|drmScheme=clearkey&drmLicense=8ff4d4ddc6d2c83fc6f752d9dd905304:5f4feb36b57833d758c87d6e420ab6e4,) FUBO SPORTS ALT,,https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|drmScheme=clearkey&drmLicense=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lf6ajotsgb/out/v1/5cb3ebc857154f9a94ab114037adb683/cenc.mpd|drmScheme=clearkey&drmLicense=453f2209b8018ef19deb3d73862dab69:a1a6f566ced17173f4636f38e9be5970,) PARAMOUNT+ HD,,https://chatgpt.hereisman.net/playlist/61294/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD,,https://www.rtmpcdn.com/live/fenliu2.m3u8,) SERVER+ HD 2,,https://www.rtmpcdn.com/live/ceb733cb-cf33-460c-83a9-6c112f0318b8.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/giiiaaqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vjgblhqg4e/out/v1/73111f2c71d64ee49763a5b2fe0f548c/cenc.mpd|drmScheme=clearkey&drmLicense=a956e7d36e105545ad105a84e504b17a:1ae82a08a3682865e58b866966ff6e29,) PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vxphftcacq/out/v1/e7d40316d6e94da3bccd41feb8221579/cenc.mpd|drmScheme=clearkey&drmLicense=d9b908ea4f0da6f8d9161c79de082390:3850d01fc645ce710cda957d77236f67,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7,) PEACOCK ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eph7jzwpo0/out/v1/9373f6abfd094e92a5e11be76a6fac71/cenc.mpd|drmScheme=clearkey&drmLicense=923313b1f03837058ef434711fbcd754:32897814daac427f2257d82e957c2f29,) DAZN ITALIA - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csoafsmhaj/out/v1/5871a11b7dc04e48851c91b007c4cca0/cenc.mpd|drmScheme=clearkey&drmLicense=8ff4d4ddc6d2c83fc6f752d9dd905304:5f4feb36b57833d758c87d6e420ab6e4,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61294\\/load-playlist-multi",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2697/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2713/image",
+        "team1Title": "Inter",
+        "team2Title": "Genoa",
+        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vjgblhqg4e/out/v1/73111f2c71d64ee49763a5b2fe0f548c/cenc.mpd|drmScheme=clearkey&drmLicense=a956e7d36e105545ad105a84e504b17a:1ae82a08a3682865e58b866966ff6e29,) PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vxphftcacq/out/v1/e7d40316d6e94da3bccd41feb8221579/cenc.mpd|drmScheme=clearkey&drmLicense=d9b908ea4f0da6f8d9161c79de082390:3850d01fc645ce710cda957d77236f67,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7,) PEACOCK ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eph7jzwpo0/out/v1/9373f6abfd094e92a5e11be76a6fac71/cenc.mpd|drmScheme=clearkey&drmLicense=923313b1f03837058ef434711fbcd754:32897814daac427f2257d82e957c2f29,) DAZN ITALIA - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csoafsmhaj/out/v1/5871a11b7dc04e48851c91b007c4cca0/cenc.mpd|drmScheme=clearkey&drmLicense=8ff4d4ddc6d2c83fc6f752d9dd905304:5f4feb36b57833d758c87d6e420ab6e4,) beIN ENGLISH - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) FUBO SPORTS HD,,https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|drmScheme=clearkey&drmLicense=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1,) SPORT 1 CZ - AQ,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61294\\/load-playlist-multi,) LOW SERVER,,http://193.47.62.50/hls/giiiaaqqq.m3u8",
         "isHot": false
     },
     {
@@ -2187,6 +2157,26 @@
         "team1Title": "SK Slavia Praha",
         "team2Title": "Baník Ostrava",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/RR111AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Russian Premier League",
+        "matchTime": "2026-11-29 18:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2326/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34425/image",
+        "team1Title": "FC Rostov",
+        "team2Title": "FC Krasnodar",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/RR111AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | 2. Bundesliga",
+        "matchTime": "2026-11-29 18:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2557/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2524/image",
+        "team1Title": "Eintracht Braunschweig",
+        "team2Title": "VfL Wolfsburg",
+        "streamLink": "SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd|drmScheme=clearkey&drmLicense=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e",
         "isHot": false
     }
 ]
