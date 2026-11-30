@@ -90,26 +90,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-11-30 03:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3415/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3427/image",
-        "team1Title": "Memphis Grizzlies",
-        "team2Title": "Los Angeles Lakers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://www.rtmpcdn.com/live/89bfc288-c0cc-455a-b431-4d7a456567e6.m3u8|Referer=http://www.fawanews.sc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/zooo.m3u8|Referer=http://www.fawanews.sc/,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61475\\/load-playlist,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61475/load-playlist",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-11-30 03:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3429/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3422/image",
-        "team1Title": "San Antonio Spurs",
-        "team2Title": "Boston Celtics",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD,,https://www.rtmpcdn.com/live/479caf4c-8b0b-482e-83cb-c1f4ed9900c9.m3u8|Referer=http://www.fawanews.sc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/zoooA.m3u8|Referer=http://www.fawanews.sc/,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61476\\/load-playlist,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61476/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61476/simplefuturetower92/caxi",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
         "matchTime": "2026-11-30 03:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/1966/image",
@@ -170,16 +150,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
-        "matchTime": "2026-11-30 04:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1977/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1974/image",
-        "team1Title": "Atlético Mineiro",
-        "team2Title": "Vasco da Gama",
-        "streamLink": "FHD STREAMING,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd|drmScheme=clearkey&drmLicense=9dc40460c93087aea84d6315f08ecb64:f69c8d4624fddff4ca89bd0b31bdc4a7,) PREMIERER1 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd|drmScheme=clearkey&drmLicense=56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3,) SM IPTV,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd|drmScheme=clearkey&drmLicense=9dc40460c93087aea84d6315f08ecb64:f69c8d4624fddff4ca89bd0b31bdc4a7",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
         "matchTime": "2026-11-30 04:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/34650/image",
@@ -187,6 +157,16 @@
         "team1Title": "Ohio State Buckeyes",
         "team2Title": "Lipscomb Bisons",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61486/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
+        "matchTime": "2026-11-30 04:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1977/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1974/image",
+        "team1Title": "Atlético Mineiro",
+        "team2Title": "Vasco da Gama",
+        "streamLink": "FHD STREAMING,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd|drmScheme=clearkey&drmLicense=9dc40460c93087aea84d6315f08ecb64:f69c8d4624fddff4ca89bd0b31bdc4a7,) PREMIERER1 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd|drmScheme=clearkey&drmLicense=56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3,) SM IPTV,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd|drmScheme=clearkey&drmLicense=9dc40460c93087aea84d6315f08ecb64:f69c8d4624fddff4ca89bd0b31bdc4a7",
         "isHot": true
     },
     {
@@ -347,7 +327,7 @@
         "team1Title": "Sacramento Kings",
         "team2Title": "Minnesota Timberwolves",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Liga MX, Apertura",
@@ -1587,6 +1567,26 @@
         "team1Title": "Cleveland Cavaliers",
         "team2Title": "Miami Heat",
         "streamLink": "SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61472\\/load-playlist,) HD STREAM,,https://www.rtmpcdn.com/live/9a89ebd4-bed0-49c3-932c-977b3f24d18b.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61470/load-playlist,) SD STREAM,,http://193.47.62.41/hls/J4444AAAAA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-11-30 03:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3415/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3427/image",
+        "team1Title": "Memphis Grizzlies",
+        "team2Title": "Los Angeles Lakers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://www.rtmpcdn.com/live/89bfc288-c0cc-455a-b431-4d7a456567e6.m3u8|Referer=http://www.fawanews.sc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/zooo.m3u8|Referer=http://www.fawanews.sc/,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61475\\/load-playlist,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61475/load-playlist",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-11-30 03:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3429/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3422/image",
+        "team1Title": "San Antonio Spurs",
+        "team2Title": "Boston Celtics",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD,,https://www.rtmpcdn.com/live/479caf4c-8b0b-482e-83cb-c1f4ed9900c9.m3u8|Referer=http://www.fawanews.sc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/zoooA.m3u8|Referer=http://www.fawanews.sc/,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61476\\/load-playlist,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61476/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61476/simplefuturetower92/caxi",
         "isHot": false
     },
     {
