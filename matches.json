@@ -50,16 +50,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-11-30 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3413/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3426/image",
-        "team1Title": "Sacramento Kings",
-        "team2Title": "Minnesota Timberwolves",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61511/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://www.rtmpcdn.com/live/a65d07ca-8fe3-4f21-9b59-52ffbc75259b.m3u8|Referer=http://www.fawanews.sc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JUJUJUQAQQ.m3u8|Referer=http://www.fawanews.sc/,) SM IPTV Live,,Ok",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | BBL Women's",
         "matchTime": "2026-11-30 14:05:00",
         "team1Logo": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
@@ -1467,6 +1457,16 @@
         "team1Title": "Golden State Warriors",
         "team2Title": "Los Angeles Clippers",
         "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61510/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD,,https://chatgpt.hereisman.net/playlist/61509/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY 3,,https://www.rtmpcdn.com/live/bc583649-e1bd-43a4-a201-814e1ccfe73b.m3u8|Referer=http://www.fawanews.sc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JUJUJUQAQ.m3u8|Referer=http://www.fawanews.sc/",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-11-30 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3413/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3426/image",
+        "team1Title": "Sacramento Kings",
+        "team2Title": "Minnesota Timberwolves",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61511/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://www.rtmpcdn.com/live/a65d07ca-8fe3-4f21-9b59-52ffbc75259b.m3u8|Referer=http://www.fawanews.sc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JUJUJUQAQQ.m3u8|Referer=http://www.fawanews.sc/,) SM IPTV Live,,Ok",
         "isHot": false
     }
 ]
