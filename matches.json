@@ -40,13 +40,13 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Europe",
-        "matchTime": "2026-11-30 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7967/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7495/image",
-        "team1Title": "Israel",
-        "team2Title": "Latvia",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.50/hls/E222AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-01 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3705/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3700/image",
+        "team1Title": "Nashville Predators",
+        "team2Title": "Ottawa Senators",
+        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61518/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/97cd97ad-ba12-42c3-b64b-46ab254da98e/master.m3u8,) SKY SPORTS MIX AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61518/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61518/simplefuturetower92/caxi",
         "isHot": true
     },
     {
@@ -67,46 +67,6 @@
         "team1Title": "Beşiktaş JK",
         "team2Title": "Galatasaray",
         "streamLink": "beIN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) beIN SPORTS FHD³,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c,) HD QUALITY 4,,https://www.rtmpcdn.com/live/d50f4132-8393-4157-a3d8-34c3aaaa4fa7.m3u8,) TV QUALITY,,http://162.251.160.53:8089/13569/index.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/OOOOqqqqqa.m3u8|Referer=http://www.fawanews.sc/,) beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN SPANISH - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) beIN SPORTS 3 - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-01 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3705/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3700/image",
-        "team1Title": "Nashville Predators",
-        "team2Title": "Ottawa Senators",
-        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61518/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/97cd97ad-ba12-42c3-b64b-46ab254da98e/master.m3u8,) SKY SPORTS MIX AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61518/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61518/simplefuturetower92/caxi",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | SuperLiga României",
-        "matchTime": "2026-12-01 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/116223/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3292/image",
-        "team1Title": "Universitatea Craiova",
-        "team2Title": "FC Dinamo București",
-        "streamLink": "SportDigital FussBall,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Eliteserien",
-        "matchTime": "2026-12-01 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/664/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/666/image",
-        "team1Title": "Lillestrøm SK",
-        "team2Title": "HamKam",
-        "streamLink": "SERVER TV+ HD,,https://www.rtmpcdn.com/live/a6869c64-477b-4468-bfe3-2bf3d8ed084a.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOqqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Danish Superliga",
-        "matchTime": "2026-12-01 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1286/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1292/image",
-        "team1Title": "Odense Boldklub",
-        "team2Title": "FC Nordsjælland",
-        "streamLink": "SERVER TV+ HD,,https://www.rtmpcdn.com/live/8024f924-c73a-48ef-8052-22a5a1b1a24c.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOqqqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -1717,6 +1677,46 @@
         "team1Title": "Hungary",
         "team2Title": "Slovenia",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61516/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/E222.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Europe",
+        "matchTime": "2026-11-30 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7967/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7495/image",
+        "team1Title": "Israel",
+        "team2Title": "Latvia",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.50/hls/E222AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | SuperLiga României",
+        "matchTime": "2026-12-01 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/116223/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3292/image",
+        "team1Title": "Universitatea Craiova",
+        "team2Title": "FC Dinamo București",
+        "streamLink": "SportDigital FussBall,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Eliteserien",
+        "matchTime": "2026-12-01 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/664/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/666/image",
+        "team1Title": "Lillestrøm SK",
+        "team2Title": "HamKam",
+        "streamLink": "SERVER TV+ HD,,https://www.rtmpcdn.com/live/a6869c64-477b-4468-bfe3-2bf3d8ed084a.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOqqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Danish Superliga",
+        "matchTime": "2026-12-01 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1286/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1292/image",
+        "team1Title": "Odense Boldklub",
+        "team2Title": "FC Nordsjælland",
+        "streamLink": "SERVER TV+ HD,,https://www.rtmpcdn.com/live/8024f924-c73a-48ef-8052-22a5a1b1a24c.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOqqqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
