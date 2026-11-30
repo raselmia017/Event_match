@@ -30,23 +30,13 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Kenya Premier League",
-        "matchTime": "2026-11-30 16:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/291904/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/332427/image",
-        "team1Title": "Kenya Police",
-        "team2Title": "Muranga Seal",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/ZJJJJ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | U17 World Championship",
         "matchTime": "2026-11-30 18:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/22616/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/229664/image",
         "team1Title": "Italy U17",
         "team2Title": "Tajikistan U17",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/ZJJJJAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel24.m3u8",
+        "streamLink": "LOW QUALITY (USE VPN),,https://live3979.zundrixmediapipeline.com/live/channel24.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/ZJJJJAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel24.m3u8",
         "isHot": true
     },
     {
@@ -56,7 +46,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/37322/image",
         "team1Title": "Croatia U17",
         "team2Title": "Uruguay U17",
-        "streamLink": "FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/ZJJJJAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) D SPORTS ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel8.m3u8",
+        "streamLink": "D SPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) HD QUALITY 2,,https://live3979.zundrixmediapipeline.com/live/channel8.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/ZJJJJAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel8.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Kenyan Premier League",
+        "matchTime": "2026-11-30 18:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/291904/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/332427/image",
+        "team1Title": "Kenya Police",
+        "team2Title": "Muranga Seal",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/ZJJJJ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -76,17 +76,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1126751/image",
         "team1Title": "Brazil U17",
         "team2Title": "Mozambique U17",
-        "streamLink": "FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16,) SPORTV BR - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
+        "streamLink": "FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) SPORTV2 BR FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd|drmScheme=clearkey&drmLicense=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3,) SPORTV BR+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b,) D SPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16,) HD STREAMING,,https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?|Referer=https://xlz.domainkqt.cc/,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | U17 World Championship",
-        "matchTime": "2026-11-30 19:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/22583/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/468403/image",
-        "team1Title": "Belgium U17",
-        "team2Title": "Saudi Arabia U17",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
+        "eventTitle": "FOOTBALL | Mozzart Bet Superliga",
+        "matchTime": "2026-11-30 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5157/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/43981/image",
+        "team1Title": "FK Zemun",
+        "team2Title": "FK Radnički 1923",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel23.m3u8?|Referer=https://xlz.domainkqt.cc/",
         "isHot": true
     },
     {
@@ -97,7 +97,7 @@
         "team1Title": "Al Jabalin",
         "team2Title": "Al-Ittihad",
         "streamLink": "SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | King's Cup",
@@ -107,7 +107,17 @@
         "team1Title": "Al Orobah",
         "team2Title": "Al-Okhdood",
         "streamLink": "SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-11-30 19:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22583/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/468403/image",
+        "team1Title": "Belgium U17",
+        "team2Title": "Saudi Arabia U17",
+        "streamLink": "LOW QUALITY (USE VPN),,https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Indian Super League",
@@ -117,7 +127,7 @@
         "team1Title": "NorthEast United FC",
         "team2Title": "Punjab FC",
         "streamLink": "SERVER TV+ HD,,http://162.251.160.53:8089/985/index.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GTTTT.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "CRICKET | International League T20",
@@ -136,7 +146,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/48857/image",
         "team1Title": "Ireland U17",
         "team2Title": "Côte d'Ivoire U17",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/GTTTTQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel13.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GTTTTQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
         "isHot": false
     },
     {
@@ -156,7 +166,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/22576/image",
         "team1Title": "Mexico U17",
         "team2Title": "Argentina U17",
-        "streamLink": "FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16,) TUDN MEXICO,,https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|drmScheme=clearkey&drmLicense=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8",
+        "streamLink": "FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) D SPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) HD STREAMING,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16,) TUDN MEXICO,,https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|drmScheme=clearkey&drmLicense=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8",
         "isHot": false
     },
     {
@@ -166,7 +176,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/48862/image",
         "team1Title": "Chile U17",
         "team2Title": "Morocco U17",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/ZJJJJAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/ZJJJJAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) D SPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -176,7 +186,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/22662/image",
         "team1Title": "Spain U17",
         "team2Title": "Uzbekistan U17",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel6.m3u8",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD STREAMING 2,,https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?|Referer=https://xlz.domainkqt.cc/,) SM IPTV Live,,Ok,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel6.m3u8",
         "isHot": false
     },
     {
@@ -906,7 +916,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/10/image",
         "team1Title": "Mansfield Town",
         "team2Title": "Stockport County",
-        "streamLink": "",
+        "streamLink": "SM IPTV Live,,Ok",
         "isHot": false
     },
     {
