@@ -40,46 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | LaLiga",
-        "matchTime": "2026-12-01 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2814/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2859/image",
-        "team1Title": "Espanyol",
-        "team2Title": "Getafe",
-        "streamLink": "DAZN Multi Commentary,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fhkiqlrpxh/out/v1/72ff611b69e8402facc81f4c21c2324e/cenc.mpd|drmScheme=clearkey&drmLicense=8ebadff0bc63d7e51d52d15cdd4eef0d:a7b7652cc7ba584220ecbf7a9c95763b,) PREMIER SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) BeIN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca,) D SPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) ESPN DEPORTES+ HD,,https://chatgpt.hereisman.net/playlist/61522/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) CazéTV BR FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|drmScheme=clearkey&drmLicense=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4,) CAZE TV FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd|drmScheme=clearkey&drmLicense=ac7abaa9c9481aacfbdac64fc3ec3312:c0c504a2ed2e70b879a650b8770a38c6,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/jjjjAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
-        "matchTime": "2026-12-01 02:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/36365/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2999/image",
-        "team1Title": "Casa Pia",
-        "team2Title": "Sporting Braga",
-        "streamLink": "DSPORTS 2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) SERVER TV+ HD,,http://162.251.160.53:8089/16442/index.m3u8,) SPORTDIGITAL FUSSBALL,,https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
-        "matchTime": "2026-12-01 02:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3006/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/49531/image",
-        "team1Title": "Benfica",
-        "team2Title": "Famalicão",
-        "streamLink": "D SPORTS2+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) beIN SPORTS US FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN Español FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) TV QUALITY,,http://162.251.160.53:8089/15789/index.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/jjjjAAAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | LigaPro Serie A",
-        "matchTime": "2026-12-01 02:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/134976/image",
-        "team2Logo": "u",
-        "team1Title": "Mushuc Runa SC",
-        "team2Title": "Tecnico U",
-        "streamLink": "Link 1,,http://193.47.62.41/hls/jjjjAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | International",
         "matchTime": "2026-12-01 04:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187755/image",
@@ -127,7 +87,7 @@
         "team1Title": "Monday Night RAW",
         "team2Title": "Monday Night RAW",
         "streamLink": "HD QUALITY.,,https://chatgpt.hereisman.net/playlist/58315/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) WWE RAW+ HD,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) WWE RAW+ HD 2,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) WWE HD,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) WWE RAW ATL,,https://admin2.formaturamaxi.com.br/wwealt.m3u8,) WWE HD,,https://edgestream2.pro/hls/zeuryuegn48.m3u8?|Referer=https://embedcenter.st/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/CUUUAAAK.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -137,7 +97,7 @@
         "team1Title": "Detroit Pistons",
         "team2Title": "Denver Nuggets",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok,) SM IPTV Live,,https://live-pull.aisports.mobi/moviebox/3335387980671378472/playlist.m3u8?sign=0f5d00d11648c5b0993e7041c953dd64&t=1796035365",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -147,7 +107,7 @@
         "team1Title": "Charlotte Hornets",
         "team2Title": "Washington Wizards",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -157,7 +117,7 @@
         "team1Title": "Pittsburgh Penguins",
         "team2Title": "Columbus Blue Jackets",
         "streamLink": "PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -167,7 +127,7 @@
         "team1Title": "New York Rangers",
         "team2Title": "Carolina Hurricanes",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "WWE | WWE Monday Night RAW",
@@ -1650,6 +1610,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | LaLiga",
+        "matchTime": "2026-12-01 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2814/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2859/image",
+        "team1Title": "Espanyol",
+        "team2Title": "Getafe",
+        "streamLink": "DAZN Multi Commentary,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fhkiqlrpxh/out/v1/72ff611b69e8402facc81f4c21c2324e/cenc.mpd|drmScheme=clearkey&drmLicense=8ebadff0bc63d7e51d52d15cdd4eef0d:a7b7652cc7ba584220ecbf7a9c95763b,) PREMIER SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) BeIN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca,) D SPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) ESPN DEPORTES+ HD,,https://chatgpt.hereisman.net/playlist/61522/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) CazéTV BR FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|drmScheme=clearkey&drmLicense=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4,) CAZE TV FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd|drmScheme=clearkey&drmLicense=ac7abaa9c9481aacfbdac64fc3ec3312:c0c504a2ed2e70b879a650b8770a38c6,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/jjjjAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Morocco Botola Pro",
         "matchTime": "2026-12-01 02:00:00",
         "team1Logo": "j",
@@ -1657,6 +1627,36 @@
         "team1Title": "IR Tanger",
         "team2Title": "Hassania Agadir",
         "streamLink": "Link 1,,http://193.47.62.41/hls/jjjjA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
+        "matchTime": "2026-12-01 02:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/36365/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2999/image",
+        "team1Title": "Casa Pia",
+        "team2Title": "Sporting Braga",
+        "streamLink": "DSPORTS 2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) SERVER TV+ HD,,http://162.251.160.53:8089/16442/index.m3u8,) SPORTDIGITAL FUSSBALL,,https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
+        "matchTime": "2026-12-01 02:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3006/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/49531/image",
+        "team1Title": "Benfica",
+        "team2Title": "Famalicão",
+        "streamLink": "D SPORTS2+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) beIN SPORTS US FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN Español FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) TV QUALITY,,http://162.251.160.53:8089/15789/index.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/jjjjAAAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LigaPro Serie A",
+        "matchTime": "2026-12-01 02:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/134976/image",
+        "team2Logo": "u",
+        "team1Title": "Mushuc Runa SC",
+        "team2Title": "Tecnico U",
+        "streamLink": "Link 1,,http://193.47.62.41/hls/jjjjAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
