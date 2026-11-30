@@ -60,36 +60,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Americas",
-        "matchTime": "2026-11-30 06:10:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6136/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/36225/image",
-        "team1Title": "Puerto Rico",
-        "team2Title": "Uruguay",
-        "streamLink": "D SPORTS ++ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd|drmScheme=clearkey&drmLicense=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f,) D SPORTS2+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/61504/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JUJUJU.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-11-30 06:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34612/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/66380/image",
-        "team1Title": "Washington Huskies",
-        "team2Title": "Norfolk State",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61513/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Liga MX, Apertura",
-        "matchTime": "2026-11-30 07:07:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1938/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1936/image",
-        "team1Title": "CD Guadalajara",
-        "team2Title": "CF Pachuca",
-        "streamLink": "HD QUALITY,,https://www.rtmpcdn.com/live/db9380ed-df4c-4203-baa8-5d4d7b194274.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JUJUJUQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "AMERICAN FOOTBALL | NFL",
         "matchTime": "2026-11-30 07:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4417/image",
@@ -1597,6 +1567,36 @@
         "team1Title": "Independiente Medellín",
         "team2Title": "Once Caldas",
         "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Americas",
+        "matchTime": "2026-11-30 06:10:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6136/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/36225/image",
+        "team1Title": "Puerto Rico",
+        "team2Title": "Uruguay",
+        "streamLink": "D SPORTS ++ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd|drmScheme=clearkey&drmLicense=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f,) D SPORTS2+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/61504/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JUJUJU.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-11-30 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34612/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/66380/image",
+        "team1Title": "Washington Huskies",
+        "team2Title": "Norfolk State",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61513/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga MX, Apertura",
+        "matchTime": "2026-11-30 07:07:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1938/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1936/image",
+        "team1Title": "CD Guadalajara",
+        "team2Title": "CF Pachuca",
+        "streamLink": "HD QUALITY,,https://www.rtmpcdn.com/live/db9380ed-df4c-4203-baa8-5d4d7b194274.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JUJUJUQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
