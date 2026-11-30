@@ -71,16 +71,6 @@
     },
     {
         "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Europe",
-        "matchTime": "2026-12-01 00:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6249/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7496/image",
-        "team1Title": "Germany",
-        "team2Title": "Poland",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61519/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/ksss.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Europe",
         "matchTime": "2026-12-01 01:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/7493/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/54343/image",
@@ -1717,6 +1707,16 @@
         "team1Title": "Odense Boldklub",
         "team2Title": "FC Nordsjælland",
         "streamLink": "SERVER TV+ HD,,https://www.rtmpcdn.com/live/8024f924-c73a-48ef-8052-22a5a1b1a24c.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOqqqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Europe",
+        "matchTime": "2026-12-01 00:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6249/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7496/image",
+        "team1Title": "Germany",
+        "team2Title": "Poland",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61519/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/ksss.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
