@@ -80,26 +80,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-02 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6195/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/324871/image",
-        "team1Title": "SD Ponferradina",
-        "team2Title": "FC Andorra",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV LIVE,,https://live3979.zundrixmediapipeline.com/live/channel9.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-02 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2848/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6577/image",
-        "team1Title": "Albacete Balompié",
-        "team2Title": "UD Las Palmas",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,https://live3979.zundrixmediapipeline.com/live/channel8.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | DFB Pokal",
         "matchTime": "2026-12-02 01:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2672/image",
@@ -327,7 +307,7 @@
         "team1Title": "Boca Juniors",
         "team2Title": "Platense",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BOXING | WWE NXT",
@@ -337,7 +317,7 @@
         "team1Title": "WWE NXT",
         "team2Title": "WWE NXT",
         "streamLink": "SERVER HD.,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) HD STREAM,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) WWE SD,,ok,) NXT HD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) NXT SD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -347,7 +327,7 @@
         "team1Title": "Washington Capitals",
         "team2Title": "Vancouver Canucks",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -357,7 +337,7 @@
         "team1Title": "Detroit Red Wings",
         "team2Title": "Calgary Flames",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -367,7 +347,7 @@
         "team1Title": "New York Islanders",
         "team2Title": "Florida Panthers",
         "streamLink": "PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -377,7 +357,7 @@
         "team1Title": "Cleveland Cavaliers",
         "team2Title": "Indiana Pacers",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -387,7 +367,7 @@
         "team1Title": "Philadelphia 76ers",
         "team2Title": "Memphis Grizzlies",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -397,7 +377,7 @@
         "team1Title": "Tennessee Volunteers",
         "team2Title": "Florida State Seminoles",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -407,7 +387,7 @@
         "team1Title": "Missouri Tigers",
         "team2Title": "Pittsburgh Panthers",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -2057,6 +2037,26 @@
         "team1Title": "Huesca",
         "team2Title": "Girona FC",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel21.m3u8,) SD STREAM,,http://193.47.62.50/hls/oyyyqqqA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-02 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6195/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/324871/image",
+        "team1Title": "SD Ponferradina",
+        "team2Title": "FC Andorra",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV LIVE,,https://live3979.zundrixmediapipeline.com/live/channel9.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-02 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2848/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6577/image",
+        "team1Title": "Albacete Balompié",
+        "team2Title": "UD Las Palmas",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,https://live3979.zundrixmediapipeline.com/live/channel8.m3u8",
         "isHot": false
     }
 ]
