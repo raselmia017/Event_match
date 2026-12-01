@@ -52,21 +52,11 @@
     {
         "eventTitle": "FOOTBALL | AFC Champions League Elite",
         "matchTime": "2026-12-01 18:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3376/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/85743/image",
-        "team1Title": "Beijing Guoan",
-        "team2Title": "Ratchaburi",
-        "streamLink": "SERVER+ HD,,https://www.rtmpcdn.com/live/067bedc3-5789-4557-af74-fdc191870f66.m3u8,) SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/G555AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4248772_english_hls_cb206aebcb49308_1ta-di_h264/index.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Elite",
-        "matchTime": "2026-12-01 18:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/34218/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3149/image",
         "team1Title": "Buriram United",
         "team2Title": "Kyoto Sanga FC",
-        "streamLink": "SERVER+ HD,,https://www.rtmpcdn.com/live/98f42424-bf15-4ac0-8055-1d51100c0196.m3u8,) SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/G555AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4248773_english_hls_c84a78e38095848_1ta-di_h264/index.m3u8",
+        "streamLink": "TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8,) HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4248773_english_hls_c84a78e38095848_1ta-di_h264/index.m3u8,) SD STREAM,,http://193.47.62.55/hls/G555AAA.m3u8",
         "isHot": true
     },
     {
@@ -76,17 +66,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/7645/image",
         "team1Title": "Johor Darul Ta'zim",
         "team2Title": "Daejeon Hana Citizen",
-        "streamLink": "SERVER+ HD,,https://www.rtmpcdn.com/live/0c0c0650-6124-4edd-bf4f-c00033183206.m3u8,) SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/G555AAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4248771_english_hls_5bae6b25d533491_1ta-di_h264/index.m3u8",
+        "streamLink": "TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8,) HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?,) LOW SERVER,,http://193.47.62.55/hls/G555AAAA.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4248771_english_hls_5bae6b25d533491_1ta-di_h264/index.m3u8",
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | U17 World Championship",
-        "matchTime": "2026-12-01 18:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/203876/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/316489/image",
-        "team1Title": "Mali U17",
-        "team2Title": "Dominican Republic U17",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/G555AAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "eventTitle": "FOOTBALL | AFC Champions League Elite",
+        "matchTime": "2026-12-01 18:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3376/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/85743/image",
+        "team1Title": "Beijing Guoan",
+        "team2Title": "Ratchaburi",
+        "streamLink": "TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8,) HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4248772_english_hls_cb206aebcb49308_1ta-di_h264/index.m3u8,) SD STREAM,,http://193.47.62.55/hls/G555AA.m3u8",
         "isHot": true
     },
     {
@@ -96,7 +86,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/323076/image",
         "team1Title": "Australia U17",
         "team2Title": "Senegal U17",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel13.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/G555AAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel13.m3u8?,) LOW SERVER,,http://193.47.62.55/hls/G555AAAAQ.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-12-01 18:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/203876/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/316489/image",
+        "team1Title": "Mali U17",
+        "team2Title": "Dominican Republic U17",
+        "streamLink": "HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?,) LOW SERVER,,http://193.47.62.55/hls/G555AAAAQQ.m3u8",
         "isHot": true
     },
     {
@@ -116,7 +116,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/22618/image",
         "team1Title": "South Korea U17",
         "team2Title": "Japan U17",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/G555AAAAQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?,) LOW SERVER,,http://193.47.62.55/hls/G555AAAAQQQ.m3u8",
         "isHot": true
     },
     {
@@ -127,16 +127,6 @@
         "team1Title": "MotoGP",
         "team2Title": "MotoGP",
         "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca,) SKY SPORTS MIX,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) MotoGP - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd|drmScheme=clearkey&drmLicense=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de,) AUVIO SPORTS - AQ,,https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/0cd683ca.isml/.mpd?t=2026-11-29T12:25:00.000|drmScheme=clearkey&drmLicense=2167d6b7189346ec93df90eec3586af8:702dfd2527f9ae5dcc0f214886ac578d,) SD STREAM,,http://193.47.62.41/hls/FRFRFRV.m3u8,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4251332_english_hls_0c3421d8cf1652_1ta-di_h264/index.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | King's Cup",
-        "matchTime": "2026-12-01 19:20:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/56021/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/32994/image",
-        "team1Title": "Al-Taawoun",
-        "team2Title": "Al Wehda",
-        "streamLink": "SM IPTV Live,,Ok",
         "isHot": true
     },
     {
@@ -186,7 +176,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/22592/image",
         "team1Title": "Egypt U17",
         "team2Title": "Colombia U17",
-        "streamLink": "DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?|Referer=https://xlz.domainkqt.cc/",
+        "streamLink": "DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW SERVER,,http://193.47.62.55/hls/G555AAAAQ.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Türkiye Kupası",
+        "matchTime": "2026-12-01 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/327662/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6362/image",
+        "team1Title": "Isparta 32 Spor",
+        "team2Title": "Alanyaspor",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": true
     },
     {
@@ -196,7 +196,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/37321/image",
         "team1Title": "Venezuela U17",
         "team2Title": "Algeria U17",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?|Referer=https://xlz.domainkqt.cc/",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW SERVER,,http://193.47.62.55/hls/G555AAAAQQQ.m3u8",
         "isHot": true
     },
     {
@@ -206,7 +206,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1077159/image",
         "team1Title": "France U17",
         "team2Title": "Uganda U17",
-        "streamLink": "FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
+        "streamLink": "FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) LOW SERVER,,http://193.47.62.55/hls/G555AAAAQQQQ.m3u8",
         "isHot": true
     },
     {
@@ -226,7 +226,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2595/image",
         "team1Title": "VfB Stuttgart",
         "team2Title": "SG Dynamo Dresden",
-        "streamLink": "DSPORTS2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) TOP EVENTO (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SM IPTV Live,,Ok",
+        "streamLink": "DSPORTS2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) TOP EVENTO (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
         "isHot": false
     },
     {
@@ -247,6 +247,16 @@
         "team1Title": "Al-Qadsiah",
         "team2Title": "Neom SC",
         "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Türkiye Kupası",
+        "matchTime": "2026-12-01 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/448817/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3085/image",
+        "team1Title": "Karabük İdman Yurdu FK",
+        "team2Title": "Konyaspor",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -287,6 +297,16 @@
         "team1Title": "Huesca",
         "team2Title": "Girona FC",
         "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | CAF Confederations Cup",
+        "matchTime": "2026-12-02 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/42207/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/339159/image",
+        "team1Title": "CR Belouizdad",
+        "team2Title": "AS Douanes",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -870,23 +890,23 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-02 16:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/231270/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/64289/image",
-        "team1Title": "Thể Công - Viettel",
-        "team2Title": "Persib Bandung",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | AFC Champions League Elite",
         "matchTime": "2026-12-02 16:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/6908/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3138/image",
         "team1Title": "Jeonbuk Hyundai Motors",
         "team2Title": "Gamba Osaka",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-02 16:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/231270/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/64289/image",
+        "team1Title": "Thể Công - Viettel",
+        "team2Title": "Persib Bandung",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -896,7 +916,37 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5970/image",
         "team1Title": "FC Seoul",
         "team2Title": "Melbourne Victory",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Elite",
+        "matchTime": "2026-12-02 18:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/40661/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3134/image",
+        "team1Title": "Port FC",
+        "team2Title": "Kashima Antlers",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | DFB Pokal",
+        "matchTime": "2026-12-02 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2681/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/36360/image",
+        "team1Title": "Bayer 04 Leverkusen",
+        "team2Title": "RB Leipzig",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | DFB Pokal",
+        "matchTime": "2026-12-02 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2675/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2538/image",
+        "team1Title": "1. FC Kaiserslautern",
+        "team2Title": "SC Freiburg",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -906,7 +956,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2829/image",
         "team1Title": "Real Sociedad",
         "team2Title": "Real Madrid",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -916,27 +966,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/34/image",
         "team1Title": "Manchester City",
         "team2Title": "Leeds United",
-        "streamLink": "SM IPTV Live,,Ok",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-03 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/44/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/41/image",
-        "team1Title": "Liverpool FC",
-        "team2Title": "Sunderland",
-        "streamLink": "SM IPTV Live,,Ok",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-03 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/38/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7/image",
-        "team1Title": "Chelsea",
-        "team2Title": "Crystal Palace",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -946,7 +976,47 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/14/image",
         "team1Title": "Hull City",
         "team2Title": "Nottingham Forest",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-03 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/38/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7/image",
+        "team1Title": "Chelsea",
+        "team2Title": "Crystal Palace",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-03 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/44/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/41/image",
+        "team1Title": "Liverpool FC",
+        "team2Title": "Sunderland",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | DFB Pokal",
+        "matchTime": "2026-12-03 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2674/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2673/image",
+        "team1Title": "Eintracht Frankfurt",
+        "team2Title": "Borussia Dortmund",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | DFB Pokal",
+        "matchTime": "2026-12-03 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2542/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2600/image",
+        "team1Title": "VfL Bochum 1848",
+        "team2Title": "FC Augsburg",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -956,37 +1026,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2761/image",
         "team1Title": "Como",
         "team2Title": "Cremonese",
-        "streamLink": "SM IPTV Live,,Ok",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-03 02:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/40/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/48/image",
-        "team1Title": "Aston Villa",
-        "team2Title": "Everton",
-        "streamLink": "SM IPTV Live,,Ok",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-03 02:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/60/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/30/image",
-        "team1Title": "Bournemouth",
-        "team2Title": "Brighton & Hove Albion",
-        "streamLink": "SM IPTV Live,,Ok",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-03 02:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/39/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/35/image",
-        "team1Title": "Newcastle United",
-        "team2Title": "Manchester United",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -996,7 +1036,37 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/42/image",
         "team1Title": "Brentford",
         "team2Title": "Arsenal",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-03 02:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/40/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/48/image",
+        "team1Title": "Aston Villa",
+        "team2Title": "Everton",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-03 02:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/39/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/35/image",
+        "team1Title": "Newcastle United",
+        "team2Title": "Manchester United",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-03 02:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/60/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/30/image",
+        "team1Title": "Bournemouth",
+        "team2Title": "Brighton & Hove Albion",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -1006,7 +1076,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2836/image",
         "team1Title": "FC Barcelona",
         "team2Title": "Atlético Madrid",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Primera División",
+        "matchTime": "2026-12-03 04:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/292595/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5998/image",
+        "team1Title": "Recoleta FC",
+        "team2Title": "Sportivo Luqueño",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -1607,56 +1687,6 @@
         "team1Title": "Carolina Panthers",
         "team2Title": "Tampa Bay Buccaneers",
         "streamLink": "TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) NFL SERVER+ HD,,https://chatgpt.hereisman.net/playlist/61532/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 2,,https://chatgpt.hereisman.net/playlist/61531/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 3,,https://chatgpt.hereisman.net/playlist/61530/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 4,,https://chatgpt.hereisman.net/playlist/61529/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 5,,https://chatgpt.hereisman.net/playlist/61528/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) QUALITY (USE VPN),,http://193.47.62.59/hls/3FFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/3FFFX.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Elite",
-        "matchTime": "2026-12-01 16:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3140/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/193616/image",
-        "team1Title": "Kashiwa Reysol",
-        "team2Title": "Công An Hà Nội",
-        "streamLink": "FAST SERVER,,https://www.rtmpcdn.com/live/d106d59a-1181-4bf2-98ec-a507525222a0.m3u8,) SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GMMM.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Elite",
-        "matchTime": "2026-12-01 16:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3146/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2934/image",
-        "team1Title": "Vissel Kobe",
-        "team2Title": "Newcastle Jets",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel5.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GMMMAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FAST SERVER,,https://www.rtmpcdn.com/live/4fc3ea04-fab4-4424-9870-24131febed95.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Elite",
-        "matchTime": "2026-12-01 16:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7650/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/41537/image",
-        "team1Title": "Pohang Steelers",
-        "team2Title": "Shanghai Port",
-        "streamLink": "HD QUALITY,,https://www.rtmpcdn.com/live/870853d6-7745-4f4f-a89b-edcb25525311.m3u8,) SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel15.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GMMMA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Türkiye Kupası",
-        "matchTime": "2026-12-01 16:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/800178/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3064/image",
-        "team1Title": "Gemlik Sümerbey Futbol",
-        "team2Title": "Çaykur Rizespor",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Friendly Match Women's",
-        "matchTime": "2026-12-01 18:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/370295/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/237894/image",
-        "team1Title": "Tanzania W",
-        "team2Title": "Kenya W",
-        "streamLink": "Link 1,,http://193.47.62.55/hls/G555A.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
