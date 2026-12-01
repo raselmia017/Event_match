@@ -81,16 +81,6 @@
     },
     {
         "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-02 00:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/24265/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/24264/image",
-        "team1Title": "Huesca",
-        "team2Title": "Girona FC",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel21.m3u8,) SD STREAM,,http://193.47.62.50/hls/oyyyqqqA.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
         "matchTime": "2026-12-02 01:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/6195/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/324871/image",
@@ -327,7 +317,7 @@
         "team1Title": "St. John's Red Storm",
         "team2Title": "Columbia Lions",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Copa Argentina",
@@ -2057,6 +2047,16 @@
         "team1Title": "Hapoel Ironi Kiryat Shmona",
         "team2Title": "Maccabi Tel Aviv",
         "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.50/hls/oyyy.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-02 00:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/24265/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/24264/image",
+        "team1Title": "Huesca",
+        "team2Title": "Girona FC",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) HD STREAM,,https://live3979.zundrixmediapipeline.com/live/channel21.m3u8,) SD STREAM,,http://193.47.62.50/hls/oyyyqqqA.m3u8",
         "isHot": false
     }
 ]
