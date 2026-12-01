@@ -30,16 +30,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BOXING | Monday Night RAW",
-        "matchTime": "2026-12-01 06:00:00",
-        "team1Logo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
-        "team2Logo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
-        "team1Title": "Monday Night RAW",
-        "team2Title": "Monday Night RAW",
-        "streamLink": "HD QUALITY.,,https://chatgpt.hereisman.net/playlist/58315/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) WWE RAW+ HD,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) WWE RAW+ HD 2,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) WWE HD,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) WWE RAW ATL,,https://admin2.formaturamaxi.com.br/wwealt.m3u8,) WWE HD,,https://edgestream2.pro/hls/zeuryuegn48.m3u8?|Referer=https://embedcenter.st/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/CUUUAAAK.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "AMERICAN FOOTBALL | NFL",
         "matchTime": "2026-12-01 07:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4415/image",
@@ -1547,6 +1537,16 @@
         "team1Title": "New Zealand",
         "team2Title": "India",
         "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) WILLOW SPORTS FHD.,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd|drmScheme=clearkey&drmLicense=43791556ff6b879056f156ce170c4597:940301c0276c3ff783397a48d3d2f43b,) WILLOW ALT,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd|drmScheme=clearkey&drmLicense=43791556ff6b879056f156ce170c4597:940301c0276c3ff783397a48d3d2f43b,) TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/qaqaqa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SONYLIV ENG - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796117147~acl=/*~id=66247498621851872449119842470220~hmac=f99d834669d1105ffafb5cf353681d61648abfc7c304359b1a9b07dc06d070e7,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8,) WILLOW ALT - AQ,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd|drmScheme=clearkey&drmLicense=43791556ff6b879056f156ce170c4597:940301c0276c3ff783397a48d3d2f43b,) SONYLIV HIN - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796117147~acl=/*~id=66247498621851872449119842470220~hmac=f99d834669d1105ffafb5cf353681d61648abfc7c304359b1a9b07dc06d070e7,) SONYLIV TAM - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_3011/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796117147~acl=/*~id=66247498621851872449119842470220~hmac=f99d834669d1105ffafb5cf353681d61648abfc7c304359b1a9b07dc06d070e7,) SONYLIV TEL - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_3011/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796117147~acl=/*~id=66247498621851872449119842470220~hmac=f99d834669d1105ffafb5cf353681d61648abfc7c304359b1a9b07dc06d070e7,) SONYLIV KAN - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_3011/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796117147~acl=/*~id=66247498621851872449119842470220~hmac=f99d834669d1105ffafb5cf353681d61648abfc7c304359b1a9b07dc06d070e7,) WILLOW S2 - AQ,,https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd|drmScheme=clearkey&drmLicense=43791556ff6b879056f156ce170c4597:940301c0276c3ff783397a48d3d2f43b",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BOXING | Monday Night RAW",
+        "matchTime": "2026-12-01 06:00:00",
+        "team1Logo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
+        "team2Logo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
+        "team1Title": "Monday Night RAW",
+        "team2Title": "Monday Night RAW",
+        "streamLink": "HD QUALITY.,,https://chatgpt.hereisman.net/playlist/58315/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) WWE RAW+ HD,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) WWE RAW+ HD 2,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) WWE HD,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) WWE RAW ATL,,https://admin2.formaturamaxi.com.br/wwealt.m3u8,) WWE HD,,https://edgestream2.pro/hls/zeuryuegn48.m3u8?|Referer=https://embedcenter.st/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/CUUUAAAK.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
