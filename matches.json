@@ -82,16 +82,6 @@
     {
         "eventTitle": "FOOTBALL | U17 World Championship",
         "matchTime": "2026-12-01 18:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/22578/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/323076/image",
-        "team1Title": "Australia U17",
-        "team2Title": "Senegal U17",
-        "streamLink": "HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel13.m3u8?,) LOW SERVER,,http://193.47.62.55/hls/G555AAAAQ.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | U17 World Championship",
-        "matchTime": "2026-12-01 18:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/203876/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/316489/image",
         "team1Title": "Mali U17",
@@ -130,16 +120,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | U17 World Championship",
-        "matchTime": "2026-12-01 19:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/22478/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/468402/image",
-        "team1Title": "Serbia U17",
-        "team2Title": "China U17",
-        "streamLink": "FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/G555AAAAQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | International League T20",
         "matchTime": "2026-12-01 20:30:00",
         "team1Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
@@ -156,7 +136,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/48835/image",
         "team1Title": "Greece U17",
         "team2Title": "Ecuador U17",
-        "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) DSPORTS2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?|Referer=https://xlz.domainkqt.cc/,) D Sports ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) SD STREAM,,http://193.47.62.55/hls/G555AAAAQQ.m3u8",
+        "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) DSPORTS2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/G555AAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?|Referer=https://xlz.domainkqt.cc/,) D Sports ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504",
         "isHot": true
     },
     {
@@ -176,7 +156,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/22592/image",
         "team1Title": "Egypt U17",
         "team2Title": "Colombia U17",
-        "streamLink": "DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW SERVER,,http://193.47.62.55/hls/G555AAAAQ.m3u8",
+        "streamLink": "DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/G555AAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -186,7 +166,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/6362/image",
         "team1Title": "Isparta 32 Spor",
         "team2Title": "Alanyaspor",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GMMMAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -196,7 +176,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/37321/image",
         "team1Title": "Venezuela U17",
         "team2Title": "Algeria U17",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW SERVER,,http://193.47.62.55/hls/G555AAAAQQQ.m3u8",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/G555AAAAQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -206,7 +186,27 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1077159/image",
         "team1Title": "France U17",
         "team2Title": "Uganda U17",
-        "streamLink": "FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) LOW SERVER,,http://193.47.62.55/hls/G555AAAAQQQQ.m3u8",
+        "streamLink": "FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/G555AAAAQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel5.m3u8?|Referer=https://xlz.domainkqt.cc/",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | World Championship Women Qual.",
+        "matchTime": "2026-12-01 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/37373/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/32484/image",
+        "team1Title": "Slovenia",
+        "team2Title": "Netherlands",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | World Championship Women Qual.",
+        "matchTime": "2026-12-01 22:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/21802/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/22025/image",
+        "team1Title": "Finland",
+        "team2Title": "Italy",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -217,7 +217,7 @@
         "team1Title": "Holstein Kiel",
         "team2Title": "1. FC Köln",
         "streamLink": "DSPORTS+ ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd|drmScheme=clearkey&drmLicense=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f,) NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) TOP EVENTO (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | DFB Pokal",
@@ -227,7 +227,47 @@
         "team1Title": "VfB Stuttgart",
         "team2Title": "SG Dynamo Dresden",
         "streamLink": "DSPORTS2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) TOP EVENTO (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": false
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | World Championship Women Qual.",
+        "matchTime": "2026-12-01 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22026/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/22028/image",
+        "team1Title": "Poland",
+        "team2Title": "Ireland",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | World Championship Women Qual.",
+        "matchTime": "2026-12-01 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22027/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/22024/image",
+        "team1Title": "Portugal",
+        "team2Title": "Iceland",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | World Championship Women Qual.",
+        "matchTime": "2026-12-01 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/32483/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7415/image",
+        "team1Title": "Ukraine",
+        "team2Title": "England",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Cyprus League by Stoiximan",
+        "matchTime": "2026-12-01 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3404/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3407/image",
+        "team1Title": "AEK Larnaca",
+        "team2Title": "AEL Limassol",
+        "streamLink": "",
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | King's Cup",
@@ -256,6 +296,16 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3085/image",
         "team1Title": "Karabük İdman Yurdu FK",
         "team2Title": "Konyaspor",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | World Championship Women Qual.",
+        "matchTime": "2026-12-02 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/38103/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34014/image",
+        "team1Title": "Switzerland",
+        "team2Title": "Austria",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
@@ -337,6 +387,26 @@
         "team1Title": "Albacete Balompié",
         "team2Title": "UD Las Palmas",
         "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | World Championship Women Qual.",
+        "matchTime": "2026-12-02 01:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34015/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7422/image",
+        "team1Title": "Wales",
+        "team2Title": "Norway",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | World Championship Women Qual.",
+        "matchTime": "2026-12-02 01:25:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/37372/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7423/image",
+        "team1Title": "Scotland",
+        "team2Title": "Sweden",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -1687,6 +1757,16 @@
         "team1Title": "Carolina Panthers",
         "team2Title": "Tampa Bay Buccaneers",
         "streamLink": "TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) NFL SERVER+ HD,,https://chatgpt.hereisman.net/playlist/61532/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 2,,https://chatgpt.hereisman.net/playlist/61531/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 3,,https://chatgpt.hereisman.net/playlist/61530/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 4,,https://chatgpt.hereisman.net/playlist/61529/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 5,,https://chatgpt.hereisman.net/playlist/61528/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) QUALITY (USE VPN),,http://193.47.62.59/hls/3FFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/3FFFX.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-12-01 19:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22478/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/468402/image",
+        "team1Title": "Serbia U17",
+        "team2Title": "China U17",
+        "streamLink": "FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/G555AAAAQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
