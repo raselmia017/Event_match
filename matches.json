@@ -706,7 +706,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/36360/image",
         "team1Title": "Bayer 04 Leverkusen",
         "team2Title": "RB Leipzig",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -716,7 +716,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2538/image",
         "team1Title": "1. FC Kaiserslautern",
         "team2Title": "SC Freiburg",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-02 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2869/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4488/image",
+        "team1Title": "AD Ceuta",
+        "team2Title": "Cádiz",
+        "streamLink": "SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -727,6 +737,86 @@
         "team1Title": "Real Sociedad",
         "team2Title": "Real Madrid",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-03 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/24363/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2839/image",
+        "team1Title": "UE Sant Andreu",
+        "team2Title": "Eibar",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-03 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/25403/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2832/image",
+        "team1Title": "Club Portugalete",
+        "team2Title": "Deportivo de A Coruña",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-03 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2868/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5067/image",
+        "team1Title": "Cultural Leonesa",
+        "team2Title": "CD Castellón",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-03 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2858/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/33779/image",
+        "team1Title": "Almería",
+        "team2Title": "Granada",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-03 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/24335/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2852/image",
+        "team1Title": "CE Sabadell",
+        "team2Title": "Sporting Gijón",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-03 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/47321/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2822/image",
+        "team1Title": "CD Eldense",
+        "team2Title": "CD Tenerife",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-03 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/24379/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2831/image",
+        "team1Title": "Zamora CF",
+        "team2Title": "Real Valladolid",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-03 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/35092/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2845/image",
+        "team1Title": "Mirandés",
+        "team2Title": "Leganés",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -756,7 +846,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/7/image",
         "team1Title": "Chelsea",
         "team2Title": "Crystal Palace",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -766,7 +856,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/41/image",
         "team1Title": "Liverpool FC",
         "team2Title": "Sunderland",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -776,7 +866,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2673/image",
         "team1Title": "Eintracht Frankfurt",
         "team2Title": "Borussia Dortmund",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -790,6 +880,66 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-03 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2348/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2359/image",
+        "team1Title": "St. Johnstone",
+        "team2Title": "St. Mirren",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-03 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2347/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2354/image",
+        "team1Title": "Kilmarnock",
+        "team2Title": "Hibernian",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-03 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2357/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2352/image",
+        "team1Title": "Dundee FC",
+        "team2Title": "Celtic",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-03 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2353/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2355/image",
+        "team1Title": "Heart of Midlothian",
+        "team2Title": "Aberdeen",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-03 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2351/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2349/image",
+        "team1Title": "Rangers",
+        "team2Title": "Dundee United",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-03 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2363/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2346/image",
+        "team1Title": "Falkirk FC",
+        "team2Title": "Motherwell",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Coppa Italia",
         "matchTime": "2026-12-03 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2704/image",
@@ -797,6 +947,36 @@
         "team1Title": "Como",
         "team2Title": "Cremonese",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-03 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/24364/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2819/image",
+        "team1Title": "Sestao River",
+        "team2Title": "Villarreal",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-03 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/202074/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2826/image",
+        "team1Title": "Rayo Majadahonda",
+        "team2Title": "Mallorca",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-03 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/263549/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2821/image",
+        "team1Title": "Arosa SC",
+        "team2Title": "Celta Vigo",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -866,7 +1046,27 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/36837/image",
         "team1Title": "Boca Juniors",
         "team2Title": "Club Atlético Platense",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Sheffield Shield",
+        "matchTime": "2026-12-03 05:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187751/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187752/image",
+        "team1Title": "New South Wales",
+        "team2Title": "Western Australia",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Sheffield Shield",
+        "matchTime": "2026-12-03 05:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187749/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187753/image",
+        "team1Title": "Victoria",
+        "team2Title": "Queensland",
+        "streamLink": "SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -890,6 +1090,126 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | MLS",
+        "matchTime": "2026-12-03 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2511/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/39833/image",
+        "team1Title": "New England Revolution",
+        "team2Title": "Philadelphia Union",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Sheffield Shield",
+        "matchTime": "2026-12-03 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187750/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187748/image",
+        "team1Title": "South Australia",
+        "team2Title": "Tasmania",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
+        "matchTime": "2026-12-03 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1999/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1961/image",
+        "team1Title": "Red Bull Bragantino",
+        "team2Title": "Fluminense",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
+        "matchTime": "2026-12-03 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1968/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1958/image",
+        "team1Title": "Santos",
+        "team2Title": "Botafogo",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
+        "matchTime": "2026-12-03 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1974/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1962/image",
+        "team1Title": "Vasco da Gama",
+        "team2Title": "Vitória",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
+        "matchTime": "2026-12-03 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1963/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1982/image",
+        "team1Title": "Palmeiras",
+        "team2Title": "Coritiba",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
+        "matchTime": "2026-12-03 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1954/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1966/image",
+        "team1Title": "Cruzeiro",
+        "team2Title": "Internacional",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
+        "matchTime": "2026-12-03 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5926/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/21982/image",
+        "team1Title": "Grêmio",
+        "team2Title": "Mirassol",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
+        "matchTime": "2026-12-03 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5981/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/21845/image",
+        "team1Title": "Flamengo",
+        "team2Title": "Chapecoense",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
+        "matchTime": "2026-12-03 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2012/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1957/image",
+        "team1Title": "Remo",
+        "team2Title": "Corinthians",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
+        "matchTime": "2026-12-03 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1955/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1977/image",
+        "team1Title": "Bahia",
+        "team2Title": "Atlético Mineiro",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Campeonato Brasileiro Série A",
+        "matchTime": "2026-12-03 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1967/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1981/image",
+        "team1Title": "Athletico",
+        "team2Title": "São Paulo",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "WWE | AEW Dynamite",
         "matchTime": "2026-12-03 07:00:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
@@ -900,6 +1220,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Liga MX, Apertura",
+        "matchTime": "2026-12-03 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1931/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1947/image",
+        "team1Title": "CD Toluca",
+        "team2Title": "Cruz Azul",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
         "eventTitle": "CRICKET | BBL Women's",
         "matchTime": "2026-12-03 14:10:00",
         "team1Logo": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
@@ -907,6 +1237,16 @@
         "team1Title": "BBL Women's",
         "team2Title": "BBL Women's",
         "streamLink": "WILLOW - FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcmx4v563a/out/v1/3d4b73d572d14dd596bb4d7d9ea44505/cenc.mpd|drmScheme=clearkey&drmLicense=bbd5e928e4789ed5f723c6e25608e244:5a8999448bd8113d4b59715dd1ae73a1,) SKY CRICKET - FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bcmx4v563a/out/v1/3d4b73d572d14dd596bb4d7d9ea44505/cenc.mpd|drmScheme=clearkey&drmLicense=bbd5e928e4789ed5f723c6e25608e244:5a8999448bd8113d4b59715dd1ae73a1,) WILLOW HD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Women's Big Bash League",
+        "matchTime": "2026-12-03 14:10:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/274890/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/274884/image",
+        "team1Title": "Perth Scorchers Women",
+        "team2Title": "Brisbane Heat Women",
+        "streamLink": "SM IPTV Live,,Ok",
         "isHot": false
     },
     {
