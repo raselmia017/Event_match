@@ -40,26 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Americas",
-        "matchTime": "2026-12-01 05:10:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6126/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/36224/image",
-        "team1Title": "Brazil",
-        "team2Title": "Mexico",
-        "streamLink": "SPORTV BR+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/jjjjAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-01 05:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34598/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/86830/image",
-        "team1Title": "Connecticut Huskies",
-        "team2Title": "Rider Broncs",
-        "streamLink": "FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
-        "isHot": true
-    },
-    {
         "eventTitle": "BOXING | Monday Night RAW",
         "matchTime": "2026-12-01 06:00:00",
         "team1Logo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
@@ -76,7 +56,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3417/image",
         "team1Title": "Detroit Pistons",
         "team2Title": "Denver Nuggets",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61540\\/load-playlist,) SM IPTV Live,,https://live-pull.aisports.mobi/moviebox/3335387980671378472/playlist.m3u8?sign=0f5d00d11648c5b0993e7041c953dd64&t=1796035365,) SD STREAM,,http://193.47.62.59/hls/JJIIIA.m3u8",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61544/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/JJIIIA.m3u8|Referer=http://www.fawanews.sc/,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61540\\/load-playlist,) SM IPTV Live,,https://live-pull.aisports.mobi/moviebox/3335387980671378472/playlist.m3u8?sign=0f5d00d11648c5b0993e7041c953dd64&t=1796035365",
         "isHot": true
     },
     {
@@ -86,7 +66,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3431/image",
         "team1Title": "Charlotte Hornets",
         "team2Title": "Washington Wizards",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61538\\/load-playlist,) SD STREAM,,http://193.47.62.44/hls/JJIII.m3u8",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61538/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD,,https://www.rtmpcdn.com/live/5c379cc6-6165-4373-be82-6a90265bc436.m3u8|Referer=http://www.fawanews.sc/,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/JJIII.m3u8|Referer=http://www.fawanews.sc/,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61538\\/load-playlist",
         "isHot": true
     },
     {
@@ -126,7 +106,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3427/image",
         "team1Title": "Houston Rockets",
         "team2Title": "Los Angeles Lakers",
-        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
+        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61550/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/JJIIIAAA.m3u8|Referer=http://www.fawanews.sc/,) SM IPTV Live,,Ok",
         "isHot": true
     },
     {
@@ -136,7 +116,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3418/image",
         "team1Title": "Brooklyn Nets",
         "team2Title": "Oklahoma City Thunder",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61552/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/JJIIIAA.m3u8|Referer=http://www.fawanews.sc/,) SM IPTV Live,,Ok",
         "isHot": true
     },
     {
@@ -166,7 +146,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3422/image",
         "team1Title": "Dallas Mavericks",
         "team2Title": "Boston Celtics",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61558/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net/new-stream-embed/61558?ad=111,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/JJIIIAAAQ.m3u8|Referer=http://www.fawanews.sc/,) SM IPTV Live,,Ok",
         "isHot": true
     },
     {
@@ -176,7 +156,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3429/image",
         "team1Title": "Milwaukee Bucks",
         "team2Title": "San Antonio Spurs",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61555/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net/new-stream-embed/61555?ad=111,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/JJIIIAAAQQ.m3u8|Referer=http://www.fawanews.sc/,) SM IPTV Live,,Ok",
         "isHot": true
     },
     {
@@ -186,7 +166,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/6141/image",
         "team1Title": "Colombia",
         "team2Title": "USA",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/jjjjAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "HD QUALITY,,https://chatgpt.hereisman.net/playlist/61525/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER TV+ HD,,http://193.47.62.41/hls/jjjjAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -196,7 +176,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4388/image",
         "team1Title": "Carolina Panthers",
         "team2Title": "Tampa Bay Buccaneers",
-        "streamLink": "TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) NFL SERVER+ HD,,https://chatgpt.hereisman.net/playlist/61512/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 2,,https://chatgpt.hereisman.net/playlist/61505/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 3,,https://chatgpt.hereisman.net/playlist/61506/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 4,,https://chatgpt.hereisman.net/playlist/61507/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 5,,https://chatgpt.hereisman.net/playlist/61508/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/JJ888.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) QUALITY (USE VPN),,http://193.47.62.50/hls/JJ888Q.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
+        "streamLink": "TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) NFL SERVER+ HD,,https://chatgpt.hereisman.net/playlist/61532/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 2,,https://chatgpt.hereisman.net/playlist/61531/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 3,,https://chatgpt.hereisman.net/playlist/61530/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 4,,https://chatgpt.hereisman.net/playlist/61529/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) NFL SERVER+ HD 5,,https://chatgpt.hereisman.net/playlist/61528/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) QUALITY (USE VPN),,http://193.47.62.59/hls/3FFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/3FFFX.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
         "isHot": true
     },
     {
@@ -1657,6 +1637,26 @@
         "team1Title": "Chile",
         "team2Title": "Dominican Republic",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/jjjjAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | FIBA World Cup Qualification, Americas",
+        "matchTime": "2026-12-01 05:10:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6126/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/36224/image",
+        "team1Title": "Brazil",
+        "team2Title": "Mexico",
+        "streamLink": "SPORTV BR+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/jjjjAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-01 05:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34598/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86830/image",
+        "team1Title": "Connecticut Huskies",
+        "team2Title": "Rider Broncs",
+        "streamLink": "FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
         "isHot": false
     }
 ]
