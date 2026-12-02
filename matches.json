@@ -76,7 +76,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3138/image",
         "team1Title": "Jeonbuk Hyundai Motors",
         "team2Title": "Gamba Osaka",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QRRRAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8,) SM IPTV Live,,Ok,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4248774_english_hls_008499c5e251607_1ta-di_h264/index.m3u8",
+        "streamLink": "SERVER+ HD,,https://www.rtmpcdn.com/live/c36ab8cf-d991-4f89-b7ca-b29529f2df45.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QRRRAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8,) SM IPTV Live,,Ok,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4248774_english_hls_008499c5e251607_1ta-di_h264/index.m3u8",
         "isHot": true
     },
     {
@@ -86,7 +86,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/64289/image",
         "team1Title": "Thể Công - Viettel",
         "team2Title": "Persib Bandung",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QRRRA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8,) SM IPTV Live,,Ok,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4249041_english_hls_ca5f2a2fb134213_1ta-di_h264/index.m3u8",
+        "streamLink": "SERVER+ HD,,https://www.rtmpcdn.com/live/e2d42419-8611-486a-89f8-876b3ee8d7df.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QRRRA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8,) SM IPTV Live,,Ok,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4249041_english_hls_ca5f2a2fb134213_1ta-di_h264/index.m3u8",
         "isHot": true
     },
     {
@@ -96,7 +96,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5970/image",
         "team1Title": "FC Seoul",
         "team2Title": "Melbourne Victory",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QRRR.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SPORTDIGITAL FUSSBALL AQ,,https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8,) SM IPTV Live,,Ok,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4249042_english_hls_b9aac4bf7841779_1ta-di_h264/index.m3u8",
+        "streamLink": "SERVER+ HD,,https://www.rtmpcdn.com/live/526f2778-f59b-4b0d-a782-6300e6a4307c.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QRRR.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SPORTDIGITAL FUSSBALL AQ,,https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8,) SM IPTV Live,,Ok,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4249042_english_hls_b9aac4bf7841779_1ta-di_h264/index.m3u8",
         "isHot": true
     },
     {
@@ -117,6 +117,16 @@
         "team1Title": "ILT T20",
         "team2Title": "ILT T20",
         "streamLink": "WILLOW - AQ,,https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/cxfcfrnalk/out/v1/666c91957d0d424fb24d08c7770654c5/cenc.mpd|drmScheme=clearkey&drmLicense=6bc8a80011521a1fc49d2aa25be34b59:6d333f4a84766ce420e0cc83a5796d47,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) TAMASHA PRO AQ,,https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8,) ZEE ZEST IN,,https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd|drmScheme=clearkey&drmLicense=ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735,) UNITE8 SPORTS IN,,https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd|drmScheme=clearkey&drmLicense=d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f,) FANCODE [IND],,https://in-mc-vod.fancode.com/mumbai/4251063_english_hls_d93f0a5fe437988_1ta-di_h264/index.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Kenya Premier League",
+        "matchTime": "2026-12-02 17:00:00",
+        "team1Logo": "https://pbs.twimg.com/profile_images/1546980409699102720/gU1veo3__400x400.jpg",
+        "team2Logo": "https://pbs.twimg.com/profile_images/1546980409699102720/gU1veo3__400x400.jpg",
+        "team1Title": "Migori",
+        "team2Title": "3K FC",
+        "streamLink": "Link 1,,http://193.47.62.41/hls/G666AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
