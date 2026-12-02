@@ -1,82 +1,12 @@
 [
     {
         "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-11-29 02:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/50/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/42/image",
-        "team1Title": "Brentford",
-        "team2Title": "Arsenal",
-        "streamLink": "PEACOCK ENG FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zgm6jttwaf/out/v1/db8c1e7b68bc42c0bd4780a384687971/cenc.mpd|drmScheme=clearkey&drmLicense=ee5f3c18b5a75e9c5961b71d78fdc463:e466fa79fc34974ca628607eea12df51,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7,) PEACOCK+ HD,,https://chatgpt.hereisman.net/playlist/61664/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) ARABIC TV+ HD,,https://a.korax90.co/my/333/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/ppppaaqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) PEACOCK - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zgm6jttwaf/out/v1/db8c1e7b68bc42c0bd4780a384687971/cenc.mpd|drmScheme=clearkey&drmLicense=ee5f3c18b5a75e9c5961b71d78fdc463:e466fa79fc34974ca628607eea12df51,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7,) SKY SPORT PL - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m636pbwdoj/out/v1/2a8e0906b64d4fdc8799a6f301103cd1/cenc.mpd|drmScheme=clearkey&drmLicense=f404176af313f74c520521b7a6d76156:c120d435e609973b7ab055256ea669be,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61664\\/load-playlist-multi",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-11-29 02:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/40/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/48/image",
-        "team1Title": "Aston Villa",
-        "team2Title": "Everton",
-        "streamLink": "PEACOCK ENG FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ed99zbgbo5/out/v1/f473619efde54d95bb1737146587c23f/cenc.mpd|drmScheme=clearkey&drmLicense=56363388d14143c2bafa806d10a03a64:eedfc44c66b59ac590a93bf665f4f5cf,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qeoswmymcz/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd|drmScheme=clearkey&drmLicense=409619e43a1982a4a64d87af0008b6e7:0d0f5f67c86baf9bf7bdd1c45a60777a,) PEACOCK+ HD,,https://chatgpt.hereisman.net/playlist/61663/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) ARABIC HD,,https://a.korax90.co/my/888/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) FASTER QUALITY,,https://live-pull.aisports.mobi/moviebox/6661294759296255848/playlist.m3u8?sign=2c54f6d035b72466bb5f0432cc02e42f&t=1796243385|Referer=https://sportslivenow.top/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/ppppaa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) PEACOCK - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ed99zbgbo5/out/v1/f473619efde54d95bb1737146587c23f/cenc.mpd|drmScheme=clearkey&drmLicense=56363388d14143c2bafa806d10a03a64:eedfc44c66b59ac590a93bf665f4f5cf,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qeoswmymcz/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd|drmScheme=clearkey&drmLicense=409619e43a1982a4a64d87af0008b6e7:0d0f5f67c86baf9bf7bdd1c45a60777a,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61663\\/load-playlist-multi",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-11-29 02:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/39/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/35/image",
-        "team1Title": "Newcastle United",
-        "team2Title": "Manchester United",
-        "streamLink": "FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1vi3wqjtqr/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd|drmScheme=clearkey&drmLicense=aff6ac203de4d7d146f50b17aed9ba9b:a68d7270e688efeac7ccb630bd041c71,) SKY SPORT PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gtq6ajvyxl/out/v1/5c522b4407bf46ffa06d4cec71c042e9/cenc.mpd|drmScheme=clearkey&drmLicense=09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39,) MAX LIVE HD,,https://chatgpt.hereisman.net/playlist/61666/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SKY SPORTS EPL - FHD,,https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=,) ARABIC TV+ HD,,https://a.korax90.co/my/222/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) FASTER TV,,https://live-pull.aisports.mobi/moviebox/1617263176641300328/playlist.m3u8?sign=2b23305c1908f23fdf2e71f56373de7c&t=1796243487|Referer=https://sportslivenow.top/,) SKY SPORTS EPL,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/rfff.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1vi3wqjtqr/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd|drmScheme=clearkey&drmLicense=aff6ac203de4d7d146f50b17aed9ba9b:a68d7270e688efeac7ccb630bd041c71,) SKY SPORT PL - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gtq6ajvyxl/out/v1/5c522b4407bf46ffa06d4cec71c042e9/cenc.mpd|drmScheme=clearkey&drmLicense=09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61666\\/load-playlist-multi,) SKY SPORTS PL HD,,https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-11-29 02:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/60/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/30/image",
-        "team1Title": "Bournemouth",
-        "team2Title": "Brighton & Hove Albion",
-        "streamLink": "PEACOCK ENG FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4fbzcibgim/out/v1/f07379ac9b3845388f602744a2915d2d/cenc.mpd|drmScheme=clearkey&drmLicense=e0c50347631d6de34427e022ff1da835:17a783f7ce1b3ac6561c0a6699417e1c,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rpksv3lz9v/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd|drmScheme=clearkey&drmLicense=424ddbbc3792dbd8f3a2cbc6f8ab7aac:f222bf860759527eb55a74a4f03851b2,) SKY SPORTS TENNIS - FHD,,https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=8W3-qi6L4hzOhynVnQ1rXw&e=2075285627&scheme=https,) ARABIC TV+ HD,,https://a.korax90.co/my/777/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) FASTER QUALITY,,https://live-pull.aisports.mobi/moviebox/176111295882741608/playlist.m3u8?sign=670b6fd810b172c6d47cb80e499a36c2&t=1796243426|Referer=https://sportslivenow.top/,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/ppppaaq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/61665/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) PEACOCK - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4fbzcibgim/out/v1/f07379ac9b3845388f602744a2915d2d/cenc.mpd|drmScheme=clearkey&drmLicense=e0c50347631d6de34427e022ff1da835:17a783f7ce1b3ac6561c0a6699417e1c,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rpksv3lz9v/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd|drmScheme=clearkey&drmLicense=424ddbbc3792dbd8f3a2cbc6f8ab7aac:f222bf860759527eb55a74a4f03851b2,) SKY SPORT PL - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dlpfwbjuwt/out/v1/579f29250cb442eabe7373881b63c069/cenc.mpd|drmScheme=clearkey&drmLicense=ef8a6077283050a6a76aede9ef67c626:e0c1db5421d2de25a61547fa92802b36,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61665\\/load-playlist-multi",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-01 01:28:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/44/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/41/image",
-        "team1Title": "Liverpool FC",
-        "team2Title": "Sunderland",
-        "streamLink": "FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/piqxil2msx/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd|drmScheme=clearkey&drmLicense=50fd949bc2c4da728257e2198a78d2ce:8ca9de2eab52e4d547b2a75e29165ee3,) SKY SPORT PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4009rq8keo/out/v1/d8649e65c27f491eb479eb5f8040bdc2/cenc.mpd|drmScheme=clearkey&drmLicense=73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1,) FUBO SPORTS ALT,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/piqxil2msx/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd|drmScheme=clearkey&drmLicense=50fd949bc2c4da728257e2198a78d2ce:8ca9de2eab52e4d547b2a75e29165ee3,) NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) USA NETWORK+ HD,,https://chatgpt.hereisman.net/playlist/61660/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) ARABIC TV+ HD,,https://a.korax90.co/my/444/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/ooooAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/piqxil2msx/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd|drmScheme=clearkey&drmLicense=50fd949bc2c4da728257e2198a78d2ce:8ca9de2eab52e4d547b2a75e29165ee3,) SKY SPORT PL - AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61660\\/load-playlist-multi",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-01 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/17/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34/image",
-        "team1Title": "Manchester City",
-        "team2Title": "Leeds United",
-        "streamLink": "PEACOCK ENG FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dtlgyr6nbm/out/v1/b03dfa2aba7d4836b0c68334db524a5d/cenc.mpd|drmScheme=clearkey&drmLicense=05e6a1a49981d705b725fd27107f06af:20f01b852169aa801b79c277399f0493,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd|drmScheme=clearkey&drmLicense=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298,) PARAMOUNT+ HD,,https://chatgpt.hereisman.net/playlist/61659/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) ARABIC TV+ HD,,https://a.korax90.co/my/666/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) FASTER QUALITY,,https://live-pull.aisports.mobi/moviebox/8658641194035070824/playlist.m3u8?sign=4f640b1d361ab16654cf3211b5494477&t=1796240305|Referer=https://sportslivenow.top/,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/ooooAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) PEACOCK - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dtlgyr6nbm/out/v1/b03dfa2aba7d4836b0c68334db524a5d/cenc.mpd|drmScheme=clearkey&drmLicense=05e6a1a49981d705b725fd27107f06af:20f01b852169aa801b79c277399f0493,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd|drmScheme=clearkey&drmLicense=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298,) SKY SPORT PL - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5c52hx2xgb/out/v1/bfba4ade9a4e461abced445f84834e4a/cenc.mpd|drmScheme=clearkey&drmLicense=0f50911ca94963e80ce59a189d4b90aa:436e241be2a8fe317e45cc7a9a3115ab,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61659\\/load-playlist-multi,) HD SERVER,,https://play.aarray.cn/rrty/hd-zh-1-4558568_gqzm.m3u8?auth_key=1796242509-0-0-8990816d90fd72e4e4ee7fd9088dd63d&token=e76bae531c5a6e96&device=4&platform=rrty",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
         "matchTime": "2026-12-01 01:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/96/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/14/image",
         "team1Title": "Hull City",
         "team2Title": "Nottingham Forest",
         "streamLink": "PEACOCK ENG FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/immhvrx9co/out/v1/e9af8e1a78de41a7850c58e09b6ee651/cenc.mpd|drmScheme=clearkey&drmLicense=20ef9d88c4bd8e01cea825581130e9a8:7fc06251ac6da74c05009f5616156933,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zligoyfhri/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd|drmScheme=clearkey&drmLicense=c43cc678593742b24d66468d609a83ba:17632c02d604bc390564aff4eb3e806b,) ARABIC TV+ HD,,https://a.korax90.co/my/999/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) FASTER QUALITY,,https://live-pull.aisports.mobi/moviebox/5076027690461841256/playlist.m3u8?sign=4dcbb6b3cb83e381a686e531fc2e9b06&t=1796240305|Referer=https://sportslivenow.top/,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/ooooAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) PEACOCK - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dtlgyr6nbm/out/v1/b03dfa2aba7d4836b0c68334db524a5d/cenc.mpd|drmScheme=clearkey&drmLicense=05e6a1a49981d705b725fd27107f06af:20f01b852169aa801b79c277399f0493,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zligoyfhri/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd|drmScheme=clearkey&drmLicense=c43cc678593742b24d66468d609a83ba:17632c02d604bc390564aff4eb3e806b,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61661\\/load-playlist-multi,) HD SERVER,,https://play.aarray.cn/rrty/hd-zh-1-4558563_gqzm.m3u8?auth_key=1796242508-0-0-f0fe237d0d6ece6e8638d1e533993fc4&token=b69beba0c2f1b2d8&device=4&platform=rrty",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-01 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/38/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7/image",
-        "team1Title": "Chelsea",
-        "team2Title": "Crystal Palace",
-        "streamLink": "PEACOCK ENG FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i3xjsv4yf9/out/v1/f80d66269b7949eb81e843155be6f64b/cenc.mpd|drmScheme=clearkey&drmLicense=859b81b00fee900837b9e357e125d5a2:5ad61da7fa942289343e52bc1b25af5c,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d9pjraagpr/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd|drmScheme=clearkey&drmLicense=c9d710c63c2d1aa8d74ad033cf738a40:a26a62f05bd472a1509518666892d0be,) SKY SPORTS CRICKET+ FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) PEACOCK TV+ HD,,https://chatgpt.hereisman.net/playlist/61658/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) ARABIC TV+ HD,,https://a.korax90.co/my/555/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) FASTER QUALITY,,https://live-pull.aisports.mobi/moviebox/device02/playlist.m3u8?sign=0ebe6b305f3e6e81d04045502d48d5be&t=1796240245|Referer=https://sportslivenow.top/,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/ooooA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) PEACOCK - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i3xjsv4yf9/out/v1/f80d66269b7949eb81e843155be6f64b/cenc.mpd|drmScheme=clearkey&drmLicense=859b81b00fee900837b9e357e125d5a2:5ad61da7fa942289343e52bc1b25af5c,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d9pjraagpr/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd|drmScheme=clearkey&drmLicense=c9d710c63c2d1aa8d74ad033cf738a40:a26a62f05bd472a1509518666892d0be,) SKY SPORT EPL - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61658\\/load-playlist-multi,) LOW SERVER,,http://193.47.62.44/hls/ooooA.m3u8",
         "isHot": true
     },
     {
@@ -146,7 +76,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2836/image",
         "team1Title": "FC Barcelona",
         "team2Title": "Atlético Madrid",
-        "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) D SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1ealoi7maj/out/v1/5501bfb868c4482b9306f3c2a5ef5ee8/cenc.mpd|drmScheme=clearkey&drmLicense=8b92d142ab56a05f1b7d78381435ce44:0ed3529900dac498e78f5b959bdabf4c,) CazéTV BR FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd|drmScheme=clearkey&drmLicense=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4,) WATCHPARTY FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7nyg9pgrjh/out/v1/c0f4d8ddc33844a1abd5ef716d2544e0/cenc.mpd|drmScheme=clearkey&drmLicense=009cb87c757a3c6e4e668ac9f615d8d0:37bd2eca8e6342d8bfed0509e43b7cc1,) DOUBLEHEADER FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7zx03i7x7q/out/v1/f3248326b4eb453bb673d71f6febb5a1/cenc.mpd|drmScheme=clearkey&drmLicense=b3b715f93563b39a791819ed4fa29275:4c7c698b470e475e79b06497803aace3,) beIN ARABIC HD,,https://y.kkkooora1.com/cdn/live3/master.m3u8,) ARABIC TV+ HD,,https://a.korax90.co/my/111/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) BeIN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca,) ESPN DEPORTES HD,,https://chatgpt.hereisman.net/playlist/61668/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) ESPN SPORTS HD,,https://chatgpt.hereisman.net/playlist/61667/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) FANCODE SD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd|drmScheme=clearkey&drmLicense=286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/rfffa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1ealoi7maj/out/v1/5501bfb868c4482b9306f3c2a5ef5ee8/cenc.mpd|drmScheme=clearkey&drmLicense=8b92d142ab56a05f1b7d78381435ce44:0ed3529900dac498e78f5b959bdabf4c,) FANCODE SD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd|drmScheme=clearkey&drmLicense=286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) ESPN SPORTS HD,,https://chatgpt.hereisman.net/playlist/61667/load-playlist-multi?,) ESPN DEPORTES HD,,https://chatgpt.hereisman.net/playlist/61668/load-playlist-multi?,) BeIN Arabic HD,,https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8,) LOW SERVER,,http://193.47.62.44/hls/rfffa.m3u8",
+        "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) D SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1ealoi7maj/out/v1/5501bfb868c4482b9306f3c2a5ef5ee8/cenc.mpd|drmScheme=clearkey&drmLicense=8b92d142ab56a05f1b7d78381435ce44:0ed3529900dac498e78f5b959bdabf4c,) CazéTV BR FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd|drmScheme=clearkey&drmLicense=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4,) WATCHPARTY FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7nyg9pgrjh/out/v1/c0f4d8ddc33844a1abd5ef716d2544e0/cenc.mpd|drmScheme=clearkey&drmLicense=009cb87c757a3c6e4e668ac9f615d8d0:37bd2eca8e6342d8bfed0509e43b7cc1,) DOUBLEHEADER FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7zx03i7x7q/out/v1/f3248326b4eb453bb673d71f6febb5a1/cenc.mpd|drmScheme=clearkey&drmLicense=b3b715f93563b39a791819ed4fa29275:4c7c698b470e475e79b06497803aace3,) beIN ARABIC HD,,https://y.kkkooora1.com/cdn/live3/master.m3u8,) ARABIC TV+ HD,,https://a.korax90.co/my/111/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) BeIN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca,) ESPN DEPORTES HD,,https://chatgpt.hereisman.net/playlist/61668/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) ESPN SPORTS HD,,https://chatgpt.hereisman.net/playlist/61667/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) FANCODE SD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd|drmScheme=clearkey&drmLicense=286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/rfffa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -197,7 +127,7 @@
         "team1Title": "SmackDown",
         "team2Title": "SmackDown",
         "streamLink": "HD QUALITY + LIVE,,https://chatgpt.hereisman.net/playlist/61171/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY SMACK,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/MPMPMPAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) MULTI QUALITY,,https://chatgpt.hereisman.net/playlist/58881/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net/,) WWE SMACK+ HD,,https://chatgpt.hereisman.net/playlist/58881/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) WWE SMACK,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) WWE LIVE FHD,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) WWE LIVE FHD4,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) STREAM HD QUALITY,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) HD QUALITY SMK,,https://plex.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) SmackDown HD,,https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/smack.m3u8,) WWE LIVE FHD5,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) WWE LIVE FHD6,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8,) SPORT CAST FHD5,,https://melancholy.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) WWE LIVE FHD1,,https://acumen.loreofeldenring.site/dailymotion/live/playlist/1.m3u8,) USA TV (US VPN),,https://g001-sle-us-cmaf-prd-ak.pcdn03.cssott.com/Content/CMAF_OS1-CTR-4s-v2/Live/channel(12010340-12010340-4445585a62764)/master_2hr.mpd|drmScheme=clearkey&drmLicense=58551b13211b37d5b325d67e5c6cabef:3b4c3f8b4236fc57d66cdb54a606fe41,) SM IPTV WWE,,https://chatgpt.hereisman.net/playlist/54963/load-playlist.m3u8,) NETFLIX HD,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8,) NETFLIX SD,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8,) SM IPTV HD,,https://pz.ekkktb.workers.dev/?q=WWE vs wwe,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/58881\\/load-playlist,) SD STREAM,,http://193.47.62.41/hls/A555AAAAQQQ.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BOXING | AEW DYNAMIC",
@@ -207,7 +137,7 @@
         "team1Title": "AEW",
         "team2Title": "AEW",
         "streamLink": "TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) FOX SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd|drmScheme=clearkey&drmLicense=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426,) AEW LIVE FHD,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) HD QUALITY WWE,,https://chatgpt.hereisman.net/playlist/54227/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) AEW TV HD,,https://admin2.formaturamaxi.com.br/aew.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -217,7 +147,7 @@
         "team1Title": "Philadelphia 76ers",
         "team2Title": "Denver Nuggets",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -227,7 +157,7 @@
         "team1Title": "Detroit Pistons",
         "team2Title": "Memphis Grizzlies",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | MLS",
@@ -237,7 +167,7 @@
         "team1Title": "New England Revolution",
         "team2Title": "Philadelphia Union",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "OTHER | TENNIS | EVENTO",
@@ -650,6 +580,46 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-03 16:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2946/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/35607/image",
+        "team1Title": "Adelaide United",
+        "team2Title": "BG Pathum United",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-03 16:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3373/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/153474/image",
+        "team1Title": "Shanghai Shenhua",
+        "team2Title": "Preah Khan Reach Svay Rieng FC",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-12-03 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22616/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/22583/image",
+        "team1Title": "Italy U17",
+        "team2Title": "Belgium U17",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-12-03 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22594/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/22576/image",
+        "team1Title": "Croatia U17",
+        "team2Title": "Argentina U17",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
         "eventTitle": "CRICKET | International League T20",
         "matchTime": "2026-12-03 20:30:00",
         "team1Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
@@ -670,6 +640,46 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-12-03 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22586/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/48862/image",
+        "team1Title": "Brazil U17",
+        "team2Title": "Morocco U17",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-12-03 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22479/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/22476/image",
+        "team1Title": "Spain U17",
+        "team2Title": "Ireland U17",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | HNL",
+        "matchTime": "2026-12-03 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2039/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2032/image",
+        "team1Title": "HNK Rijeka",
+        "team2Title": "GNK Dinamo Zagreb",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-04 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/327180/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2833/image",
+        "team1Title": "CD Atlético Paso",
+        "team2Title": "Sevilla",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
         "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
         "matchTime": "2026-12-04 01:00:00",
         "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
@@ -677,6 +687,36 @@
         "team1Title": "GROMDA",
         "team2Title": "GROMDA",
         "streamLink": "SM IPTV FHD,,https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-04 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2815/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2854/image",
+        "team1Title": "Real Zaragoza",
+        "team2Title": "Burgos Club de Fútbol",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-04 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/263806/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2830/image",
+        "team1Title": "CD Coria",
+        "team2Title": "Málaga CF",
+        "streamLink": "SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Eurojackpot KNVB Beker",
+        "matchTime": "2026-12-04 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2953/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2963/image",
+        "team1Title": "AFC Ajax",
+        "team2Title": "FC Den Bosch",
+        "streamLink": "SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -737,6 +777,16 @@
         "team1Title": "One Friday Fights",
         "team2Title": "One Friday Fights",
         "streamLink": "Server 1,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d,) Server 2,,https://tglmp02.akamaized.net/out/v1/3170252e3fb0453085f2f4b0f8401a6b/manifest.mpd|drmScheme=clearkey&drmLicense=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271,) Server 3,,https://fastly.live.brightcove.com/1850722103624061910/ap-southeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaTE3dzIxLmVncmVzcy5zYjBmOGsiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NTA3MjIxMDM2MjQwNjE5MTAifQ.MQrZwY5puqZGRgWL843gOZ-Y7i2jUGB5McfZKwoOB1I/playlist-hls.m3u8,) MMA Fighting,,https://chatgpt.hereisman.net/playlist/61127/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-12-04 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/203876/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/48841/image",
+        "team1Title": "Mali U17",
+        "team2Title": "Venezuela U17",
+        "streamLink": "SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -1130,6 +1180,46 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-11-29 02:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/50/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/42/image",
+        "team1Title": "Brentford",
+        "team2Title": "Arsenal",
+        "streamLink": "PEACOCK ENG FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zgm6jttwaf/out/v1/db8c1e7b68bc42c0bd4780a384687971/cenc.mpd|drmScheme=clearkey&drmLicense=ee5f3c18b5a75e9c5961b71d78fdc463:e466fa79fc34974ca628607eea12df51,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7,) PEACOCK+ HD,,https://chatgpt.hereisman.net/playlist/61664/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) ARABIC TV+ HD,,https://a.korax90.co/my/333/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/ppppaaqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-11-29 02:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/40/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/48/image",
+        "team1Title": "Aston Villa",
+        "team2Title": "Everton",
+        "streamLink": "PEACOCK ENG FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ed99zbgbo5/out/v1/f473619efde54d95bb1737146587c23f/cenc.mpd|drmScheme=clearkey&drmLicense=56363388d14143c2bafa806d10a03a64:eedfc44c66b59ac590a93bf665f4f5cf,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qeoswmymcz/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd|drmScheme=clearkey&drmLicense=409619e43a1982a4a64d87af0008b6e7:0d0f5f67c86baf9bf7bdd1c45a60777a,) PEACOCK+ HD,,https://chatgpt.hereisman.net/playlist/61663/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) ARABIC HD,,https://a.korax90.co/my/888/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) FASTER QUALITY,,https://live-pull.aisports.mobi/moviebox/6661294759296255848/playlist.m3u8?sign=2c54f6d035b72466bb5f0432cc02e42f&t=1796243385|Referer=https://sportslivenow.top/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/ppppaa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-11-29 02:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/39/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/35/image",
+        "team1Title": "Newcastle United",
+        "team2Title": "Manchester United",
+        "streamLink": "FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1vi3wqjtqr/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd|drmScheme=clearkey&drmLicense=aff6ac203de4d7d146f50b17aed9ba9b:a68d7270e688efeac7ccb630bd041c71,) SKY SPORT PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gtq6ajvyxl/out/v1/5c522b4407bf46ffa06d4cec71c042e9/cenc.mpd|drmScheme=clearkey&drmLicense=09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39,) MAX LIVE HD,,https://chatgpt.hereisman.net/playlist/61666/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SKY SPORTS EPL - FHD,,https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=,) ARABIC TV+ HD,,https://a.korax90.co/my/222/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) FASTER TV,,https://live-pull.aisports.mobi/moviebox/1617263176641300328/playlist.m3u8?sign=2b23305c1908f23fdf2e71f56373de7c&t=1796243487|Referer=https://sportslivenow.top/,) SKY SPORTS EPL,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/rfff.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-11-29 02:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/60/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/30/image",
+        "team1Title": "Bournemouth",
+        "team2Title": "Brighton & Hove Albion",
+        "streamLink": "PEACOCK ENG FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4fbzcibgim/out/v1/f07379ac9b3845388f602744a2915d2d/cenc.mpd|drmScheme=clearkey&drmLicense=e0c50347631d6de34427e022ff1da835:17a783f7ce1b3ac6561c0a6699417e1c,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rpksv3lz9v/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd|drmScheme=clearkey&drmLicense=424ddbbc3792dbd8f3a2cbc6f8ab7aac:f222bf860759527eb55a74a4f03851b2,) SKY SPORTS TENNIS - FHD,,https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=8W3-qi6L4hzOhynVnQ1rXw&e=2075285627&scheme=https,) ARABIC TV+ HD,,https://a.korax90.co/my/777/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) FASTER QUALITY,,https://live-pull.aisports.mobi/moviebox/176111295882741608/playlist.m3u8?sign=670b6fd810b172c6d47cb80e499a36c2&t=1796243426|Referer=https://sportslivenow.top/,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/ppppaaq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/61665/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
         "eventTitle": "CRICKET | Women's Big Bash League",
         "matchTime": "2026-11-29 10:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/274888/image",
@@ -1187,6 +1277,36 @@
         "team1Title": "Darts",
         "team2Title": "Darts",
         "streamLink": "SD STREAM,,http://193.47.62.55/hls/TFFF.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-01 01:28:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/44/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/41/image",
+        "team1Title": "Liverpool FC",
+        "team2Title": "Sunderland",
+        "streamLink": "FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/piqxil2msx/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd|drmScheme=clearkey&drmLicense=50fd949bc2c4da728257e2198a78d2ce:8ca9de2eab52e4d547b2a75e29165ee3,) SKY SPORT PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4009rq8keo/out/v1/d8649e65c27f491eb479eb5f8040bdc2/cenc.mpd|drmScheme=clearkey&drmLicense=73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1,) FUBO SPORTS ALT,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/piqxil2msx/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd|drmScheme=clearkey&drmLicense=50fd949bc2c4da728257e2198a78d2ce:8ca9de2eab52e4d547b2a75e29165ee3,) NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) USA NETWORK+ HD,,https://chatgpt.hereisman.net/playlist/61660/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) ARABIC TV+ HD,,https://a.korax90.co/my/444/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/ooooAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-01 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/17/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34/image",
+        "team1Title": "Manchester City",
+        "team2Title": "Leeds United",
+        "streamLink": "PEACOCK ENG FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dtlgyr6nbm/out/v1/b03dfa2aba7d4836b0c68334db524a5d/cenc.mpd|drmScheme=clearkey&drmLicense=05e6a1a49981d705b725fd27107f06af:20f01b852169aa801b79c277399f0493,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd|drmScheme=clearkey&drmLicense=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298,) PARAMOUNT+ HD,,https://chatgpt.hereisman.net/playlist/61659/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) ARABIC TV+ HD,,https://a.korax90.co/my/666/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) FASTER QUALITY,,https://live-pull.aisports.mobi/moviebox/8658641194035070824/playlist.m3u8?sign=4f640b1d361ab16654cf3211b5494477&t=1796240305|Referer=https://sportslivenow.top/,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/ooooAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-01 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/38/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7/image",
+        "team1Title": "Chelsea",
+        "team2Title": "Crystal Palace",
+        "streamLink": "PEACOCK ENG FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i3xjsv4yf9/out/v1/f80d66269b7949eb81e843155be6f64b/cenc.mpd|drmScheme=clearkey&drmLicense=859b81b00fee900837b9e357e125d5a2:5ad61da7fa942289343e52bc1b25af5c,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d9pjraagpr/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd|drmScheme=clearkey&drmLicense=c9d710c63c2d1aa8d74ad033cf738a40:a26a62f05bd472a1509518666892d0be,) SKY SPORTS CRICKET+ FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) PEACOCK TV+ HD,,https://chatgpt.hereisman.net/playlist/61658/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) ARABIC TV+ HD,,https://a.korax90.co/my/555/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) FASTER QUALITY,,https://live-pull.aisports.mobi/moviebox/device02/playlist.m3u8?sign=0ebe6b305f3e6e81d04045502d48d5be&t=1796240245|Referer=https://sportslivenow.top/,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/ooooA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
