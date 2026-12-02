@@ -40,16 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-02 10:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3414/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3426/image",
-        "team1Title": "Portland Trail Blazers",
-        "team2Title": "Minnesota Timberwolves",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SKY SPORTS MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/KIKIKIQQQQQQA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD QUALITY 2,,https://www.rtmpcdn.com/live/283937dc-90e4-4b8c-aaf8-0dc85d69e444.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61644/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61644/simplefuturetower92/caxi,) SM IPTV Live,,Ok",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | T20 International",
         "matchTime": "2026-12-02 14:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
@@ -1876,7 +1866,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/257523/image",
         "team1Title": "Los Angeles Kings",
         "team2Title": "Vegas Golden Knights",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61637/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/89631073-eb1b-40b7-99bb-1ec4ec67d048/master.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61637/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61637/simplefuturetower92/caxi,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61637/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/89631073-eb1b-40b7-99bb-1ec4ec67d048/master.m3u8",
         "isHot": false
     },
     {
@@ -1886,7 +1876,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3689/image",
         "team1Title": "Anaheim Ducks",
         "team2Title": "Minnesota Wild",
-        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61639/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9e52788d-c99d-4192-a020-17d92dcc25d2/master.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61639/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61639/simplefuturetower92/caxi,) SM IPTV Live,,Ok",
+        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61639/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9e52788d-c99d-4192-a020-17d92dcc25d2/master.m3u8",
         "isHot": false
     },
     {
@@ -1907,6 +1897,16 @@
         "team1Title": "UCLA Bruins",
         "team2Title": "Oregon Ducks",
         "streamLink": "FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61640/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-02 10:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3414/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3426/image",
+        "team1Title": "Portland Trail Blazers",
+        "team2Title": "Minnesota Timberwolves",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SKY SPORTS MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/KIKIKIQQQQQQA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD QUALITY 2,,https://www.rtmpcdn.com/live/283937dc-90e4-4b8c-aaf8-0dc85d69e444.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61644/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61644/simplefuturetower92/caxi,) SM IPTV Live,,Ok",
         "isHot": false
     }
 ]
