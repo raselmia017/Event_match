@@ -50,16 +50,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NBL",
-        "matchTime": "2026-12-02 14:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3612/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/325629/image",
-        "team1Title": "Adelaide 36ers",
-        "team2Title": "South East Melbourne Phoenix",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/FUUUU.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | International League T20",
         "matchTime": "2026-12-02 16:00:00",
         "team1Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
@@ -130,6 +120,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Türkiye Kupası",
+        "matchTime": "2026-12-02 17:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/485450/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3053/image",
+        "team1Title": "Eskişehir Anadolu Spor Faaliyetleri",
+        "team2Title": "Samsunspor",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | AFC Champions League Elite",
         "matchTime": "2026-12-02 18:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/40661/image",
@@ -137,7 +137,7 @@
         "team1Title": "Port FC",
         "team2Title": "Kashima Antlers",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) BeIN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "OTHER | Snooker",
@@ -1577,6 +1577,16 @@
         "team1Title": "Portland Trail Blazers",
         "team2Title": "Minnesota Timberwolves",
         "streamLink": "Sky Sport Mix - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61644/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61644/simplefuturetower92/caxi,) SM IPTV Live,,Ok,) SD STREAM,,http://193.47.62.55/hls/KIKIKIQQQQQQA.m3u8,) SD STREAM,,https://www.rtmpcdn.com/live/283937dc-90e4-4b8c-aaf8-0dc85d69e444.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBL",
+        "matchTime": "2026-12-02 14:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3612/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/325629/image",
+        "team1Title": "Adelaide 36ers",
+        "team2Title": "South East Melbourne Phoenix",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/FUUUU.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
