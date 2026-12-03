@@ -50,16 +50,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "HOCKEY | Extraliga",
-        "matchTime": "2026-12-03 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3870/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3876/image",
-        "team1Title": "HC Oceláři Třinec",
-        "team2Title": "HC Sparta Praha",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
         "eventTitle": "HANDBALL | European Championship Women",
         "matchTime": "2026-12-03 22:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/6891/image",
@@ -330,16 +320,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
-        "matchTime": "2026-12-04 01:00:00",
-        "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
-        "team2Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
-        "team1Title": "GROMDA",
-        "team2Title": "GROMDA",
-        "streamLink": "SM IPTV FHD,,https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257",
-        "isHot": false
-    },
-    {
         "eventTitle": "BASKETBALL | Euroleague",
         "matchTime": "2026-12-04 01:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3540/image",
@@ -347,7 +327,7 @@
         "team1Title": "Real Madrid",
         "team2Title": "Barça Basket",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Premier League",
@@ -357,7 +337,7 @@
         "team1Title": "Fulham",
         "team2Title": "Tottenham Hotspur",
         "streamLink": "SKY SPORT PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd|drmScheme=clearkey&drmLicense=09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39,) SKY SPORTS EPL - FHD,,https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=,) SKY SPORTS EPL+ FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) FUBO SPORTS ALT,,https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|drmScheme=clearkey&drmLicense=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1,) SKY SPORTS PL - AQ,,https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https,) Sky Top Event- AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Coppa Italia",
@@ -367,7 +347,7 @@
         "team1Title": "Sassuolo",
         "team2Title": "Juventus",
         "streamLink": "DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) CAZE2 TV FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd|drmScheme=clearkey&drmLicense=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) ITALIA1 SPORTS FHD,,https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd|drmScheme=clearkey&drmLicense=00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587,) PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Copa del Rey",
@@ -377,7 +357,7 @@
         "team1Title": "Real Jaén",
         "team2Title": "Valencia",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Copa del Rey",
@@ -387,7 +367,7 @@
         "team1Title": "SD Amorebieta",
         "team2Title": "Osasuna",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Copa del Rey",
@@ -397,7 +377,7 @@
         "team1Title": "CD Coria",
         "team2Title": "Málaga CF",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Copa del Rey",
@@ -407,7 +387,7 @@
         "team1Title": "Real Zaragoza",
         "team2Title": "Burgos Club de Fútbol",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Eurojackpot KNVB Beker",
@@ -417,7 +397,7 @@
         "team1Title": "AFC Ajax",
         "team2Title": "FC Den Bosch",
         "streamLink": "DSPORTS+ ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd|drmScheme=clearkey&drmLicense=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f,) SportDigital FussBall,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) DSPORTS + FHD.,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | Euroleague",
@@ -427,7 +407,7 @@
         "team1Title": "Kosner Baskonia",
         "team2Title": "Maccabi Tel Aviv",
         "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | Euroleague",
@@ -437,6 +417,16 @@
         "team1Title": "Virtus Bologna",
         "team2Title": "KK Partizan Mozzart Bet",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
+        "matchTime": "2026-12-04 01:00:00",
+        "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
+        "team2Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
+        "team1Title": "GROMDA",
+        "team2Title": "GROMDA",
+        "streamLink": "SM IPTV FHD,,https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257",
         "isHot": false
     },
     {
@@ -1547,6 +1537,16 @@
         "team1Title": "Aris Limassol",
         "team2Title": "ALS Omonia",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.59/hls/KKKK.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | Extraliga",
+        "matchTime": "2026-12-03 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3870/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3876/image",
+        "team1Title": "HC Oceláři Třinec",
+        "team2Title": "HC Sparta Praha",
+        "streamLink": "",
         "isHot": false
     },
     {
