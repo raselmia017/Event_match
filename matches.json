@@ -50,36 +50,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "HANDBALL | European Championship Women",
-        "matchTime": "2026-12-03 21:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/38457/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/35397/image",
-        "team1Title": "Türkiye",
-        "team2Title": "Greece",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | U17 World Championship",
-        "matchTime": "2026-12-03 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/22479/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/22476/image",
-        "team1Title": "Spain U17",
-        "team2Title": "Ireland U17",
-        "streamLink": "DSPORTS+ ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd|drmScheme=clearkey&drmLicense=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f,) ARABIC HD,,https://promaxsimo.publicvm.com/my/333/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) HD QUALITY TV,,https://live3979.zundrixmediapipeline.com/live/channel15.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/jtttaaa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) D Sports ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd|drmScheme=clearkey&drmLicense=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Cyprus League by Stoiximan",
-        "matchTime": "2026-12-03 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3397/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/389259/image",
-        "team1Title": "Aris Limassol",
-        "team2Title": "ALS Omonia",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.59/hls/KKKK.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "HOCKEY | Extraliga",
         "matchTime": "2026-12-03 22:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3870/image",
@@ -1547,6 +1517,36 @@
         "team1Title": "Al-Ahli Doha",
         "team2Title": "Al-Sadd",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/FIIIA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-03 21:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/38457/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/35397/image",
+        "team1Title": "Türkiye",
+        "team2Title": "Greece",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-12-03 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22479/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/22476/image",
+        "team1Title": "Spain U17",
+        "team2Title": "Ireland U17",
+        "streamLink": "DSPORTS+ ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd|drmScheme=clearkey&drmLicense=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f,) ARABIC HD,,https://promaxsimo.publicvm.com/my/333/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) HD QUALITY TV,,https://live3979.zundrixmediapipeline.com/live/channel15.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/jtttaaa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) D Sports ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd|drmScheme=clearkey&drmLicense=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Cyprus League by Stoiximan",
+        "matchTime": "2026-12-03 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3397/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/389259/image",
+        "team1Title": "Aris Limassol",
+        "team2Title": "ALS Omonia",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.59/hls/KKKK.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
