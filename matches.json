@@ -40,36 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-03 08:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86752/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/66366/image",
-        "team1Title": "Miami Hurricanes",
-        "team2Title": "Alabama Crimson Tide",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61716/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-03 08:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34613/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/41219/image",
-        "team1Title": "Mississippi State Bulldogs",
-        "team2Title": "Georgia Tech Yellow Jackets",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61714/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-03 08:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34605/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/86766/image",
-        "team1Title": "Texas A&M Aggies",
-        "team2Title": "Stanford Cardinal",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61715/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "HOCKEY | NHL",
         "matchTime": "2026-12-03 08:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/530472/image",
@@ -77,16 +47,6 @@
         "team1Title": "Utah Mammoth",
         "team2Title": "Winnipeg Jets",
         "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61718/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/d262119d-58ec-4f4c-8a6f-2d74627d3839/master.m3u8,) PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) SM IPTV Live,,Ok",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | MLS",
-        "matchTime": "2026-12-03 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/21825/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2508/image",
-        "team1Title": "San Jose Earthquakes",
-        "team2Title": "Houston Dynamo",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/RIIIAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -377,6 +337,16 @@
         "team1Title": "Fenerbahçe Tarfin",
         "team2Title": "KK Crvena zvezda",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | EHF Champions League",
+        "matchTime": "2026-12-03 23:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5453/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6607/image",
+        "team1Title": "Füchse Berlin",
+        "team2Title": "Paris Saint-Germain Handball",
+        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
         "isHot": false
     },
     {
@@ -1877,6 +1847,46 @@
         "team1Title": "Utah Utes",
         "team2Title": "California Golden Bears",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61709/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-03 08:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86752/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/66366/image",
+        "team1Title": "Miami Hurricanes",
+        "team2Title": "Alabama Crimson Tide",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61716/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-03 08:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34613/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/41219/image",
+        "team1Title": "Mississippi State Bulldogs",
+        "team2Title": "Georgia Tech Yellow Jackets",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61714/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-03 08:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34605/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86766/image",
+        "team1Title": "Texas A&M Aggies",
+        "team2Title": "Stanford Cardinal",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61715/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | MLS",
+        "matchTime": "2026-12-03 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/21825/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2508/image",
+        "team1Title": "San Jose Earthquakes",
+        "team2Title": "Houston Dynamo",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/RIIIAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
