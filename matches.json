@@ -40,16 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | WNBL",
-        "matchTime": "2026-12-03 14:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/122092/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/325632/image",
-        "team1Title": "Adelaide Lightning",
-        "team2Title": "Southside Flyers",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QNNN.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Women's Big Bash League",
         "matchTime": "2026-12-03 14:10:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/274890/image",
@@ -1090,6 +1080,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "SAILING | Rolex SailGP Championship",
+        "matchTime": "2026-12-22 22:30:00",
+        "team1Logo": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
+        "team2Logo": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
+        "team1Title": "SailGP",
+        "team2Title": "SailGP",
+        "streamLink": "SONYLIV PPV AQ,,https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/5niwkapwzy/out/v1/c6fd1fd921d848d6baee5355712b460d/cenc.mpd|drmScheme=clearkey&drmLicense=f6bfe7e7e20c80cb5593272463a69397:7de70b7e6a4f8b1bef9bbb8f0b5ae7fa,) TNT SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) TSN SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) SPOTV AQ,,https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd|drmScheme=clearkey&drmLicense=ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e,) SONYLIV AQ ASIA,,https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48",
+        "isHot": false
+    },
+    {
         "eventTitle": "BOXING | MVP",
         "matchTime": "2026-12-24 20:00:00",
         "team1Logo": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
@@ -1390,16 +1390,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "SAILING | Rolex SailGP Championship",
-        "matchTime": "2026-11-29 16:00:00",
-        "team1Logo": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
-        "team2Logo": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
-        "team1Title": "SailGP",
-        "team2Title": "SailGP",
-        "streamLink": "SONYLIV PPV AQ,,https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/5niwkapwzy/out/v1/c6fd1fd921d848d6baee5355712b460d/cenc.mpd|drmScheme=clearkey&drmLicense=f6bfe7e7e20c80cb5593272463a69397:7de70b7e6a4f8b1bef9bbb8f0b5ae7fa,) TNT SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) TSN SPORTS AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) SPOTV AQ,,https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd|drmScheme=clearkey&drmLicense=ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e,) SONYLIV AQ ASIA,,https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48",
-        "isHot": false
-    },
-    {
         "eventTitle": "TENNIS | Davis Cup | FINAL",
         "matchTime": "2026-11-29 20:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4707/image",
@@ -1537,6 +1527,16 @@
         "team1Title": "USC Trojans",
         "team2Title": "Washington Huskies",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61722/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | WNBL",
+        "matchTime": "2026-12-03 14:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/122092/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/325632/image",
+        "team1Title": "Adelaide Lightning",
+        "team2Title": "Southside Flyers",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QNNN.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
