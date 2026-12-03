@@ -1,5 +1,15 @@
 [
     {
+        "eventTitle": "FOOTBALL | Primera A",
+        "matchTime": "2026-12-02 07:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6106/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6116/image",
+        "team1Title": "Atlético Nacional",
+        "team2Title": "Santa Fe",
+        "streamLink": "FOX DEPORTES FHD.,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GYYYAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) Bucaramanga,,Millonarios(5:15",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Copa Argentina",
         "matchTime": "2026-12-03 05:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3202/image",
@@ -266,7 +276,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3697/image",
         "team1Title": "St. Louis Blues",
         "team2Title": "Pittsburgh Penguins",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61694/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e9776153-8646-4ca0-a1ec-4b333ab0b390/master.m3u8,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61694/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e9776153-8646-4ca0-a1ec-4b333ab0b390/master.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61694/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61694/simplefuturetower92/caxi,) SM IPTV Live,,Ok",
         "isHot": true
     },
     {
@@ -286,7 +296,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3437/image",
         "team1Title": "Dallas Mavericks",
         "team2Title": "Orlando Magic",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/YMMMA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/YMMMA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61700/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61700/simplefuturetower92/caxi,) SM IPTV Live,,Ok,) SD STREAM,,https://live01-cn-ali.kdptepw.cn/live/41433024_tsc.m3u8",
         "isHot": true
     },
     {
@@ -296,7 +306,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3419/image",
         "team1Title": "Atlanta Hawks",
         "team2Title": "Indiana Pacers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61696/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GIIII.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61696/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GIIII.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61696/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61696/simplefuturetower92/caxi,) SM IPTV Live,,Ok",
         "isHot": true
     },
     {
@@ -350,16 +360,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Primera A",
-        "matchTime": "2026-12-03 07:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6106/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6116/image",
-        "team1Title": "Atlético Nacional",
-        "team2Title": "Santa Fe",
-        "streamLink": "FOX DEPORTES FHD.,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GYYYAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | MLS",
         "matchTime": "2026-12-03 07:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/407803/image",
@@ -396,7 +396,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1931/image",
         "team1Title": "Cruz Azul",
         "team2Title": "CD Toluca",
-        "streamLink": "TUDN MEXICO FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|drmScheme=clearkey&drmLicense=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411,) CANAL5 MX+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/RIIIAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
+        "streamLink": "TUDN MEXICO FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|drmScheme=clearkey&drmLicense=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411,) CANAL5 MX+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/RIIIAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FOX ONE,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd|drmScheme=clearkey&drmLicense=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297",
         "isHot": true
     },
     {
@@ -406,7 +406,27 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3413/image",
         "team1Title": "Phoenix Suns",
         "team2Title": "Sacramento Kings",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61710/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY+ LIVE,,https://chatgpt.hereisman.net/playlist/61712/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/YMMMAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61710/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY+ LIVE,,https://chatgpt.hereisman.net/playlist/61712/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/YMMMAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61712/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61712/simplefuturetower92/caxi,) SM IPTV Live,,Ok",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-03 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86770/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86678/image",
+        "team1Title": "Wyoming Cowboys",
+        "team2Title": "Austin Peay State",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61718/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-03 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34644/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34610/image",
+        "team1Title": "Utah Utes",
+        "team2Title": "California Golden Bears",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61709/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -416,7 +436,27 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/66366/image",
         "team1Title": "Miami Hurricanes",
         "team2Title": "Alabama Crimson Tide",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61716/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-03 08:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34613/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/41219/image",
+        "team1Title": "Mississippi State Bulldogs",
+        "team2Title": "Georgia Tech Yellow Jackets",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61714/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-03 08:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34605/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86766/image",
+        "team1Title": "Texas A&M Aggies",
+        "team2Title": "Stanford Cardinal",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61715/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -426,7 +466,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3676/image",
         "team1Title": "Utah Mammoth",
         "team2Title": "Winnipeg Jets",
-        "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/d262119d-58ec-4f4c-8a6f-2d74627d3839/master.m3u8,) PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) SM IPTV Live,,Ok",
+        "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61718/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/d262119d-58ec-4f4c-8a6f-2d74627d3839/master.m3u8,) PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) SM IPTV Live,,Ok",
         "isHot": true
     },
     {
@@ -437,7 +477,17 @@
         "team1Title": "San Jose Earthquakes",
         "team2Title": "Houston Dynamo",
         "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/RIIIAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-03 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86606/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86630/image",
+        "team1Title": "Nevada Wolf Pack",
+        "team2Title": "Pacific Tigers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
     },
     {
         "eventTitle": "OTHER | GOLF EVENTO",
@@ -676,7 +726,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/22476/image",
         "team1Title": "Spain U17",
         "team2Title": "Ireland U17",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
+        "streamLink": "DSPORTS+ ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd|drmScheme=clearkey&drmLicense=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f,) SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -696,7 +746,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/853574/image",
         "team1Title": "Al-Hilal",
         "team2Title": "Diriyah",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
         "isHot": false
     },
     {
@@ -752,21 +802,21 @@
     {
         "eventTitle": "FOOTBALL | Premier League",
         "matchTime": "2026-12-04 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/33/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/43/image",
-        "team1Title": "Tottenham Hotspur",
-        "team2Title": "Fulham",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/43/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/33/image",
+        "team1Title": "Fulham",
+        "team2Title": "Tottenham Hotspur",
+        "streamLink": "SKY SPORT PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd|drmScheme=clearkey&drmLicense=09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39,) SKY SPORTS EPL - FHD,,https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=,) SKY SPORTS EPL+ FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) FUBO SPORTS ALT,,https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|drmScheme=clearkey&drmLicense=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
         "isHot": false
     },
     {
         "eventTitle": "FOOTBALL | Coppa Italia",
         "matchTime": "2026-12-04 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2687/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2793/image",
-        "team1Title": "Juventus",
-        "team2Title": "Sassuolo",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2793/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2687/image",
+        "team1Title": "Sassuolo",
+        "team2Title": "Juventus",
+        "streamLink": "DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
         "isHot": false
     },
     {
@@ -816,7 +866,27 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2963/image",
         "team1Title": "AFC Ajax",
         "team2Title": "FC Den Bosch",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "DSPORTS+ ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd|drmScheme=clearkey&drmLicense=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Primera A",
+        "matchTime": "2026-12-04 03:00:00",
+        "team1Logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
+        "team2Logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
+        "team1Title": "San Pedro",
+        "team2Title": "Deportivo Mixco",
+        "streamLink": "FOX DEPORTES FHD.,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GYYYAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Primera A",
+        "matchTime": "2026-12-04 03:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6112/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6102/image",
+        "team1Title": "Deportivo Cali",
+        "team2Title": "América de Cali",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -896,7 +966,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/48841/image",
         "team1Title": "Mali U17",
         "team2Title": "Venezuela U17",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
+        "streamLink": "SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -1502,16 +1572,6 @@
     {
         "eventTitle": "FOOTBALL | Premier League",
         "matchTime": "2026-12-03 01:30:00",
-        "team1Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
-        "team2Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
-        "team1Title": "EPL Goal Rush",
-        "team2Title": "EPL Goal Rush",
-        "streamLink": "PEACOCK FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eofve7voeq/out/v1/7729454edd0d423aada7be2127bfa610/cenc.mpd|drmScheme=clearkey&drmLicense=8df9cb753bfe3610630f14a52037e429:4cc457f243e46c808a87376be7da674c,) SKY SPORTS EPL+ FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) PEACOCK ALT,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/eofve7voeq/out/v1/7729454edd0d423aada7be2127bfa610/cenc.mpd|drmScheme=clearkey&drmLicense=8df9cb753bfe3610630f14a52037e429:4cc457f243e46c808a87376be7da674c",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-03 01:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/96/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/14/image",
         "team1Title": "Hull City",
@@ -1557,16 +1617,6 @@
         "team1Title": "Como",
         "team2Title": "Cremonese",
         "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vjysvnfoyi/out/v1/32c3210b32ea458cb51341fcd356b527/cenc.mpd|drmScheme=clearkey&drmLicense=19a31d8a161639475f374e58b26778a4:9f7da000055b700355e1fcf8e59d32ba,) PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7oziqhty4n/out/v1/a42407f2125543ee985cdf77a4e5ae81/cenc.mpd|drmScheme=clearkey&drmLicense=f3c79265213b2c9519dd9acc92945c05:2abee7d662875d1470221d731d1c80ff,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4h76grugjl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd|drmScheme=clearkey&drmLicense=02813c85b23398f936551e1980b1ba08:0be131323ab9b1d620fbd2189c5cc852,) D Sports ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61662\\/load-playlist-multi,) CBS SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) Sport CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) ITALIA1 SPORTS - AQ,,https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd|drmScheme=clearkey&drmLicense=00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587,) SD STREAM,,http://193.47.62.41/hls/jffff.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Primera A",
-        "matchTime": "2026-12-03 05:20:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6118/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6115/image",
-        "team1Title": "Once Caldas",
-        "team2Title": "Medellín",
-        "streamLink": "FOX DEPORTES FHD.,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GYYYAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
