@@ -40,26 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-03 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34611/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34619/image",
-        "team1Title": "Maryland Terrapins",
-        "team2Title": "American University Eagles",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61680/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-03 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/215536/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/89112/image",
-        "team1Title": "NJIT Highlanders",
-        "team2Title": "Navy Midshipmen",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61678/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | MLS",
         "matchTime": "2026-12-03 06:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2511/image",
@@ -236,7 +216,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3697/image",
         "team1Title": "St. Louis Blues",
         "team2Title": "Pittsburgh Penguins",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61694/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e9776153-8646-4ca0-a1ec-4b333ab0b390/master.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/61694/load-playlist,) HD SERVER,,https://pl.playlist6.space/playlist/61694/simplefuturetower92/caxi,) SM IPTV Live,,Ok",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61694/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e9776153-8646-4ca0-a1ec-4b333ab0b390/master.m3u8",
         "isHot": true
     },
     {
@@ -696,7 +676,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2032/image",
         "team1Title": "HNK Rijeka",
         "team2Title": "GNK Dinamo Zagreb",
-        "streamLink": "SM IPTV Live,,Ok",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -866,7 +846,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4422/image",
         "team1Title": "Los Angeles Rams",
         "team2Title": "Kansas City Chiefs",
-        "streamLink": "",
+        "streamLink": "TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) Sky Top Event- AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SM IPTV Live,,Ok",
         "isHot": false
     },
     {
@@ -1607,6 +1587,26 @@
         "team1Title": "Connecticut Huskies",
         "team2Title": "UNLV Rebels",
         "streamLink": "SERVER TV+ HD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-03 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34611/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34619/image",
+        "team1Title": "Maryland Terrapins",
+        "team2Title": "American University Eagles",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61680/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-03 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/215536/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/89112/image",
+        "team1Title": "NJIT Highlanders",
+        "team2Title": "Navy Midshipmen",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61678/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
