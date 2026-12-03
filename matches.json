@@ -50,36 +50,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "HANDBALL | European Championship Women",
-        "matchTime": "2026-12-03 22:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6891/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/38455/image",
-        "team1Title": "Slovenia",
-        "team2Title": "Iceland",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Cyprus League by Stoiximan",
-        "matchTime": "2026-12-03 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/329409/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3399/image",
-        "team1Title": "Enosis Neon Ypsona FC",
-        "team2Title": "Nea Salamina Famagusta",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.59/hls/KKKKA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Cyprus League by Stoiximan",
-        "matchTime": "2026-12-03 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3395/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/171626/image",
-        "team1Title": "Omonia Nicosia",
-        "team2Title": "Pafos FC",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.59/hls/KKKKAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Saudi Pro League",
         "matchTime": "2026-12-03 23:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/21895/image",
@@ -1547,6 +1517,36 @@
         "team1Title": "HC Oceláři Třinec",
         "team2Title": "HC Sparta Praha",
         "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-03 22:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6891/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/38455/image",
+        "team1Title": "Slovenia",
+        "team2Title": "Iceland",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Cyprus League by Stoiximan",
+        "matchTime": "2026-12-03 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/329409/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3399/image",
+        "team1Title": "Enosis Neon Ypsona FC",
+        "team2Title": "Nea Salamina Famagusta",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.59/hls/KKKKA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Cyprus League by Stoiximan",
+        "matchTime": "2026-12-03 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3395/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/171626/image",
+        "team1Title": "Omonia Nicosia",
+        "team2Title": "Pafos FC",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.59/hls/KKKKAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
