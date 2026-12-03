@@ -56,7 +56,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3609/image",
         "team1Title": "Brisbane Bullets",
         "team2Title": "Perth Wildcats",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QNNNQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QNNNQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -117,7 +117,7 @@
         "team1Title": "Kitchee SC",
         "team2Title": "Kuching City",
         "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel6.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/TTTTAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | AFC Champions League Two",
@@ -127,7 +127,7 @@
         "team1Title": "Phnom Penh Crown",
         "team2Title": "Gangwon FC",
         "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/TTTTAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Türkiye Kupası",
@@ -137,7 +137,7 @@
         "team1Title": "Eyüpspor",
         "team2Title": "Muş Spor Kulübü",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/TTTTAAAAAqQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UAE Pro League",
