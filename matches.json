@@ -40,26 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | Euroleague",
-        "matchTime": "2026-12-03 23:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3514/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/57183/image",
-        "team1Title": "Fenerbahçe Tarfin",
-        "team2Title": "KK Crvena zvezda",
-        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/LLLLAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HANDBALL | EHF Champions League",
-        "matchTime": "2026-12-03 23:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/5453/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6607/image",
-        "team1Title": "Füchse Berlin",
-        "team2Title": "Paris Saint-Germain Handball",
-        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Copa del Rey",
         "matchTime": "2026-12-04 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/327180/image",
@@ -220,16 +200,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
-        "matchTime": "2026-12-04 01:00:00",
-        "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
-        "team2Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
-        "team1Title": "GROMDA",
-        "team2Title": "GROMDA",
-        "streamLink": "SM IPTV FHD,,https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | Primera A",
         "matchTime": "2026-12-04 03:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/6112/image",
@@ -237,7 +207,7 @@
         "team1Title": "Deportivo Cali",
         "team2Title": "América de Cali",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Primera División",
@@ -247,6 +217,16 @@
         "team1Title": "Rubio Ñu",
         "team2Title": "Cerro Porteño",
         "streamLink": "DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
+        "matchTime": "2026-12-04 01:00:00",
+        "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
+        "team2Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
+        "team1Title": "GROMDA",
+        "team2Title": "GROMDA",
+        "streamLink": "SM IPTV FHD,,https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257",
         "isHot": false
     },
     {
@@ -1417,6 +1397,26 @@
         "team1Title": "EFC",
         "team2Title": "EFC",
         "streamLink": "SM IPTV,,https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/prmajfawd0/out/v1/d5e14bbd144840bb917f7558d4bc0884/cenc.mpd|drmScheme=clearkey&drmLicense=8bbdba18ab0d7703db5f3daf7f63c0d4:126f816b9e3e2784086f5658b2fa2da7",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | Euroleague",
+        "matchTime": "2026-12-03 23:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3514/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/57183/image",
+        "team1Title": "Fenerbahçe Tarfin",
+        "team2Title": "KK Crvena zvezda",
+        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/LLLLAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | EHF Champions League",
+        "matchTime": "2026-12-03 23:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5453/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6607/image",
+        "team1Title": "Füchse Berlin",
+        "team2Title": "Paris Saint-Germain Handball",
+        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
         "isHot": false
     },
     {
