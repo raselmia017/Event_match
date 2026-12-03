@@ -176,7 +176,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/171626/image",
         "team1Title": "Omonia Nicosia",
         "team2Title": "Pafos FC",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.59/hls/KKKKAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.59/hls/KKKKAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -217,7 +217,7 @@
         "team1Title": "Fenerbahçe Tarfin",
         "team2Title": "KK Crvena zvezda",
         "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HANDBALL | EHF Champions League",
@@ -227,7 +227,7 @@
         "team1Title": "Füchse Berlin",
         "team2Title": "Paris Saint-Germain Handball",
         "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Allsvenskan",
@@ -237,7 +237,7 @@
         "team1Title": "Varbergs BoIS",
         "team2Title": "Örgryte IS",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Copa del Rey",
@@ -247,7 +247,7 @@
         "team1Title": "CD Atlético Paso",
         "team2Title": "Sevilla",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Copa del Rey",
@@ -257,7 +257,7 @@
         "team1Title": "Real Ávila CF",
         "team2Title": "Getafe",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SM IPTV Live,,Ok",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "TENNIS | ISCHGL Trophy",
