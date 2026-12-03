@@ -71,26 +71,6 @@
     },
     {
         "eventTitle": "BASKETBALL | Euroleague",
-        "matchTime": "2026-12-04 00:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/82179/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3580/image",
-        "team1Title": "Hapoel Tel-Aviv",
-        "team2Title": "EA7 Emporio Armani Milano",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/htttAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | Euroleague",
-        "matchTime": "2026-12-04 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/26071/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/295374/image",
-        "team1Title": "Bayern München",
-        "team2Title": "Paris Basketball",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/KIKIKIAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | Euroleague",
         "matchTime": "2026-12-04 01:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3540/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3543/image",
@@ -220,16 +200,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
-        "matchTime": "2026-12-04 01:00:00",
-        "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
-        "team2Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
-        "team1Title": "GROMDA",
-        "team2Title": "GROMDA",
-        "streamLink": "SM IPTV FHD,,https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257",
-        "isHot": false
-    },
-    {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
         "matchTime": "2026-12-04 05:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/66358/image",
@@ -237,6 +207,16 @@
         "team1Title": "Indiana Hoosiers",
         "team2Title": "Western Illinois Leathernecks",
         "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
+        "matchTime": "2026-12-04 01:00:00",
+        "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
+        "team2Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
+        "team1Title": "GROMDA",
+        "team2Title": "GROMDA",
+        "streamLink": "SM IPTV FHD,,https://messi.damitv.st/live-hls/channel/gromda-26/playlist.m3u8?tk=Qs7Wg_MbnM2lVs-dzOAlvQ&e=1788586257",
         "isHot": false
     },
     {
@@ -1557,6 +1537,26 @@
         "team1Title": "HV71",
         "team2Title": "Skellefteå AIK",
         "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | Euroleague",
+        "matchTime": "2026-12-04 00:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/82179/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3580/image",
+        "team1Title": "Hapoel Tel-Aviv",
+        "team2Title": "EA7 Emporio Armani Milano",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/htttAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | Euroleague",
+        "matchTime": "2026-12-04 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/26071/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/295374/image",
+        "team1Title": "Bayern München",
+        "team2Title": "Paris Basketball",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/KIKIKIAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
