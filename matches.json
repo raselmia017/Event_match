@@ -70,6 +70,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "OTHER | Water SPORTS",
+        "matchTime": "2026-12-04 07:05:00",
+        "team1Logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
+        "team2Logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
+        "team1Title": "Water SPORTS",
+        "team2Title": "Water SPORTS",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
         "eventTitle": "OTHER | Winter Sports",
         "matchTime": "2026-12-04 14:00:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZosSLH0QUp9Job7ZyMiMsaGt1uEwxheh3unhgeJVIt7VavqZ1ng2m6lVo&s=10",
@@ -86,27 +96,7 @@
         "team2Logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
         "team1Title": "Formula 1",
         "team2Title": "Formula 1",
-        "streamLink": "FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) SporTV3 BR FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|drmScheme=clearkey&drmLicense=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3,) SKY SPORT F1 FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd|drmScheme=clearkey&drmLicense=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2,) FORMULA TV HD,,https://chatgpt.hereisman.net/playlist/61118/load-playlist-multi?|Referer=https://gooz.aapmains.net,) TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) FORMULA+ HD,,https://admin2.formaturamaxi.com.br/f1.m3u8,) SKY F1 (ITALY),,https://g006-lin-it-cmaf-prd-ak.pcdn07.cssott02.com/v~a-0-0_e~1791804090_s~35174801-9c9a-4ac6-8180-bcceaba6c98a_u~fe3b84cbbdf5bc565dd1012e5306ba8dc943c4ee57b1c5b2555a972552c5c85df5468f3aaf797d103da27a492f48c64a_l~70_x~743ee2be13010752947f25f2eda5b1b044b9c8690dcbb5f1493a82650dd39ca2/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd|drmScheme=clearkey&drmLicense=1118d83348830358060d408a72f56f29:648378946f2f70f43af47ff9bf3e329b,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/DDDDAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SPORTSCASTFHD,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5d41776e-651d-4546-a1fb-7556a032fafa/master.m3u8,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) Sportv 3 BR - AQ,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|drmScheme=clearkey&drmLicense=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3,) CANAL5 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4,) AUVIO SPORTS - AQ,,https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/92ad5cd9.isml/.mpd?t=2026-11-29T15:20:00.000|drmScheme=clearkey&drmLicense=46449038127448aca19613acc83cf1c4:08e79cf886caa0d1015b33f33b43976f,) SETANTA SPORTS AQ,,https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8,) Sportscast FHD,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/10aebb0b-9c74-4664-abd9-acc9085c27e8/master.m3u8,) SKY SPORTS HD,,https://edgestream3.pro/hls/hbfkazbkaznc49.m3u8?,) RUSSIAN FEED,,https://bl.rutube.ru/livestream/a1fd78e2a2feb33f0fef612d1e89d2fb/index.m3u8?s=dZh7JGBoPLF3dWOFCuCQ7Q&e=1785073158&scheme=https,) SKY SPORT HD,,https://chatgpt.hereisman.net/playlist/58439/load-playlist?,) ELEVEN SPORTS,,https://r.e.blueonline.tv/l/tvsmart/live/eds/Eleven_Sport_1/DHD/Manifest.mpd|drmScheme=clearkey&drmLicense=69021095220f3c0eae9bc24215fd692b:eb58cfe0458ed0b48f7351fa3393ad59",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Indian Super League",
-        "matchTime": "2026-12-04 17:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/174592/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/118670/image",
-        "team1Title": "Odisha FC",
-        "team2Title": "Bengaluru FC",
-        "streamLink": "SONYLIV PPV -,,https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd|drmScheme=clearkey&drmLicense=4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708,) SERVER TV+ HD,,http://193.47.62.41/hls/JJ777AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | International Friendly Games Women",
-        "matchTime": "2026-12-04 17:35:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7413/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/298498/image",
-        "team1Title": "China",
-        "team2Title": "Malawi",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/JJ777AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) SporTV3 BR FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|drmScheme=clearkey&drmLicense=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3,) SKY SPORT F1 FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd|drmScheme=clearkey&drmLicense=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2,) FORMULA TV HD,,https://chatgpt.hereisman.net/playlist/61789/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) FORMULA+ HD,,https://admin2.formaturamaxi.com.br/f1.m3u8,) SKY F1 (ITALY),,https://g006-lin-it-cmaf-prd-ak.pcdn07.cssott02.com/v~a-0-0_e~1791804090_s~35174801-9c9a-4ac6-8180-bcceaba6c98a_u~fe3b84cbbdf5bc565dd1012e5306ba8dc943c4ee57b1c5b2555a972552c5c85df5468f3aaf797d103da27a492f48c64a_l~70_x~743ee2be13010752947f25f2eda5b1b044b9c8690dcbb5f1493a82650dd39ca2/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd|drmScheme=clearkey&drmLicense=1118d83348830358060d408a72f56f29:648378946f2f70f43af47ff9bf3e329b,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/DDDDAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SPORTSCASTFHD,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5d41776e-651d-4546-a1fb-7556a032fafa/master.m3u8,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) Sportv 3 BR - AQ,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|drmScheme=clearkey&drmLicense=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3,) CANAL5 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4,) AUVIO SPORTS - AQ,,https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/92ad5cd9.isml/.mpd?t=2026-11-29T15:20:00.000|drmScheme=clearkey&drmLicense=46449038127448aca19613acc83cf1c4:08e79cf886caa0d1015b33f33b43976f,) SETANTA SPORTS AQ,,https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8,) Sportscast FHD,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/10aebb0b-9c74-4664-abd9-acc9085c27e8/master.m3u8,) SKY SPORTS HD,,https://edgestream3.pro/hls/hbfkazbkaznc49.m3u8?,) RUSSIAN FEED,,https://bl.rutube.ru/livestream/a1fd78e2a2feb33f0fef612d1e89d2fb/index.m3u8?s=dZh7JGBoPLF3dWOFCuCQ7Q&e=1785073158&scheme=https,) SKY SPORT HD,,https://chatgpt.hereisman.net/playlist/58439/load-playlist?,) ELEVEN SPORTS,,https://r.e.blueonline.tv/l/tvsmart/live/eds/Eleven_Sport_1/DHD/Manifest.mpd|drmScheme=clearkey&drmLicense=69021095220f3c0eae9bc24215fd692b:eb58cfe0458ed0b48f7351fa3393ad59",
         "isHot": true
     },
     {
@@ -210,6 +200,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "BOXING | ACA 210",
+        "matchTime": "2026-12-04 19:05:00",
+        "team1Logo": "https://img2-tv.vl.ru/0025f407481d0e8c6b230a92376a9d5a_400x300.jpg",
+        "team2Logo": "https://img2-tv.vl.ru/0025f407481d0e8c6b230a92376a9d5a_400x300.jpg",
+        "team1Title": "ACA 210",
+        "team2Title": "ACA 210",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Vtora Liga",
         "matchTime": "2026-12-04 19:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3281/image",
@@ -247,6 +247,16 @@
         "team1Title": "ILT20",
         "team2Title": "ILT20",
         "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-12-04 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22478/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/22474/image",
+        "team1Title": "Serbia U17",
+        "team2Title": "France U17",
+        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/FAFAFAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -347,16 +357,6 @@
         "team1Title": "ONE",
         "team2Title": "ONE",
         "streamLink": "ONE PPV - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d,) ONE FIGHT - AQ,,https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8,) BEIN SPORTS AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | U17 World Championship",
-        "matchTime": "2026-12-04 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/22478/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/22474/image",
-        "team1Title": "Serbia U17",
-        "team2Title": "France U17",
-        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/FAFAFAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
@@ -866,7 +866,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4363/image",
         "team1Title": "Boise State Broncos",
         "team2Title": "San Diego State Aztecs",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1620,6 +1620,26 @@
         "isHot": false
     },
     {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-05 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/47357/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4327/image",
+        "team1Title": "Miami Hurricanes",
+        "team2Title": "Wake Forest Demon Deacons",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-05 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4376/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4362/image",
+        "team1Title": "Buffalo Bulls",
+        "team2Title": "Toledo Rockets",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "BOXING | MatchRoom Boxing",
         "matchTime": "2026-12-05 23:00:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",
@@ -1826,7 +1846,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1656/image",
         "team1Title": "RC Strasbourg",
         "team2Title": "Lorient",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1856,7 +1876,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2821/image",
         "team1Title": "FC Barcelona",
         "team2Title": "Celta Vigo",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1910,6 +1930,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-06 03:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/47358/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4332/image",
+        "team1Title": "Georgia Bulldogs",
+        "team2Title": "Texas Longhorns",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Primera A",
         "matchTime": "2026-12-06 03:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/6112/image",
@@ -1937,6 +1967,26 @@
         "team1Title": "Atlético Bucaramanga",
         "team2Title": "Millonarios",
         "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-06 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4375/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4313/image",
+        "team1Title": "Indiana Hoosiers",
+        "team2Title": "UCLA Bruins",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-06 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/188116/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4302/image",
+        "team1Title": "UTSA Roadrunners",
+        "team2Title": "North Texas Mean Green",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -1980,6 +2030,76 @@
         "isHot": false
     },
     {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4393/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4419/image",
+        "team1Title": "Atlanta Falcons",
+        "team2Title": "Detroit Lions",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4425/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4420/image",
+        "team1Title": "New Orleans Saints",
+        "team2Title": "Green Bay Packers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4417/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4416/image",
+        "team1Title": "Cleveland Browns",
+        "team2Title": "Cincinnati Bengals",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4391/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4386/image",
+        "team1Title": "Chicago Bears",
+        "team2Title": "Jacksonville Jaguars",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4426/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4389/image",
+        "team1Title": "New York Giants",
+        "team2Title": "San Francisco 49ers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4388/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4429/image",
+        "team1Title": "Tampa Bay Buccaneers",
+        "team2Title": "Los Angeles Chargers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4431/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4432/image",
+        "team1Title": "Tennessee Titans",
+        "team2Title": "Washington Commanders",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Primera A",
         "matchTime": "2026-12-07 02:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/6118/image",
@@ -1987,6 +2107,46 @@
         "team1Title": "Once Caldas",
         "team2Title": "Independiente Santa Fe",
         "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 03:05:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4412/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4428/image",
+        "team1Title": "Arizona Cardinals",
+        "team2Title": "Philadelphia Eagles",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 03:05:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4418/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4287/image",
+        "team1Title": "Denver Broncos",
+        "team2Title": "Miami Dolphins",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 03:25:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4423/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4415/image",
+        "team1Title": "Minnesota Vikings",
+        "team2Title": "Carolina Panthers",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 03:25:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4424/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4414/image",
+        "team1Title": "New England Patriots",
+        "team2Title": "Buffalo Bills",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -2000,6 +2160,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 07:20:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4345/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4324/image",
+        "team1Title": "Pittsburgh Steelers",
+        "team2Title": "Houston Texans",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "WWE | WWE Monday Night RAW",
         "matchTime": "2026-12-08 06:00:00",
         "team1Logo": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1920,h_1080/c_fill,w_720,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/wrestling_on_fannation/01j7cr769n5sz41833rh.jpg",
@@ -2007,6 +2177,16 @@
         "team1Title": "WWE RAW",
         "team2Title": "WWE RAW",
         "streamLink": "SM IPTV,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) SM IPTV HD,,ok,) SD STREAM,,okOkja,) HD SERVER,,https://edgestream2.pro/hls/zeuryuegn48.m3u8?",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-08 07:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4430/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4392/image",
+        "team1Title": "Seattle Seahawks",
+        "team2Title": "Dallas Cowboys",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -2020,6 +2200,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-11 07:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4424/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4423/image",
+        "team1Title": "New England Patriots",
+        "team2Title": "Minnesota Vikings",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "MIXED MARTIAL ARTS | PFL",
         "matchTime": "2026-12-12 04:00:00",
         "team1Logo": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
@@ -2027,6 +2217,16 @@
         "team1Title": "ZOUAD",
         "team2Title": "DIANI",
         "streamLink": "AD SPORTS EN/AR - AQ,,https://sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd|drmScheme=clearkey&drmLicense=117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/59992\\/load-playlist,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8,) EUROSPORT - AQ,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814,) SD STREAM,,http://193.47.62.55/hls/JJJJ.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-13 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4351/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4340/image",
+        "team1Title": "Army Knights",
+        "team2Title": "Navy Midshipmen",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -2847,6 +3047,26 @@
         "team1Title": "Türkiye",
         "team2Title": "Cameroon",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/JJ777.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-04 17:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/174592/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/118670/image",
+        "team1Title": "Odisha FC",
+        "team2Title": "Bengaluru FC",
+        "streamLink": "SONYLIV PPV -,,https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd|drmScheme=clearkey&drmLicense=4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708,) SERVER TV+ HD,,http://193.47.62.41/hls/JJ777AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | International Friendly Games Women",
+        "matchTime": "2026-12-04 17:35:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7413/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/298498/image",
+        "team1Title": "China",
+        "team2Title": "Malawi",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/JJ777AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
