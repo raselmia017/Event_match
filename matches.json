@@ -80,16 +80,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | WNBL",
-        "matchTime": "2026-12-04 14:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/122098/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/122094/image",
-        "team1Title": "Canberra Capitals",
-        "team2Title": "Bendigo Spirit",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/DDDD.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | NBL",
         "matchTime": "2026-12-04 14:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3613/image",
@@ -97,16 +87,6 @@
         "team1Title": "Illawarra Hawks",
         "team2Title": "Sydney Kings",
         "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/DDDDA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Australian Championship",
-        "matchTime": "2026-12-04 14:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/262294/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2939/image",
-        "team1Title": "Preston Lions FC",
-        "team2Title": "Sydney United 58",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/crrr.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -157,6 +137,26 @@
         "team1Title": "Odisha FC",
         "team2Title": "Bengaluru FC",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | International Friendly Games Women",
+        "matchTime": "2026-12-04 17:35:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7413/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/298498/image",
+        "team1Title": "China",
+        "team2Title": "Malawi",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "OTHER | DARTS PDC",
+        "matchTime": "2026-12-04 18:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
+        "team1Title": "DARTS PDC",
+        "team2Title": "DARTS PDC",
+        "streamLink": "SPORTS1 FHD,,https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|drmScheme=clearkey&drmLicense=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0",
         "isHot": true
     },
     {
@@ -247,26 +247,6 @@
         "team1Title": "Los Angeles Rams",
         "team2Title": "Kansas City Chiefs",
         "streamLink": "TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) Sky Top Event- AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SM IPTV Live,,Ok",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | International Friendly Games Women",
-        "matchTime": "2026-12-04 17:35:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7413/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/298498/image",
-        "team1Title": "China",
-        "team2Title": "Malawi",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "OTHER | DARTS PDC",
-        "matchTime": "2026-12-04 18:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
-        "team1Title": "DARTS PDC",
-        "team2Title": "DARTS PDC",
-        "streamLink": "SPORTS1 FHD,,https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|drmScheme=clearkey&drmLicense=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0",
         "isHot": false
     },
     {
@@ -2837,6 +2817,26 @@
         "team1Title": "New Zealand Breakers",
         "team2Title": "Melbourne United",
         "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GGGGA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SM IPTV Live,,Ok",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | WNBL",
+        "matchTime": "2026-12-04 14:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/122098/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/122094/image",
+        "team1Title": "Canberra Capitals",
+        "team2Title": "Bendigo Spirit",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/DDDD.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Australian Championship",
+        "matchTime": "2026-12-04 14:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/262294/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2939/image",
+        "team1Title": "Preston Lions FC",
+        "team2Title": "Sydney United 58",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/crrr.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
