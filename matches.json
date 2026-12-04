@@ -130,16 +130,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "HANDBALL | Division 1",
-        "matchTime": "2026-12-04 18:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/80227/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6756/image",
-        "team1Title": "AS Ramat Hasharon",
-        "team2Title": "Maccabi Rishon Le Zion",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
         "eventTitle": "BOXING | One Friday Fights",
         "matchTime": "2026-12-04 18:05:00",
         "team1Logo": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
@@ -147,16 +137,6 @@
         "team1Title": "One Friday Fights",
         "team2Title": "One Friday Fights",
         "streamLink": "Server 1,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d,) Server 2,,https://tglmp02.akamaized.net/out/v1/3170252e3fb0453085f2f4b0f8401a6b/manifest.mpd|drmScheme=clearkey&drmLicense=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271,) Server 3,,https://fastly.live.brightcove.com/1850722103624061910/ap-southeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaTE3dzIxLmVncmVzcy5zYjBmOGsiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NTA3MjIxMDM2MjQwNjE5MTAifQ.MQrZwY5puqZGRgWL843gOZ-Y7i2jUGB5McfZKwoOB1I/playlist-hls.m3u8,) MMA Fighting,,https://chatgpt.hereisman.net/playlist/61127/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-04 18:40:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/530631/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/269199/image",
-        "team1Title": "Neom SC",
-        "team2Title": "Al-Kholood",
-        "streamLink": "HD STREAMING.,,https://fhlsport956.cdq805neth.xyz/token-I0JykrmSKv-G6GF6y_Y5kTrQlMOHhX_jOHaox6YdETOks-LKHUFbA5QtqRJWWkkGQHzBwzNplfx4fJFNVhMK_JFkT0yyN4I.b/cfall/s2001/v3b/2q153p5snUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_1001634/index.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/FAFAFA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -280,6 +260,46 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | CAF Confederations Cup",
+        "matchTime": "2026-12-04 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/829159/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/212411/image",
+        "team1Title": "Durban City FC",
+        "team2Title": "Azam FC",
+        "streamLink": "beIN SPORTS 1 FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-12-04 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22618/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/22592/image",
+        "team1Title": "Japan U17",
+        "team2Title": "Colombia U17",
+        "streamLink": "DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | International Friendly Games Women",
+        "matchTime": "2026-12-04 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/186328/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/316945/image",
+        "team1Title": "Côte d'Ivoire",
+        "team2Title": "Senegal",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | International Friendly Games Women",
+        "matchTime": "2026-12-04 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/180004/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7420/image",
+        "team1Title": "Algeria",
+        "team2Title": "Nigeria",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
         "matchTime": "2026-12-04 01:00:00",
         "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
@@ -397,46 +417,6 @@
         "team1Title": "ONE",
         "team2Title": "ONE",
         "streamLink": "ONE PPV - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d,) ONE FIGHT - AQ,,https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8,) BEIN SPORTS AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | CAF Confederations Cup",
-        "matchTime": "2026-12-04 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/829159/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/212411/image",
-        "team1Title": "Durban City FC",
-        "team2Title": "Azam FC",
-        "streamLink": "beIN SPORTS 1 FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | U17 World Championship",
-        "matchTime": "2026-12-04 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/22618/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/22592/image",
-        "team1Title": "Japan U17",
-        "team2Title": "Colombia U17",
-        "streamLink": "DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | International Friendly Games Women",
-        "matchTime": "2026-12-04 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/186328/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/316945/image",
-        "team1Title": "Côte d'Ivoire",
-        "team2Title": "Senegal",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | International Friendly Games Women",
-        "matchTime": "2026-12-04 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/180004/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7420/image",
-        "team1Title": "Algeria",
-        "team2Title": "Nigeria",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -2917,6 +2897,26 @@
         "team1Title": "TNA iMPACT",
         "team2Title": "TNA iMPACT",
         "streamLink": "TNA LIVE HD,,https://word.onnext.site/dailymotion/live/playlist/54.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/RIIIAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | Division 1",
+        "matchTime": "2026-12-04 18:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/80227/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6756/image",
+        "team1Title": "AS Ramat Hasharon",
+        "team2Title": "Maccabi Rishon Le Zion",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-04 18:40:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/530631/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/269199/image",
+        "team1Title": "Neom SC",
+        "team2Title": "Al-Kholood",
+        "streamLink": "HD STREAMING.,,https://fhlsport956.cdq805neth.xyz/token-I0JykrmSKv-G6GF6y_Y5kTrQlMOHhX_jOHaox6YdETOks-LKHUFbA5QtqRJWWkkGQHzBwzNplfx4fJFNVhMK_JFkT0yyN4I.b/cfall/s2001/v3b/2q153p5snUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%3D/hedy/sx_1001634/index.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/FAFAFA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
