@@ -90,26 +90,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | WNBL",
-        "matchTime": "2026-12-04 16:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/122108/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/122104/image",
-        "team1Title": "Perth Lynx",
-        "team2Title": "Sydney Flames",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | International Friendly Games Women",
-        "matchTime": "2026-12-04 16:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/132948/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/491173/image",
-        "team1Title": "Myanmar",
-        "team2Title": "Hong Kong",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/crrrAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Tanzanian Premier League",
         "matchTime": "2026-12-04 17:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/380759/image",
@@ -250,6 +230,26 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-12-04 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22607/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/323076/image",
+        "team1Title": "Greece U17",
+        "team2Title": "Senegal U17",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/H666Q.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-04 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/40655/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/230661/image",
+        "team1Title": "East Bengal FC",
+        "team2Title": "Punjab FC",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/JJ777AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?|Referer=https://xlz.domainkqt.cc/",
+        "isHot": true
+    },
+    {
         "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
         "matchTime": "2026-12-04 01:00:00",
         "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
@@ -347,26 +347,6 @@
         "team1Title": "ONE",
         "team2Title": "ONE",
         "streamLink": "ONE PPV - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d,) ONE FIGHT - AQ,,https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8,) BEIN SPORTS AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | U17 World Championship",
-        "matchTime": "2026-12-04 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/22607/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/323076/image",
-        "team1Title": "Greece U17",
-        "team2Title": "Senegal U17",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/H666Q.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Indian Super League",
-        "matchTime": "2026-12-04 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/40655/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/230661/image",
-        "team1Title": "East Bengal FC",
-        "team2Title": "Punjab FC",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/JJ777AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?|Referer=https://xlz.domainkqt.cc/",
         "isHot": false
     },
     {
@@ -2847,6 +2827,26 @@
         "team1Title": "Preston Lions FC",
         "team2Title": "Sydney United 58",
         "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/crrr.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | WNBL",
+        "matchTime": "2026-12-04 16:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/122108/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/122104/image",
+        "team1Title": "Perth Lynx",
+        "team2Title": "Sydney Flames",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | International Friendly Games Women",
+        "matchTime": "2026-12-04 16:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/132948/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/491173/image",
+        "team1Title": "Myanmar",
+        "team2Title": "Hong Kong",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/crrrAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
