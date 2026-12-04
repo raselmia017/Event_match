@@ -100,26 +100,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Copa del Rey DRAW",
-        "matchTime": "2026-12-04 18:00:00",
-        "team1Logo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "team2Logo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "team1Title": "Copa del Rey",
-        "team2Title": "DRAW",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "OTHER | Horse Racing",
-        "matchTime": "2026-12-04 18:00:00",
-        "team1Logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
-        "team2Logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
-        "team1Title": "Horse Racing",
-        "team2Title": "Horse Racing",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/vavavavaq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) 2. LOW QUALITY (USE VPN),,http://193.47.62.55/hls/vavavava.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FOX2 SPORTS FHD.,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHER | DARTS PDC",
         "matchTime": "2026-12-04 18:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
@@ -280,6 +260,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-04 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271242/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/249073/image",
+        "team1Title": "Xavier Musketeers",
+        "team2Title": "Marquette Golden Eagles",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61791/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
         "eventTitle": "HANDBALL | European Championship Women",
         "matchTime": "2026-12-04 22:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/38452/image",
@@ -306,7 +296,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5065/image",
         "team1Title": "Wieczysta Kraków",
         "team2Title": "MKS Korona Kielce",
-        "streamLink": "SERVER TV+ HD,,https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.50/hls/syyyQQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SERVER TV+ HD,,https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
         "isHot": true
     },
     {
@@ -326,7 +316,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3508/image",
         "team1Title": "Beşiktaş JK",
         "team2Title": "Panathinaikos BC",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.50/hls/syyy.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -336,7 +326,7 @@
         "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojAXpDVYQ8eDCnzLF24wvEhrmjMu3xBp9gTvk86MnsQ&s=10",
         "team1Title": "Adam Azim",
         "team2Title": "Gabriel Gollaz Valenzuela",
-        "streamLink": "Link 1,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "Link 1,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/CFFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -377,6 +367,26 @@
         "team1Title": "Al-Nassr",
         "team2Title": "Al-Qadsiah",
         "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) SportDigital FussBall,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) ARABIC HD,,https://ppromaxsimo.publicvm.com/my/444/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co",
+        "isHot": true
+    },
+    {
+        "eventTitle": "OTHER | ALPINE SKI",
+        "matchTime": "2026-12-05 00:00:00",
+        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd4SQZo1Nzs6SVN6iU9hGIQcu1nGcTSBQ8e6hIir59mg&s=10",
+        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd4SQZo1Nzs6SVN6iU9hGIQcu1nGcTSBQ8e6hIir59mg&s=10",
+        "team1Title": "Beaver Creek | Men's Downhill",
+        "team2Title": "Beaver Creek | Men's Downhill",
+        "streamLink": "TNT3UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | Euroleague",
+        "matchTime": "2026-12-05 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6662/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/526165/image",
+        "team1Title": "Kauno Žalgiris",
+        "team2Title": "BC Dubai",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": true
     },
     {
@@ -507,26 +517,6 @@
         "team1Title": "McKenna",
         "team2Title": "Aleksejevs",
         "streamLink": "SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/60029\\/load-playlist-multi,) SETANTA SPORTS AQ,,https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8,) SD STREAM,,http://193.47.62.55/hls/A111AAAAAQQQA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "OTHER | ALPINE SKI",
-        "matchTime": "2026-12-05 00:00:00",
-        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd4SQZo1Nzs6SVN6iU9hGIQcu1nGcTSBQ8e6hIir59mg&s=10",
-        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd4SQZo1Nzs6SVN6iU9hGIQcu1nGcTSBQ8e6hIir59mg&s=10",
-        "team1Title": "Beaver Creek | Men's Downhill",
-        "team2Title": "Beaver Creek | Men's Downhill",
-        "streamLink": "TNT3UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | Euroleague",
-        "matchTime": "2026-12-05 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6662/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/526165/image",
-        "team1Title": "Kauno Žalgiris",
-        "team2Title": "BC Dubai",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -2897,6 +2887,26 @@
         "team1Title": "TNA iMPACT",
         "team2Title": "TNA iMPACT",
         "streamLink": "TNA LIVE HD,,https://word.onnext.site/dailymotion/live/playlist/54.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/RIIIAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey DRAW",
+        "matchTime": "2026-12-04 18:00:00",
+        "team1Logo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "team2Logo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "team1Title": "Copa del Rey",
+        "team2Title": "DRAW",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "OTHER | Horse Racing",
+        "matchTime": "2026-12-04 18:00:00",
+        "team1Logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
+        "team2Logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
+        "team1Title": "Horse Racing",
+        "team2Title": "Horse Racing",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/vavavavaq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) 2. LOW QUALITY (USE VPN),,http://193.47.62.55/hls/vavavava.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FOX2 SPORTS FHD.,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
         "isHot": false
     },
     {
