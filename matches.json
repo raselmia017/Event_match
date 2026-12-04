@@ -120,16 +120,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | Euroleague",
-        "matchTime": "2026-12-04 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6678/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3508/image",
-        "team1Title": "Beşiktaş JK",
-        "team2Title": "Panathinaikos BC",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.50/hls/syyy.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "BOXING | UFC EVENTO",
         "matchTime": "2026-12-04 23:00:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojAXpDVYQ8eDCnzLF24wvEhrmjMu3xBp9gTvk86MnsQ&s=10",
@@ -137,46 +127,6 @@
         "team1Title": "Adam Azim",
         "team2Title": "Gabriel Gollaz Valenzuela",
         "streamLink": "Link 1,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/CFFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | South African Premier Division",
-        "matchTime": "2026-12-04 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/263077/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/70946/image",
-        "team1Title": "Marumo Gallants FC",
-        "team2Title": "Chippa United",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | 2. Bundesliga",
-        "matchTime": "2026-12-04 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2540/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2595/image",
-        "team1Title": "Arminia Bielefeld",
-        "team2Title": "SG Dynamo Dresden",
-        "streamLink": "BeIN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | 2. Bundesliga",
-        "matchTime": "2026-12-04 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2532/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2581/image",
-        "team1Title": "Energie Cottbus",
-        "team2Title": "VfL Osnabrück",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-04 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/23400/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/56027/image",
-        "team1Title": "Al-Nassr",
-        "team2Title": "Al-Qadsiah",
-        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) SportDigital FussBall,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) ARABIC HD,,https://ppromaxsimo.publicvm.com/my/444/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co",
         "isHot": true
     },
     {
@@ -410,6 +360,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Categoría Primera B",
+        "matchTime": "2026-12-05 03:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6114/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6119/image",
+        "team1Title": "Envigado FC",
+        "team2Title": "Real Cartagena",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
         "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
         "matchTime": "2026-12-04 01:00:00",
         "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
@@ -537,16 +497,6 @@
         "team1Title": "McKenna",
         "team2Title": "Aleksejevs",
         "streamLink": "SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/60029\\/load-playlist-multi,) SETANTA SPORTS AQ,,https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8,) SD STREAM,,http://193.47.62.55/hls/A111AAAAAQQQA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Categoría Primera B",
-        "matchTime": "2026-12-05 03:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6114/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6119/image",
-        "team1Title": "Envigado FC",
-        "team2Title": "Real Cartagena",
-        "streamLink": "",
         "isHot": false
     },
     {
@@ -2977,6 +2927,56 @@
         "team1Title": "Galatasaray",
         "team2Title": "Çaykur Rizespor",
         "streamLink": "BeIN SPORTS3 -- FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) ARABIC HD,,https://ppromaxsimo.publicvm.com/my/111/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | Euroleague",
+        "matchTime": "2026-12-04 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6678/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3508/image",
+        "team1Title": "Beşiktaş JK",
+        "team2Title": "Panathinaikos BC",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.50/hls/syyy.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | South African Premier Division",
+        "matchTime": "2026-12-04 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/263077/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/70946/image",
+        "team1Title": "Marumo Gallants FC",
+        "team2Title": "Chippa United",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | 2. Bundesliga",
+        "matchTime": "2026-12-04 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2540/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2595/image",
+        "team1Title": "Arminia Bielefeld",
+        "team2Title": "SG Dynamo Dresden",
+        "streamLink": "BeIN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | 2. Bundesliga",
+        "matchTime": "2026-12-04 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2532/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2581/image",
+        "team1Title": "Energie Cottbus",
+        "team2Title": "VfL Osnabrück",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-04 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/23400/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/56027/image",
+        "team1Title": "Al-Nassr",
+        "team2Title": "Al-Qadsiah",
+        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) SportDigital FussBall,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) ARABIC HD,,https://ppromaxsimo.publicvm.com/my/444/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co",
         "isHot": false
     },
     {
