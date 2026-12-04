@@ -130,6 +130,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Tanzanian Premier League",
+        "matchTime": "2026-12-04 17:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/380759/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/327300/image",
+        "team1Title": "TRA United SC",
+        "team2Title": "Polisi Tanzania FC",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
         "matchTime": "2026-12-04 01:00:00",
         "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
@@ -217,16 +227,6 @@
         "team1Title": "Los Angeles Rams",
         "team2Title": "Kansas City Chiefs",
         "streamLink": "TSN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) Sky Top Event- AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SM IPTV Live,,Ok",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Tanzanian Premier League",
-        "matchTime": "2026-12-04 17:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/380759/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/327300/image",
-        "team1Title": "TRA United SC",
-        "team2Title": "Polisi Tanzania FC",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
