@@ -150,26 +150,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-04 21:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34469/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/56035/image",
-        "team1Title": "Al-Ahli",
-        "team2Title": "Al Faisaly",
-        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) HD QUALITY,,https://ppromaxsimo.publicvm.com/my/444/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/H666QQQQAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UAE Pro League",
-        "matchTime": "2026-12-04 21:25:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/46332/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/264111/image",
-        "team1Title": "Al-Nasr Dubai",
-        "team2Title": "Shabab Al-Ahli Dubai",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.50/hls/H666QQQQAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "BOXING | Zuffa Boxing",
         "matchTime": "2026-12-04 21:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/470906/image",
@@ -380,6 +360,76 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
+        "matchTime": "2026-12-05 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2972/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2951/image",
+        "team1Title": "SC Telstar",
+        "team2Title": "FC Groningen",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | CAF Champions League",
+        "matchTime": "2026-12-05 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/42204/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/42368/image",
+        "team1Title": "MC Alger",
+        "team2Title": "Zamalek SC",
+        "streamLink": "ARABIC HD,,https://ppromaxsimo.publicvm.com/my/222/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) SERVER TV+ HD,,https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8,) beIN XTRA FHD,,https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Eerste Divisie",
+        "matchTime": "2026-12-05 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2958/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2980/image",
+        "team1Title": "Vitesse",
+        "team2Title": "VVV-Venlo",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Eerste Divisie",
+        "matchTime": "2026-12-05 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2976/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2973/image",
+        "team1Title": "MVV Maastricht",
+        "team2Title": "FC Dordrecht",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Eerste Divisie",
+        "matchTime": "2026-12-05 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2956/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/46161/image",
+        "team1Title": "RKC Waalwijk",
+        "team2Title": "Jong AZ Alkmaar",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Eerste Divisie",
+        "matchTime": "2026-12-05 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2978/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2990/image",
+        "team1Title": "TOP Oss",
+        "team2Title": "Almere City FC",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Eerste Divisie",
+        "matchTime": "2026-12-05 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2974/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/53067/image",
+        "team1Title": "Helmond Sport",
+        "team2Title": "Jong FC Utrecht",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
         "matchTime": "2026-12-04 01:00:00",
         "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
@@ -507,76 +557,6 @@
         "team1Title": "McKenna",
         "team2Title": "Aleksejevs",
         "streamLink": "SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/60029\\/load-playlist-multi,) SETANTA SPORTS AQ,,https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8,) SD STREAM,,http://193.47.62.55/hls/A111AAAAAQQQA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
-        "matchTime": "2026-12-05 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2972/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2951/image",
-        "team1Title": "SC Telstar",
-        "team2Title": "FC Groningen",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | CAF Champions League",
-        "matchTime": "2026-12-05 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/42204/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/42368/image",
-        "team1Title": "MC Alger",
-        "team2Title": "Zamalek SC",
-        "streamLink": "ARABIC HD,,https://ppromaxsimo.publicvm.com/my/222/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) SERVER TV+ HD,,https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8,) beIN XTRA FHD,,https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Eerste Divisie",
-        "matchTime": "2026-12-05 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2958/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2980/image",
-        "team1Title": "Vitesse",
-        "team2Title": "VVV-Venlo",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Eerste Divisie",
-        "matchTime": "2026-12-05 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2976/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2973/image",
-        "team1Title": "MVV Maastricht",
-        "team2Title": "FC Dordrecht",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Eerste Divisie",
-        "matchTime": "2026-12-05 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2956/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/46161/image",
-        "team1Title": "RKC Waalwijk",
-        "team2Title": "Jong AZ Alkmaar",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Eerste Divisie",
-        "matchTime": "2026-12-05 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2978/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2990/image",
-        "team1Title": "TOP Oss",
-        "team2Title": "Almere City FC",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Eerste Divisie",
-        "matchTime": "2026-12-05 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2974/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/53067/image",
-        "team1Title": "Helmond Sport",
-        "team2Title": "Jong FC Utrecht",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
@@ -2987,6 +2967,26 @@
         "team1Title": "Serbia U17",
         "team2Title": "France U17",
         "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) ARABIC HD,,https://ppromaxsimo.publicvm.com/my/555/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/FAFAFAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-04 21:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34469/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/56035/image",
+        "team1Title": "Al-Ahli",
+        "team2Title": "Al Faisaly",
+        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) HD QUALITY,,https://ppromaxsimo.publicvm.com/my/444/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/H666QQQQAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UAE Pro League",
+        "matchTime": "2026-12-04 21:25:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/46332/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/264111/image",
+        "team1Title": "Al-Nasr Dubai",
+        "team2Title": "Shabab Al-Ahli Dubai",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.50/hls/H666QQQQAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
