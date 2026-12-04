@@ -120,36 +120,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "HANDBALL | European Championship Women",
-        "matchTime": "2026-12-04 22:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/38452/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6886/image",
-        "team1Title": "Switzerland",
-        "team2Title": "North Macedonia",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.44/hls/gtgtgtAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Ekstraklasa",
-        "matchTime": "2026-12-04 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/334956/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5065/image",
-        "team1Title": "Wieczysta Kraków",
-        "team2Title": "MKS Korona Kielce",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.50/hls/syyyQQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SERVER TV+ HD,,https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
-        "matchTime": "2026-12-04 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3061/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3064/image",
-        "team1Title": "Galatasaray",
-        "team2Title": "Çaykur Rizespor",
-        "streamLink": "BeIN SPORTS3 -- FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) ARABIC HD,,https://ppromaxsimo.publicvm.com/my/111/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | Euroleague",
         "matchTime": "2026-12-04 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/6678/image",
@@ -430,6 +400,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
+        "matchTime": "2026-12-05 02:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3001/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3007/image",
+        "team1Title": "Sporting CP",
+        "team2Title": "CS Marítimo",
+        "streamLink": "DSPORTS2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) SportDigital FussBall,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) HD QUALITY,,https://ppromaxsimo.publicvm.com/my/777/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co",
+        "isHot": true
+    },
+    {
         "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
         "matchTime": "2026-12-04 01:00:00",
         "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
@@ -557,16 +537,6 @@
         "team1Title": "McKenna",
         "team2Title": "Aleksejevs",
         "streamLink": "SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/60029\\/load-playlist-multi,) SETANTA SPORTS AQ,,https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8,) SD STREAM,,http://193.47.62.55/hls/A111AAAAAQQQA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
-        "matchTime": "2026-12-05 02:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3001/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3007/image",
-        "team1Title": "Sporting CP",
-        "team2Title": "CS Marítimo",
-        "streamLink": "DSPORTS2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) SportDigital FussBall,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) HD QUALITY,,https://ppromaxsimo.publicvm.com/my/777/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co",
         "isHot": false
     },
     {
@@ -2970,6 +2940,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-04 22:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/38452/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6886/image",
+        "team1Title": "Switzerland",
+        "team2Title": "North Macedonia",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.44/hls/gtgtgtAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Russian Premier League",
         "matchTime": "2026-12-04 22:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/362016/image",
@@ -2977,6 +2957,26 @@
         "team1Title": "Dinamo Makhachkala",
         "team2Title": "Krylya Sovetov Samara",
         "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.44/hls/gtgtgtAAAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Ekstraklasa",
+        "matchTime": "2026-12-04 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/334956/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5065/image",
+        "team1Title": "Wieczysta Kraków",
+        "team2Title": "MKS Korona Kielce",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.50/hls/syyyQQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SERVER TV+ HD,,https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-04 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3061/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3064/image",
+        "team1Title": "Galatasaray",
+        "team2Title": "Çaykur Rizespor",
+        "streamLink": "BeIN SPORTS3 -- FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) ARABIC HD,,https://ppromaxsimo.publicvm.com/my/111/index.m3u8|Referer=https://p.korax90.co/origin=https://p.korax90.co",
         "isHot": false
     },
     {
