@@ -1,35 +1,5 @@
 [
     {
-        "eventTitle": "FOOTBALL | 2. Bundesliga",
-        "matchTime": "2026-12-05 18:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2523/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2542/image",
-        "team1Title": "1. FC Nürnberg",
-        "team2Title": "VfL Bochum 1848",
-        "streamLink": "SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd|drmScheme=clearkey&drmLicense=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/htttAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TOP EVENT (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | 2. Bundesliga",
-        "matchTime": "2026-12-05 18:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2675/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2551/image",
-        "team1Title": "1. FC Kaiserslautern",
-        "team2Title": "SpVgg Greuther Fürth",
-        "streamLink": "SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd|drmScheme=clearkey&drmLicense=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/htttA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TOP EVENT (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | 2. Bundesliga",
-        "matchTime": "2026-12-05 18:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2553/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2573/image",
-        "team1Title": "Karlsruher SC",
-        "team2Title": "Holstein Kiel",
-        "streamLink": "SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5khejitbfa/out/v1/cd1b46757d9741bfbf3edbc84a179f39/cenc.mpd|drmScheme=clearkey&drmLicense=eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/htttAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TOP EVENT (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Saudi Pro League",
         "matchTime": "2026-12-05 18:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/168094/image",
@@ -697,7 +667,7 @@
         "team1Title": "Harlequin FC",
         "team2Title": "Leicester Tigers",
         "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | LaLiga",
@@ -707,7 +677,7 @@
         "team1Title": "Rayo Vallecano",
         "team2Title": "Levante UD",
         "streamLink": "BeIN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | LaLiga 2",
@@ -717,7 +687,7 @@
         "team1Title": "CE Sabadell",
         "team2Title": "Eibar",
         "streamLink": "LaLiga Hypermotion,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Liga Portugal Betclic",
@@ -727,7 +697,7 @@
         "team1Title": "CD Nacional",
         "team2Title": "Benfica",
         "streamLink": "DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
@@ -737,7 +707,7 @@
         "team1Title": "Willem II Tilburg",
         "team2Title": "Feyenoord",
         "streamLink": "SportDigital FussBall,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BOXING | UFC",
@@ -1907,6 +1877,36 @@
         "team1Title": "FC Goa",
         "team2Title": "Mumbai City FC",
         "streamLink": "FHD STREAMING,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v5breunnmj/out/v1/4754f79e69694f478310d1b7dec0364c/cenc.mpd|drmScheme=clearkey&drmLicense=f539ce8d883c5300cc0dd4a424f2282c:b58213a232234085b125bbfd3599fe1f,) SERVER TV+ HD,,http://193.47.62.41/hls/fuuuaaaqqqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | 2. Bundesliga",
+        "matchTime": "2026-12-05 18:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2523/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2542/image",
+        "team1Title": "1. FC Nürnberg",
+        "team2Title": "VfL Bochum 1848",
+        "streamLink": "SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd|drmScheme=clearkey&drmLicense=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/htttAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TOP EVENT (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | 2. Bundesliga",
+        "matchTime": "2026-12-05 18:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2675/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2551/image",
+        "team1Title": "1. FC Kaiserslautern",
+        "team2Title": "SpVgg Greuther Fürth",
+        "streamLink": "SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd|drmScheme=clearkey&drmLicense=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/htttA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TOP EVENT (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | 2. Bundesliga",
+        "matchTime": "2026-12-05 18:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2553/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2573/image",
+        "team1Title": "Karlsruher SC",
+        "team2Title": "Holstein Kiel",
+        "streamLink": "SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5khejitbfa/out/v1/cd1b46757d9741bfbf3edbc84a179f39/cenc.mpd|drmScheme=clearkey&drmLicense=eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/htttAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TOP EVENT (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
         "isHot": false
     }
 ]
