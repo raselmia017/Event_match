@@ -120,186 +120,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/40/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7/image",
-        "team1Title": "Aston Villa",
-        "team2Title": "Crystal Palace",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/35/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/11/image",
-        "team1Title": "Manchester United",
-        "team2Title": "Coventry City",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/60/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/96/image",
-        "team1Title": "Bournemouth",
-        "team2Title": "Hull City",
-        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/32/image",
-        "team1Title": "Leeds United",
-        "team2Title": "Ipswich Town",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Scottish Premiership",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2357/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2363/image",
-        "team1Title": "Dundee FC",
-        "team2Title": "Falkirk FC",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Scottish Premiership",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2354/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2351/image",
-        "team1Title": "Hibernian",
-        "team2Title": "Rangers",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Scottish Premiership",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2346/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2347/image",
-        "team1Title": "Motherwell",
-        "team2Title": "Kilmarnock",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Scottish Premiership",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2355/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2349/image",
-        "team1Title": "Aberdeen",
-        "team2Title": "Dundee United",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Scottish Premiership",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2352/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2348/image",
-        "team1Title": "Celtic",
-        "team2Title": "St. Johnstone",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/61/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/92/image",
-        "team1Title": "Cardiff City",
-        "team2Title": "Lincoln City",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/45/image",
-        "team1Title": "Wolverhampton",
-        "team2Title": "Southampton",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/8/image",
-        "team1Title": "Portsmouth",
-        "team2Title": "West Bromwich Albion",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/47/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/9/image",
-        "team1Title": "Charlton Athletic",
-        "team2Title": "Birmingham City",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/263/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/64/image",
-        "team1Title": "Norwich City",
-        "team2Title": "Wrexham",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/29/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1/image",
-        "team1Title": "Stoke City",
-        "team2Title": "Queens Park Rangers",
-        "streamLink": "BEIN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | League One",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/54/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/95/image",
-        "team1Title": "Peterborough United",
-        "team2Title": "Oxford United",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | League Two",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/51/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/37998/image",
-        "team1Title": "Tranmere Rovers",
-        "team2Title": "Salford City",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | League Two",
-        "matchTime": "2026-12-05 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/26/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4875/image",
-        "team1Title": "Walsall",
-        "team2Title": "Crawley Town",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "RUGBY | Prem Rugby",
         "matchTime": "2026-12-05 21:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4202/image",
@@ -647,7 +467,7 @@
         "team1Title": "Juve Stabia",
         "team2Title": "Benevento",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
@@ -1906,6 +1726,186 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/168086/image",
         "team1Title": "Al-Riyadh",
         "team2Title": "Al-Hazem",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/40/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7/image",
+        "team1Title": "Aston Villa",
+        "team2Title": "Crystal Palace",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/35/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/11/image",
+        "team1Title": "Manchester United",
+        "team2Title": "Coventry City",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/60/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/96/image",
+        "team1Title": "Bournemouth",
+        "team2Title": "Hull City",
+        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/32/image",
+        "team1Title": "Leeds United",
+        "team2Title": "Ipswich Town",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2357/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2363/image",
+        "team1Title": "Dundee FC",
+        "team2Title": "Falkirk FC",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2354/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2351/image",
+        "team1Title": "Hibernian",
+        "team2Title": "Rangers",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2346/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2347/image",
+        "team1Title": "Motherwell",
+        "team2Title": "Kilmarnock",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2355/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2349/image",
+        "team1Title": "Aberdeen",
+        "team2Title": "Dundee United",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2352/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2348/image",
+        "team1Title": "Celtic",
+        "team2Title": "St. Johnstone",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/61/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/92/image",
+        "team1Title": "Cardiff City",
+        "team2Title": "Lincoln City",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/45/image",
+        "team1Title": "Wolverhampton",
+        "team2Title": "Southampton",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/8/image",
+        "team1Title": "Portsmouth",
+        "team2Title": "West Bromwich Albion",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/47/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/9/image",
+        "team1Title": "Charlton Athletic",
+        "team2Title": "Birmingham City",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/263/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/64/image",
+        "team1Title": "Norwich City",
+        "team2Title": "Wrexham",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/29/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1/image",
+        "team1Title": "Stoke City",
+        "team2Title": "Queens Park Rangers",
+        "streamLink": "BEIN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | League One",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/54/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/95/image",
+        "team1Title": "Peterborough United",
+        "team2Title": "Oxford United",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | League Two",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/51/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/37998/image",
+        "team1Title": "Tranmere Rovers",
+        "team2Title": "Salford City",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | League Two",
+        "matchTime": "2026-12-05 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/26/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4875/image",
+        "team1Title": "Walsall",
+        "team2Title": "Crawley Town",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     }
