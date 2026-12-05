@@ -90,26 +90,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-05 05:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/101865/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/87208/image",
-        "team1Title": "Bryant Bulldogs",
-        "team2Title": "Brown Bears",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61801/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-05 05:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86756/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/101901/image",
-        "team1Title": "Tennessee State Tigers",
-        "team2Title": "Grambling St Tigers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61799/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHER | Lacrosse (NLL)",
         "matchTime": "2026-12-05 05:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWrGpFMd-xX8IU7TbEWBxwAJoMIN7caR2Uh3V86DmpMQ&s=10",
@@ -260,6 +240,56 @@
         "isHot": true
     },
     {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/334101/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271007/image",
+        "team1Title": "Lindenwood Lions",
+        "team2Title": "South Dakota Coyotes",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61811/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/216380/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271188/image",
+        "team1Title": "West Virginia Mountaineers",
+        "team2Title": "Harvard Crimson",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61805/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/216430/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271011/image",
+        "team1Title": "South Florida Bulls",
+        "team2Title": "Morgan State Bears",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61818/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271123/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271204/image",
+        "team1Title": "North Florida Ospreys",
+        "team2Title": "South Alabama Jaguars",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61816/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271251/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/216411/image",
+        "team1Title": "Butler Bulldogs",
+        "team2Title": "Seton Hall Pirates",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61808/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
         "eventTitle": "OTHER | GOLF EVENTO",
         "matchTime": "2026-12-05 06:05:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
@@ -356,7 +386,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/347100/image",
         "team1Title": "New Mexico Lobos",
         "team2Title": "North Dakota State Bison",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61831/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -366,7 +396,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3678/image",
         "team1Title": "Vancouver Canucks",
         "team2Title": "Buffalo Sabres",
-        "streamLink": "SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3f3ccca6-445f-4955-99eb-4d0393539ce8/master.m3u8",
+        "streamLink": "QUALITY + HD,,https://chatgpt.hereisman.net/playlist/61830/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3f3ccca6-445f-4955-99eb-4d0393539ce8/master.m3u8",
         "isHot": true
     },
     {
@@ -376,7 +406,27 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3429/image",
         "team1Title": "Dallas Mavericks",
         "team2Title": "San Antonio Spurs",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/F999A.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "QUALITY + HD,,https://chatgpt.hereisman.net/playlist/61834/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) QUALITY + HD 2,,https://chatgpt.hereisman.net/playlist/61833/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/F999A.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-05 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3675/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/381707/image",
+        "team1Title": "Anaheim Ducks",
+        "team2Title": "Seattle Kraken",
+        "streamLink": "SKY TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3dd6742e-5179-42e3-bf0b-f4386e7b91c9/master.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86822/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/87198/image",
+        "team1Title": "Loyola Marymount Lions",
+        "team2Title": "Hawaii Rainbow Warriors",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -517,26 +567,6 @@
         "team1Title": "BKFC",
         "team2Title": "BKFC",
         "streamLink": "FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd|drmScheme=clearkey&drmLicense=fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681,) SM IPTV - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lbgomzfdel/out/v1/99687c04728943498f884d9bf6a0c837/cenc.mpd|drmScheme=clearkey&drmLicense=1918ddf008413696077e06138983c5f9:2d66e0d80ca9ac6ad8b8c230a97f74b4,) SM IPTV Live,,https://chatgpt.hereisman.net/playlist/59476/load-playlist,) SD STREAM,,http://193.47.62.41/hls/loooo.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-05 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3675/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/381707/image",
-        "team1Title": "Anaheim Ducks",
-        "team2Title": "Seattle Kraken",
-        "streamLink": "SKY TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3dd6742e-5179-42e3-bf0b-f4386e7b91c9/master.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-05 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86822/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/87198/image",
-        "team1Title": "Loyola Marymount Lions",
-        "team2Title": "Hawaii Rainbow Warriors",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -2627,6 +2657,26 @@
         "team1Title": "Seton Hill Griffins",
         "team2Title": "Shepherd Rams",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61812/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 05:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/101865/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/87208/image",
+        "team1Title": "Bryant Bulldogs",
+        "team2Title": "Brown Bears",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61801/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 05:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86756/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/101901/image",
+        "team1Title": "Tennessee State Tigers",
+        "team2Title": "Grambling St Tigers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61799/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
