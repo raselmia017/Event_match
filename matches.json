@@ -50,26 +50,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "OTHER | SKI JUMPING",
-        "matchTime": "2026-12-05 18:35:00",
-        "team1Logo": "b",
-        "team2Logo": "b",
-        "team1Title": "SKI JUMPING",
-        "team2Title": "SKI JUMPING",
-        "streamLink": "JOJ SPORTS+ FHD,,https://dash3.antik.sk/stream/nvidia_joj_sport/playlist_cbcs.mpd|drmScheme=clearkey&drmLicense=https://drm.antik.sk/widevine/key,) JOJ SPORTS 2+ FHD,,https://dash3.antik.sk/stream/nvidia_joj_sport_2/playlist_cbcs.mpd|drmScheme=clearkey&drmLicense=https://drm.antik.sk/widevine/key,) EURO ES 1 - FHD,,https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
-        "isHot": true
-    },
-    {
-        "eventTitle": "OTHER | BIATHLON",
-        "matchTime": "2026-12-05 18:35:00",
-        "team1Logo": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
-        "team2Logo": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
-        "team1Title": "BIATHLON",
-        "team2Title": "BIATHLON",
-        "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHER | Horse Racing",
         "matchTime": "2026-12-05 18:36:00",
         "team1Logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
@@ -107,76 +87,6 @@
         "team1Title": "ILT20",
         "team2Title": "ILT20",
         "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lqtrvhuixl/out/v1/29720bce6bb14162a3b11b1ebfa4c1d8/cenc.mpd|drmScheme=clearkey&drmLicense=5c90a66c4c90b906cc6569b7d1518336:d8e4818fd86361f9590f7b253c550ae4,) TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lqtrvhuixl/out/v1/29720bce6bb14162a3b11b1ebfa4c1d8/cenc.mpd|drmScheme=clearkey&drmLicense=5c90a66c4c90b906cc6569b7d1518336:d8e4818fd86361f9590f7b253c550ae4,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-12-05 20:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2681/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2527/image",
-        "team1Title": "Bayer 04 Leverkusen",
-        "team2Title": "Borussia M'gladbach",
-        "streamLink": "TOP EVENT (KONFERENZ),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-12-05 20:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2547/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2676/image",
-        "team1Title": "1. FC Union Berlin",
-        "team2Title": "Hamburger SV",
-        "streamLink": "TOP EVENT (KONFERENZ),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-12-05 20:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2538/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2569/image",
-        "team1Title": "SC Freiburg",
-        "team2Title": "TSG Hoffenheim",
-        "streamLink": "TOP EVENT (KONFERENZ),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-12-05 20:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2600/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2671/image",
-        "team1Title": "FC Augsburg",
-        "team2Title": "1. FC Köln",
-        "streamLink": "TOP EVENT (KONFERENZ),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-12-05 20:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/36360/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2556/image",
-        "team1Title": "RB Leipzig",
-        "team2Title": "1. FSV Mainz 05",
-        "streamLink": "TOP EVENT (KONFERENZ),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Russian Premier League",
-        "matchTime": "2026-12-05 20:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2321/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7517/image",
-        "team1Title": "Zenit St. Petersburg",
-        "team2Title": "Baltika Kaliningrad",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-05 20:40:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/168088/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/168086/image",
-        "team1Title": "Al-Riyadh",
-        "team2Title": "Al-Hazem",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": true
     },
     {
@@ -687,7 +597,7 @@
         "team1Title": "Sparta Rotterdam",
         "team2Title": "NEC Nijmegen",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Liga Portugal Betclic",
@@ -697,7 +607,7 @@
         "team1Title": "Santa Clara",
         "team2Title": "FC Porto",
         "streamLink": "DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -707,7 +617,7 @@
         "team1Title": "Montréal Canadiens",
         "team2Title": "Florida Panthers",
         "streamLink": "TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -717,7 +627,7 @@
         "team1Title": "Boston Bruins",
         "team2Title": "Detroit Red Wings",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SKY SPORTS MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -727,7 +637,7 @@
         "team1Title": "Creighton Bluejays",
         "team2Title": "Nebraska Cornhuskers",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Serie B",
@@ -1730,6 +1640,26 @@
         "isHot": false
     },
     {
+        "eventTitle": "OTHER | SKI JUMPING",
+        "matchTime": "2026-12-05 18:35:00",
+        "team1Logo": "b",
+        "team2Logo": "b",
+        "team1Title": "SKI JUMPING",
+        "team2Title": "SKI JUMPING",
+        "streamLink": "JOJ SPORTS+ FHD,,https://dash3.antik.sk/stream/nvidia_joj_sport/playlist_cbcs.mpd|drmScheme=clearkey&drmLicense=https://drm.antik.sk/widevine/key,) JOJ SPORTS 2+ FHD,,https://dash3.antik.sk/stream/nvidia_joj_sport_2/playlist_cbcs.mpd|drmScheme=clearkey&drmLicense=https://drm.antik.sk/widevine/key,) EURO ES 1 - FHD,,https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+        "isHot": false
+    },
+    {
+        "eventTitle": "OTHER | BIATHLON",
+        "matchTime": "2026-12-05 18:35:00",
+        "team1Logo": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+        "team2Logo": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+        "team1Title": "BIATHLON",
+        "team2Title": "BIATHLON",
+        "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | UAE Pro League",
         "matchTime": "2026-12-05 18:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/227791/image",
@@ -1907,6 +1837,76 @@
         "team1Title": "Inter Kashi FC",
         "team2Title": "Mohun Bagan Super Giant",
         "streamLink": "SERVER TV+ HD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v5breunnmj/out/v1/4754f79e69694f478310d1b7dec0364c/cenc.mpd|drmScheme=clearkey&drmLicense=f539ce8d883c5300cc0dd4a424f2282c:b58213a232234085b125bbfd3599fe1f",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-05 20:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2681/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2527/image",
+        "team1Title": "Bayer 04 Leverkusen",
+        "team2Title": "Borussia M'gladbach",
+        "streamLink": "TOP EVENT (KONFERENZ),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-05 20:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2547/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2676/image",
+        "team1Title": "1. FC Union Berlin",
+        "team2Title": "Hamburger SV",
+        "streamLink": "TOP EVENT (KONFERENZ),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-05 20:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2538/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2569/image",
+        "team1Title": "SC Freiburg",
+        "team2Title": "TSG Hoffenheim",
+        "streamLink": "TOP EVENT (KONFERENZ),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-05 20:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2600/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2671/image",
+        "team1Title": "FC Augsburg",
+        "team2Title": "1. FC Köln",
+        "streamLink": "TOP EVENT (KONFERENZ),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-05 20:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/36360/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2556/image",
+        "team1Title": "RB Leipzig",
+        "team2Title": "1. FSV Mainz 05",
+        "streamLink": "TOP EVENT (KONFERENZ),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Russian Premier League",
+        "matchTime": "2026-12-05 20:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2321/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7517/image",
+        "team1Title": "Zenit St. Petersburg",
+        "team2Title": "Baltika Kaliningrad",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-05 20:40:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/168088/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/168086/image",
+        "team1Title": "Al-Riyadh",
+        "team2Title": "Al-Hazem",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     }
 ]
