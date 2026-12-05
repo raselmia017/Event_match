@@ -110,106 +110,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3423/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3420/image",
-        "team1Title": "Atlanta Hawks",
-        "team2Title": "Philadelphia 76ers",
-        "streamLink": "HD QUALITY 1,,https://chatgpt.hereisman.net/playlist/61821/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY 2,,https://chatgpt.hereisman.net/playlist/61819/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY 3,,https://chatgpt.hereisman.net/playlist/61814/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) QUALITY + HD,,https://live01-cn-ali.kdptepw.cn/live/01836991_tsc.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/F999.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3703/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3696/image",
-        "team1Title": "New York Islanders",
-        "team2Title": "San Jose Sharks",
-        "streamLink": "PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/61813/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/eb9af19b-8a11-442d-ac17-d5412a1081e4/master.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34628/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34598/image",
-        "team1Title": "Illinois Fighting Illini",
-        "team2Title": "Connecticut Huskies",
-        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) QUALITY + HD,,https://chatgpt.hereisman.net/playlist/61820/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34622/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/66348/image",
-        "team1Title": "Duke Blue Devils",
-        "team2Title": "Harvard Crimson",
-        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) QUALITY + HD,,https://chatgpt.hereisman.net/playlist/61810/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/89120/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/86858/image",
-        "team1Title": "High Point Panthers",
-        "team2Title": "Wagner Seahawks",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61806/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34651/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/303384/image",
-        "team1Title": "Siena Saints",
-        "team2Title": "Merrimack Warriors",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61817/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/87186/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/212443/image",
-        "team1Title": "Marist Red Foxes",
-        "team2Title": "Sacred Heart Pioneers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61807/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/66338/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/101915/image",
-        "team1Title": "Iona Gaels",
-        "team2Title": "Quinnipiac Bobcats",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61809/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86680/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/87210/image",
-        "team1Title": "Fairfield Stags",
-        "team2Title": "Manhattan Jaspers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61803/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86616/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/86830/image",
-        "team1Title": "Canisius Golden Griffins",
-        "team2Title": "Rider Broncs",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61815/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "HOCKEY | AHL",
         "matchTime": "2026-12-05 06:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/45161/image",
@@ -217,56 +117,6 @@
         "team1Title": "Laval Rocket",
         "team2Title": "Wilkes Barre-Scranton Penguins",
         "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/334101/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/271007/image",
-        "team1Title": "Lindenwood Lions",
-        "team2Title": "South Dakota Coyotes",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61811/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/216380/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/271188/image",
-        "team1Title": "West Virginia Mountaineers",
-        "team2Title": "Harvard Crimson",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61805/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/216430/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/271011/image",
-        "team1Title": "South Florida Bulls",
-        "team2Title": "Morgan State Bears",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61818/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/271123/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/271204/image",
-        "team1Title": "North Florida Ospreys",
-        "team2Title": "South Alabama Jaguars",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61816/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-05 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/271251/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/216411/image",
-        "team1Title": "Butler Bulldogs",
-        "team2Title": "Seton Hall Pirates",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61808/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -316,7 +166,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4357/image",
         "team1Title": "Utah Utes",
         "team2Title": "Texas Tech Red Raiders",
-        "streamLink": "TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) QUALITY + HD,,https://chatgpt.hereisman.net/playlist/61825/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) QUALITY + HD,,https://chatgpt.hereisman.net/playlist/61825/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/DIIIAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -376,7 +226,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/347100/image",
         "team1Title": "New Mexico Lobos",
         "team2Title": "North Dakota State Bison",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61831/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61831/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/DIIIAAAQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -406,7 +256,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/381707/image",
         "team1Title": "Anaheim Ducks",
         "team2Title": "Seattle Kraken",
-        "streamLink": "SKY TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3dd6742e-5179-42e3-bf0b-f4386e7b91c9/master.m3u8",
+        "streamLink": "SKY TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) HD QUICKLY,,https://chatgpt.hereisman.net/playlist/61836/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3dd6742e-5179-42e3-bf0b-f4386e7b91c9/master.m3u8",
         "isHot": true
     },
     {
@@ -416,7 +266,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/87198/image",
         "team1Title": "Loyola Marymount Lions",
         "team2Title": "Hawaii Rainbow Warriors",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61837/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -560,6 +410,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 11:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34644/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34612/image",
+        "team1Title": "Utah Utes",
+        "team2Title": "Washington Huskies",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | International Friendly Games Women",
         "matchTime": "2026-12-05 12:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/7418/image",
@@ -620,6 +480,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "OTHER | Winter Sports",
+        "matchTime": "2026-12-05 16:00:00",
+        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZosSLH0QUp9Job7ZyMiMsaGt1uEwxheh3unhgeJVIt7VavqZ1ng2m6lVo&s=10",
+        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZosSLH0QUp9Job7ZyMiMsaGt1uEwxheh3unhgeJVIt7VavqZ1ng2m6lVo&s=10",
+        "team1Title": "Winter Sports",
+        "team2Title": "Winter Sports",
+        "streamLink": "TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) TNT3UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Trendyol Süper Lig",
         "matchTime": "2026-12-05 16:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3085/image",
@@ -657,6 +527,16 @@
         "team1Title": "Karlsruher SC",
         "team2Title": "Holstein Kiel",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "OTHER | SKI JUMPING",
+        "matchTime": "2026-12-05 18:00:00",
+        "team1Logo": "b",
+        "team2Logo": "b",
+        "team1Title": "SKI JUMPING",
+        "team2Title": "SKI JUMPING",
+        "streamLink": "JOJ SPORTS+ FHD,,https://dash3.antik.sk/stream/nvidia_joj_sport/playlist_cbcs.mpd|drmScheme=clearkey&drmLicense=https://drm.antik.sk/widevine/key,) JOJ SPORTS 2+ FHD,,https://dash3.antik.sk/stream/nvidia_joj_sport_2/playlist_cbcs.mpd|drmScheme=clearkey&drmLicense=https://drm.antik.sk/widevine/key,) EURO ES 1 - FHD,,https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
         "isHot": false
     },
     {
@@ -1426,7 +1306,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4203/image",
         "team1Title": "Zebre Rugby",
         "team2Title": "Munster",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
         "isHot": false
     },
     {
@@ -1436,7 +1316,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/21798/image",
         "team1Title": "Glasgow Warriors",
         "team2Title": "Benetton Treviso",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
         "isHot": false
     },
     {
@@ -1587,6 +1467,16 @@
         "team1Title": "Club Xelajü",
         "team2Title": "Guastatoya",
         "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "isHot": false
+    },
+    {
+        "eventTitle": "VOLLEYBALL | Brazil SuperLiga",
+        "matchTime": "2026-12-06 03:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7411/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7411/image",
+        "team1Title": "Fluminense",
+        "team2Title": "ABEL Moda",
+        "streamLink": "SPORTS TV BR,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd|drmScheme=clearkey&drmLicense=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3",
         "isHot": false
     },
     {
@@ -2520,26 +2410,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "OTHER | Water SPORTS",
-        "matchTime": "2026-12-04 07:05:00",
-        "team1Logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
-        "team2Logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
-        "team1Title": "Water SPORTS",
-        "team2Title": "Water SPORTS",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "OTHER | Winter Sports",
-        "matchTime": "2026-12-04 14:00:00",
-        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZosSLH0QUp9Job7ZyMiMsaGt1uEwxheh3unhgeJVIt7VavqZ1ng2m6lVo&s=10",
-        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZosSLH0QUp9Job7ZyMiMsaGt1uEwxheh3unhgeJVIt7VavqZ1ng2m6lVo&s=10",
-        "team1Title": "Winter Sports",
-        "team2Title": "Winter Sports",
-        "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) EURO ES 1 - FHD,,https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) EURO ES 2 - FHD,,https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) EUROSPORT Cr+ FHD,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | Copa del Rey DRAW",
         "matchTime": "2026-12-04 18:00:00",
         "team1Logo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
@@ -2687,6 +2557,156 @@
         "team1Title": "Niagara Purple Eagles",
         "team2Title": "Mount St Mary's Mountaineers",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61802/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3423/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3420/image",
+        "team1Title": "Atlanta Hawks",
+        "team2Title": "Philadelphia 76ers",
+        "streamLink": "HD QUALITY 1,,https://chatgpt.hereisman.net/playlist/61821/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY 2,,https://chatgpt.hereisman.net/playlist/61819/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY 3,,https://chatgpt.hereisman.net/playlist/61814/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) QUALITY + HD,,https://live01-cn-ali.kdptepw.cn/live/01836991_tsc.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/F999.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3703/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3696/image",
+        "team1Title": "New York Islanders",
+        "team2Title": "San Jose Sharks",
+        "streamLink": "PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/61813/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/eb9af19b-8a11-442d-ac17-d5412a1081e4/master.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34628/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34598/image",
+        "team1Title": "Illinois Fighting Illini",
+        "team2Title": "Connecticut Huskies",
+        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) QUALITY + HD,,https://chatgpt.hereisman.net/playlist/61820/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34622/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/66348/image",
+        "team1Title": "Duke Blue Devils",
+        "team2Title": "Harvard Crimson",
+        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) QUALITY + HD,,https://chatgpt.hereisman.net/playlist/61810/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/89120/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86858/image",
+        "team1Title": "High Point Panthers",
+        "team2Title": "Wagner Seahawks",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61806/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34651/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/303384/image",
+        "team1Title": "Siena Saints",
+        "team2Title": "Merrimack Warriors",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61817/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/87186/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/212443/image",
+        "team1Title": "Marist Red Foxes",
+        "team2Title": "Sacred Heart Pioneers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61807/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/66338/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/101915/image",
+        "team1Title": "Iona Gaels",
+        "team2Title": "Quinnipiac Bobcats",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61809/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86680/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/87210/image",
+        "team1Title": "Fairfield Stags",
+        "team2Title": "Manhattan Jaspers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61803/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86616/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86830/image",
+        "team1Title": "Canisius Golden Griffins",
+        "team2Title": "Rider Broncs",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61815/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/334101/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271007/image",
+        "team1Title": "Lindenwood Lions",
+        "team2Title": "South Dakota Coyotes",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61811/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/216380/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271188/image",
+        "team1Title": "West Virginia Mountaineers",
+        "team2Title": "Harvard Crimson",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61805/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/216430/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271011/image",
+        "team1Title": "South Florida Bulls",
+        "team2Title": "Morgan State Bears",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61818/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271123/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271204/image",
+        "team1Title": "North Florida Ospreys",
+        "team2Title": "South Alabama Jaguars",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61816/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271251/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/216411/image",
+        "team1Title": "Butler Bulldogs",
+        "team2Title": "Seton Hall Pirates",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61808/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
