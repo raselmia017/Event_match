@@ -200,6 +200,26 @@
         "isHot": true
     },
     {
+        "eventTitle": "CRICKET | BBL Women's",
+        "matchTime": "2026-12-05 14:00:00",
+        "team1Logo": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
+        "team2Logo": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
+        "team1Title": "BBL Women's",
+        "team2Title": "BBL Women's",
+        "streamLink": "SKY CRICKET - FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) EUROSPORT FHD,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814,) WILLOW HD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | WNBL",
+        "matchTime": "2026-12-05 14:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/122106/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/122092/image",
+        "team1Title": "Townsville Fire",
+        "team2Title": "Adelaide Lightning",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "BOXING | GROMDA FIGHT CLUB 26",
         "matchTime": "2026-12-04 01:00:00",
         "team1Logo": "https://media.zawodtyper.pl/2020/07/czymjestgromdawyrozniajacy.jpg",
@@ -337,26 +357,6 @@
         "team1Title": "BKFC",
         "team2Title": "BKFC",
         "streamLink": "FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd|drmScheme=clearkey&drmLicense=fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681,) SM IPTV - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lbgomzfdel/out/v1/99687c04728943498f884d9bf6a0c837/cenc.mpd|drmScheme=clearkey&drmLicense=1918ddf008413696077e06138983c5f9:2d66e0d80ca9ac6ad8b8c230a97f74b4,) SM IPTV Live,,https://chatgpt.hereisman.net/playlist/59476/load-playlist,) SD STREAM,,http://193.47.62.41/hls/loooo.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "CRICKET | BBL Women's",
-        "matchTime": "2026-12-05 14:00:00",
-        "team1Logo": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
-        "team2Logo": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
-        "team1Title": "BBL Women's",
-        "team2Title": "BBL Women's",
-        "streamLink": "SKY CRICKET - FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) EUROSPORT FHD,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814,) WILLOW HD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | WNBL",
-        "matchTime": "2026-12-05 14:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/122106/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/122092/image",
-        "team1Title": "Townsville Fire",
-        "team2Title": "Adelaide Lightning",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
     {
