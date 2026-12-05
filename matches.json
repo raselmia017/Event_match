@@ -80,16 +80,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | A-League Men",
-        "matchTime": "2026-12-05 14:40:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/72926/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2945/image",
-        "team1Title": "Western Sydney Wanderers",
-        "team2Title": "Perth Glory",
-        "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/VNNNAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHER | Winter Sports",
         "matchTime": "2026-12-05 16:00:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZosSLH0QUp9Job7ZyMiMsaGt1uEwxheh3unhgeJVIt7VavqZ1ng2m6lVo&s=10",
@@ -140,6 +130,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-05 17:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/174594/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/174600/image",
+        "team1Title": "FC Goa",
+        "team2Title": "Mumbai City FC",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/fuuuaaaqqqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
         "eventTitle": "OTHER | DARTS PDC",
         "matchTime": "2026-12-05 18:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
@@ -147,7 +147,7 @@
         "team1Title": "DARTS PDC",
         "team2Title": "DARTS PDC",
         "streamLink": "SPORTS1 FHD,,https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|drmScheme=clearkey&drmLicense=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | 2. Bundesliga",
@@ -157,7 +157,7 @@
         "team1Title": "1. FC Nürnberg",
         "team2Title": "VfL Bochum 1848",
         "streamLink": "TOP EVENT (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | 2. Bundesliga",
@@ -167,7 +167,7 @@
         "team1Title": "1. FC Kaiserslautern",
         "team2Title": "SpVgg Greuther Fürth",
         "streamLink": "TOP EVENT (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | 2. Bundesliga",
@@ -177,7 +177,7 @@
         "team1Title": "Karlsruher SC",
         "team2Title": "Holstein Kiel",
         "streamLink": "TOP EVENT (SIMULACAST),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "OTHER | SKI JUMPING",
@@ -187,7 +187,7 @@
         "team1Title": "SKI JUMPING",
         "team2Title": "SKI JUMPING",
         "streamLink": "JOJ SPORTS+ FHD,,https://dash3.antik.sk/stream/nvidia_joj_sport/playlist_cbcs.mpd|drmScheme=clearkey&drmLicense=https://drm.antik.sk/widevine/key,) JOJ SPORTS 2+ FHD,,https://dash3.antik.sk/stream/nvidia_joj_sport_2/playlist_cbcs.mpd|drmScheme=clearkey&drmLicense=https://drm.antik.sk/widevine/key,) EURO ES 1 - FHD,,https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "RUGBY | United Rugby Championship",
@@ -407,6 +407,16 @@
         "team1Title": "Cesena",
         "team2Title": "Carrarese",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-05 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/494686/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/370834/image",
+        "team1Title": "Inter Kashi FC",
+        "team2Title": "Mohun Bagan Super Giant",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -2027,6 +2037,16 @@
         "team1Title": "Cairns Taipans",
         "team2Title": "South East Melbourne Phoenix",
         "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/FFFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | A-League Men",
+        "matchTime": "2026-12-05 14:40:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/72926/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2945/image",
+        "team1Title": "Western Sydney Wanderers",
+        "team2Title": "Perth Glory",
+        "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/VNNNAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
