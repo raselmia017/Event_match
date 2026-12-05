@@ -10,26 +10,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "MOTORSPORTS | Formula 1",
-        "matchTime": "2026-12-05 16:30:00",
-        "team1Logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
-        "team2Logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
-        "team1Title": "Formula 1",
-        "team2Title": "Formula 1",
-        "streamLink": "FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) SporTV3 BR FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|drmScheme=clearkey&drmLicense=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3,) SKY SPORT F1 FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd|drmScheme=clearkey&drmLicense=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2,) FORMULA TV HD,,https://chatgpt.hereisman.net/playlist/61789/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) FORMULA+ HD,,https://admin2.formaturamaxi.com.br/f1.m3u8,) SKY F1 (ITALY),,https://g006-lin-it-cmaf-prd-ak.pcdn07.cssott02.com/v~a-0-0_e~1791804090_s~35174801-9c9a-4ac6-8180-bcceaba6c98a_u~fe3b84cbbdf5bc565dd1012e5306ba8dc943c4ee57b1c5b2555a972552c5c85df5468f3aaf797d103da27a492f48c64a_l~70_x~743ee2be13010752947f25f2eda5b1b044b9c8690dcbb5f1493a82650dd39ca2/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd|drmScheme=clearkey&drmLicense=1118d83348830358060d408a72f56f29:648378946f2f70f43af47ff9bf3e329b,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/H000AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SPORTSCASTFHD,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/70d0fe1b-c089-445f-ac42-367d8ea817ea/master.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
-        "matchTime": "2026-12-05 16:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3085/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5138/image",
-        "team1Title": "Konyaspor",
-        "team2Title": "Gaziantep FK",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/H000AAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Indian Super League",
         "matchTime": "2026-12-05 17:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/174594/image",
@@ -80,6 +60,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Russian Premier League",
+        "matchTime": "2026-12-05 18:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/322699/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2325/image",
+        "team1Title": "Rodina Moscow",
+        "team2Title": "CSKA Moscow",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
         "eventTitle": "RUGBY | United Rugby Championship",
         "matchTime": "2026-12-05 18:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4184/image",
@@ -106,7 +96,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/46/image",
         "team1Title": "Bolton Wanderers",
         "team2Title": "Blackburn Rovers",
-        "streamLink": "BEIN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QTTTQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mxn7ik3rrx/out/v1/c00c8d37038a44d38d84bd07749d4384/cenc.mpd|drmScheme=clearkey&drmLicense=4fb2d87d918e5fd216bda5c7636fde26:8b6226fec0257428a1e69c4e0df58aa6,) BEIN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QTTTQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -126,7 +116,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/25/image",
         "team1Title": "Watford",
         "team2Title": "Millwall",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/QTTTQQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "HD QUALITY,,https://chatgpt.hereisman.net/playlist/61839/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/QTTTQQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -136,7 +126,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/74/image",
         "team1Title": "Bristol City",
         "team2Title": "Swansea City",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/QTTTQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b4gdonjden/out/v1/1dfc9c2bbe7c4a96b5e442da04f081c0/cenc.mpd|drmScheme=clearkey&drmLicense=4695661d0d6e0a61d82a76ddeee22ae3:ded2e027432d89526e255bc6444a75e0,) SERVER TV+ HD,,http://193.47.62.41/hls/QTTTQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "MOTORSPORTS | Formula 1",
+        "matchTime": "2026-12-05 18:33:00",
+        "team1Logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
+        "team2Logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Formula_One_logo.svg/1280px-Formula_One_logo.svg.png",
+        "team1Title": "Formula 1",
+        "team2Title": "Formula 1",
+        "streamLink": "FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) SporTV3 BR FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|drmScheme=clearkey&drmLicense=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3,) SKY SPORT F1 FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd|drmScheme=clearkey&drmLicense=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2,) FORMULA TV HD,,https://chatgpt.hereisman.net/playlist/61789/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) FORMULA+ HD,,https://admin2.formaturamaxi.com.br/f1.m3u8,) SKY F1 (ITALY),,https://g006-lin-it-cmaf-prd-ak.pcdn07.cssott02.com/v~a-0-0_e~1791804090_s~35174801-9c9a-4ac6-8180-bcceaba6c98a_u~fe3b84cbbdf5bc565dd1012e5306ba8dc943c4ee57b1c5b2555a972552c5c85df5468f3aaf797d103da27a492f48c64a_l~70_x~743ee2be13010752947f25f2eda5b1b044b9c8690dcbb5f1493a82650dd39ca2/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd|drmScheme=clearkey&drmLicense=1118d83348830358060d408a72f56f29:648378946f2f70f43af47ff9bf3e329b,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/H000AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SPORTSCASTFHD,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/70d0fe1b-c089-445f-ac42-367d8ea817ea/master.m3u8",
         "isHot": true
     },
     {
@@ -216,7 +216,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/55705/image",
         "team1Title": "Hatta",
         "team2Title": "Al-Ittihad Kalba",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -246,7 +246,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2832/image",
         "team1Title": "Real Racing Club",
         "team2Title": "Deportivo de A Coruña",
-        "streamLink": "BeIN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) ESPN DEPORTES+ HD,,https://chatgpt.hereisman.net/playlist/61840/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gsmu73qbzm/out/v1/13d0eb90ee814abea59ca0cf58ead923/cenc.mpd|drmScheme=clearkey&drmLicense=c7585ce6f875a280fdbf422ba91e7f7d:71d223ca0c1137654b656afab94757fd,) BeIN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) DSPORTS + FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) ESPN DEPORTES+ HD,,https://chatgpt.hereisman.net/playlist/61840/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -266,7 +266,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/6362/image",
         "team1Title": "Amedspor",
         "team2Title": "Alanyaspor",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JCCCAAA.m3u8|Referer=http://www.fawanews.sc/",
         "isHot": true
     },
     {
@@ -277,6 +277,16 @@
         "team1Title": "Orlando Pirates",
         "team2Title": "RS Berkane",
         "streamLink": "SERVER TV+ HD,,https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8,) beIN XTRA FHD,,https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Israeli Premier League",
+        "matchTime": "2026-12-05 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5198/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/61702/image",
+        "team1Title": "Maccabi Tel Aviv",
+        "team2Title": "Ironi Dorot Tiberias",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -317,7 +327,7 @@
         "team1Title": "KS Cracovia",
         "team2Title": "Widzew Łódź",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "AMERICAN FOOTBALL | College GameDay",
@@ -327,7 +337,7 @@
         "team1Title": "College GameDay",
         "team2Title": "College GameDay",
         "streamLink": "HD QUALITY .,,https://chatgpt.hereisman.net/playlist/55418/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Serie A",
@@ -337,7 +347,7 @@
         "team1Title": "Monza",
         "team2Title": "Como",
         "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Serie B",
@@ -347,7 +357,7 @@
         "team1Title": "Mantova",
         "team2Title": "Ascoli",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Serie B",
@@ -357,7 +367,7 @@
         "team1Title": "Modena",
         "team2Title": "Arezzo",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Serie B",
@@ -367,7 +377,7 @@
         "team1Title": "Cesena",
         "team2Title": "Carrarese",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Indian Super League",
@@ -377,7 +387,7 @@
         "team1Title": "Inter Kashi FC",
         "team2Title": "Mohun Bagan Super Giant",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "CRICKET | International League T20",
@@ -437,6 +447,16 @@
         "team1Title": "RB Leipzig",
         "team2Title": "1. FSV Mainz 05",
         "streamLink": "TOP EVENT (KONFERENZ),,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Russian Premier League",
+        "matchTime": "2026-12-05 20:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2321/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7517/image",
+        "team1Title": "Zenit St. Petersburg",
+        "team2Title": "Baltika Kaliningrad",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -777,6 +797,16 @@
         "team1Title": "Motor Lublin",
         "team2Title": "Lech Poznań",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Russian Premier League",
+        "matchTime": "2026-12-05 22:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5131/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2320/image",
+        "team1Title": "Akhmat Grozny",
+        "team2Title": "Lokomotiv Moscow",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -2037,6 +2067,16 @@
         "team1Title": "Western Sydney Wanderers",
         "team2Title": "Perth Glory",
         "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/VNNNAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-05 16:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3085/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5138/image",
+        "team1Title": "Konyaspor",
+        "team2Title": "Gaziantep FK",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/H000AAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
