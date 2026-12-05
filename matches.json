@@ -80,16 +80,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
-        "matchTime": "2026-12-05 05:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/290824/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/305180/image",
-        "team1Title": "Liberty Flames",
-        "team2Title": "Jacksonville State Gamecocks",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61800/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHER | Lacrosse (NLL)",
         "matchTime": "2026-12-05 05:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWrGpFMd-xX8IU7TbEWBxwAJoMIN7caR2Uh3V86DmpMQ&s=10",
@@ -97,16 +87,6 @@
         "team1Title": "Calgary Roughnecks",
         "team2Title": "Halifax Thunderbirds",
         "streamLink": "TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-05 05:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86854/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/86808/image",
-        "team1Title": "Niagara Purple Eagles",
-        "team2Title": "Mount St Mary's Mountaineers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61802/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -287,6 +267,16 @@
         "team1Title": "Butler Bulldogs",
         "team2Title": "Seton Hall Pirates",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61808/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "HOCKEY | NCAA Women",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/305573/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/398812/image",
+        "team1Title": "Bemidji State Beavers",
+        "team2Title": "Saint Thomas Tommies",
+        "streamLink": "STREAM TV+ HD,,https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/nl9acyq8n3/out/v1/5dc4b6dd4c094ccb8c3c92e03e87cda7/cenc.mpd|drmScheme=clearkey&drmLicense=6670dbc6eb97a1c7fc6395d952fb00b7:72a3574c534811db5a4804695a184221",
         "isHot": true
     },
     {
@@ -2660,6 +2650,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-05 05:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/290824/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/305180/image",
+        "team1Title": "Liberty Flames",
+        "team2Title": "Jacksonville State Gamecocks",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61800/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
         "matchTime": "2026-12-05 05:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/101865/image",
@@ -2677,6 +2677,16 @@
         "team1Title": "Tennessee State Tigers",
         "team2Title": "Grambling St Tigers",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61799/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-05 05:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86854/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86808/image",
+        "team1Title": "Niagara Purple Eagles",
+        "team2Title": "Mount St Mary's Mountaineers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/61802/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
