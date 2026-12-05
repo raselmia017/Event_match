@@ -40,16 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BOXING | Boxing : Angel Patron Cruz vs Jose Garcia Rodriguez",
-        "matchTime": "2026-12-05 09:00:00",
-        "team1Logo": "https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg",
-        "team2Logo": "https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg",
-        "team1Title": "Angel Patron Cruz",
-        "team2Title": "Jose Garcia Rodriguez",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/AAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Mens CWC Qualifiers Playoff",
         "matchTime": "2026-12-05 09:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187773/image",
@@ -77,16 +67,6 @@
         "team1Title": "Pakistan Under-19",
         "team2Title": "England Under-19",
         "streamLink": "SERVER TV+ HD,,https://live.msnetworks.net/ptv-sports/master.m3u8,) HD QUICKLY,,http://103.16.24.4:8083/4.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBL",
-        "matchTime": "2026-12-05 12:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3604/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/325629/image",
-        "team1Title": "Cairns Taipans",
-        "team2Title": "South East Melbourne Phoenix",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/FFFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -127,7 +107,7 @@
         "team1Title": "Formula 1",
         "team2Title": "Formula 1",
         "streamLink": "FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835,) SporTV3 BR FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd|drmScheme=clearkey&drmLicense=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3,) SKY SPORT F1 FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd|drmScheme=clearkey&drmLicense=0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2,) FORMULA TV HD,,https://chatgpt.hereisman.net/playlist/61789/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) FORMULA+ HD,,https://admin2.formaturamaxi.com.br/f1.m3u8,) SKY F1 (ITALY),,https://g006-lin-it-cmaf-prd-ak.pcdn07.cssott02.com/v~a-0-0_e~1791804090_s~35174801-9c9a-4ac6-8180-bcceaba6c98a_u~fe3b84cbbdf5bc565dd1012e5306ba8dc943c4ee57b1c5b2555a972552c5c85df5468f3aaf797d103da27a492f48c64a_l~70_x~743ee2be13010752947f25f2eda5b1b044b9c8690dcbb5f1493a82650dd39ca2/nowitlin2/Content/CMAF_CTR_H1/Live/channel(GmNkZkEhHwZyLEqoafQKOFLW)/master_2hr-all.mpd|drmScheme=clearkey&drmLicense=1118d83348830358060d408a72f56f29:648378946f2f70f43af47ff9bf3e329b,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/DDDDAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SPORTSCASTFHD,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5d41776e-651d-4546-a1fb-7556a032fafa/master.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Trendyol Süper Lig",
@@ -137,7 +117,7 @@
         "team1Title": "Konyaspor",
         "team2Title": "Gaziantep FK",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "OTHER | BIATHLON",
@@ -1930,6 +1910,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BOXING | Boxing : Angel Patron Cruz vs Jose Garcia Rodriguez",
+        "matchTime": "2026-12-05 09:00:00",
+        "team1Logo": "https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg",
+        "team2Logo": "https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg",
+        "team1Title": "Angel Patron Cruz",
+        "team2Title": "Jose Garcia Rodriguez",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/AAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | J1 League",
         "matchTime": "2026-12-05 10:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3144/image",
@@ -2027,6 +2017,16 @@
         "team1Title": "Cerezo Osaka",
         "team2Title": "Mito Hollyhock",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/KDDDAAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBL",
+        "matchTime": "2026-12-05 12:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3604/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/325629/image",
+        "team1Title": "Cairns Taipans",
+        "team2Title": "South East Melbourne Phoenix",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/FFFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
