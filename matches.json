@@ -100,26 +100,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Russian Premier League",
-        "matchTime": "2026-12-05 22:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/5131/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2320/image",
-        "team1Title": "Akhmat Grozny",
-        "team2Title": "Lokomotiv Moscow",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Serie A",
-        "matchTime": "2026-12-05 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2801/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2697/image",
-        "team1Title": "Frosinone",
-        "team2Title": "Inter",
-        "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": true
-    },
-    {
         "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
         "matchTime": "2026-12-05 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/47357/image",
@@ -147,16 +127,6 @@
         "team1Title": "Baylor Bears",
         "team2Title": "Memphis Tigers",
         "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA World Cup Women's",
-        "matchTime": "2026-12-05 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7423/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/37372/image",
-        "team1Title": "Sweden W",
-        "team2Title": "Scotland W",
-        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
         "isHot": true
     },
     {
@@ -567,7 +537,7 @@
         "team1Title": "Sporting Braga",
         "team2Title": "FC Arouca",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -577,7 +547,7 @@
         "team1Title": "Calgary Flames",
         "team2Title": "Washington Capitals",
         "streamLink": "NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
@@ -1907,6 +1877,36 @@
         "team1Title": "Motor Lublin",
         "team2Title": "Lech Poznań",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Russian Premier League",
+        "matchTime": "2026-12-05 22:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5131/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2320/image",
+        "team1Title": "Akhmat Grozny",
+        "team2Title": "Lokomotiv Moscow",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-05 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2801/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2697/image",
+        "team1Title": "Frosinone",
+        "team2Title": "Inter",
+        "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA World Cup Women's",
+        "matchTime": "2026-12-05 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7423/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/37372/image",
+        "team1Title": "Sweden W",
+        "team2Title": "Scotland W",
+        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
         "isHot": false
     }
 ]
