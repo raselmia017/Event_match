@@ -6,7 +6,7 @@
         "team2Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
         "team1Title": "SmackDown",
         "team2Title": "SmackDown",
-        "streamLink": "WWE SMACK+ HD,,https://chatgpt.hereisman.net/playlist/61171/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) WWE SMACK+ TV,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) MULTI QUALITY,,https://chatgpt.hereisman.net/playlist/58881/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net/,) WWE SMACK+ HD,,https://chatgpt.hereisman.net/playlist/58881/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) WWE SMACK,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) WWE LIVE FHD,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) WWE LIVE FHD4,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) STREAM HD QUALITY,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) HD QUALITY SMK,,https://plex.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) SmackDown HD,,https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/smack.m3u8,) WWE LIVE FHD5,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) WWE LIVE FHD6,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8,) SPORT CAST FHD5,,https://melancholy.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) WWE LIVE FHD1,,https://acumen.loreofeldenring.site/dailymotion/live/playlist/1.m3u8,) USA TV (US VPN),,https://g001-sle-us-cmaf-prd-ak.pcdn03.cssott.com/Content/CMAF_OS1-CTR-4s-v2/Live/channel(12010340-12010340-4445585a62764)/master_2hr.mpd|drmScheme=clearkey&drmLicense=58551b13211b37d5b325d67e5c6cabef:3b4c3f8b4236fc57d66cdb54a606fe41,) SM IPTV WWE,,https://chatgpt.hereisman.net/playlist/54963/load-playlist.m3u8,) NETFLIX HD,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8,) NETFLIX SD,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8,) SM IPTV HD,,https://pz.ekkktb.workers.dev/?q=WWE vs wwe,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/58881\\/load-playlist,) SD STREAM,,http://193.47.62.41/hls/A555AAAAQQQ.m3u8",
+        "streamLink": "WWE SMACK+ HD,,https://chatgpt.hereisman.net/playlist/61171/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) WWE SMACK+ TV,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) MULTI QUALITY,,https://chatgpt.hereisman.net/playlist/58881/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net/,) WWE SMACK,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) WWE LIVE FHD4,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) STREAM HD QUALITY,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) HD QUALITY SMK,,https://plex.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) SmackDown HD,,https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/smack.m3u8,) WWE LIVE FHD5,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) WWE LIVE FHD6,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8,) SPORT CAST FHD5,,https://melancholy.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) USA TV (US VPN),,https://g001-sle-us-cmaf-prd-ak.pcdn03.cssott.com/Content/CMAF_OS1-CTR-4s-v2/Live/channel(12010340-12010340-4445585a62764)/master_2hr.mpd|drmScheme=clearkey&drmLicense=58551b13211b37d5b325d67e5c6cabef:3b4c3f8b4236fc57d66cdb54a606fe41,) SM IPTV WWE,,https://chatgpt.hereisman.net/playlist/54963/load-playlist.m3u8,) NETFLIX FHD,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) NETFLIX HD,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8,) NETFLIX SD,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8,) SM IPTV HD,,https://pz.ekkktb.workers.dev/?q=WWE vs wwe,) SM IPTV Live,,https:\\/\\/chatgpt.hereisman.net\\/playlist\\/58881\\/load-playlist,) SD STREAM,,http://193.47.62.41/hls/A555AAAAQQQ.m3u8",
         "isHot": true
     },
     {
@@ -250,6 +250,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "HOCKEY | AHL",
+        "matchTime": "2026-12-05 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/45161/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/45179/image",
+        "team1Title": "Laval Rocket",
+        "team2Title": "Wilkes Barre-Scranton Penguins",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
         "eventTitle": "OTHER | GOLF EVENTO",
         "matchTime": "2026-12-05 06:05:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
@@ -357,6 +367,16 @@
         "team1Title": "Vancouver Canucks",
         "team2Title": "Buffalo Sabres",
         "streamLink": "SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3f3ccca6-445f-4955-99eb-4d0393539ce8/master.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-05 08:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3411/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3429/image",
+        "team1Title": "Dallas Mavericks",
+        "team2Title": "San Antonio Spurs",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/F999A.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -497,16 +517,6 @@
         "team1Title": "BKFC",
         "team2Title": "BKFC",
         "streamLink": "FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd|drmScheme=clearkey&drmLicense=fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681,) SM IPTV - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lbgomzfdel/out/v1/99687c04728943498f884d9bf6a0c837/cenc.mpd|drmScheme=clearkey&drmLicense=1918ddf008413696077e06138983c5f9:2d66e0d80ca9ac6ad8b8c230a97f74b4,) SM IPTV Live,,https://chatgpt.hereisman.net/playlist/59476/load-playlist,) SD STREAM,,http://193.47.62.41/hls/loooo.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-05 08:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3411/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3429/image",
-        "team1Title": "Dallas Mavericks",
-        "team2Title": "San Antonio Spurs",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/F999A.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
