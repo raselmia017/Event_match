@@ -110,26 +110,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "RUGBY | United Rugby Championship",
-        "matchTime": "2026-12-06 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/75331/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4203/image",
-        "team1Title": "Zebre Rugby",
-        "team2Title": "Munster",
-        "streamLink": "PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
-        "isHot": true
-    },
-    {
-        "eventTitle": "RUGBY | United Rugby Championship",
-        "matchTime": "2026-12-06 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4214/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/21798/image",
-        "team1Title": "Glasgow Warriors",
-        "team2Title": "Benetton Treviso",
-        "streamLink": "PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | LaLiga",
         "matchTime": "2026-12-06 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2817/image",
@@ -147,26 +127,6 @@
         "team1Title": "Pittsburgh Penguins",
         "team2Title": "New Jersey Devils",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-06 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34638/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/303253/image",
-        "team1Title": "Pittsburgh Panthers",
-        "team2Title": "Tarleton State Texans",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
-        "matchTime": "2026-12-06 02:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2999/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/25777/image",
-        "team1Title": "Sporting Braga",
-        "team2Title": "FC Arouca",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": true
     },
     {
@@ -287,7 +247,7 @@
         "team1Title": "AEW Collision",
         "team2Title": "AEW COLLISION",
         "streamLink": "HD QUALITY.,,https://chatgpt.hereisman.net/playlist/60709/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -297,7 +257,7 @@
         "team1Title": "Carolina Hurricanes",
         "team2Title": "Toronto Maple Leafs",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -307,7 +267,7 @@
         "team1Title": "Vegas Golden Knights",
         "team2Title": "Winnipeg Jets",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -317,7 +277,7 @@
         "team1Title": "Ottawa Senators",
         "team2Title": "Tampa Bay Lightning",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -327,7 +287,7 @@
         "team1Title": "New York Rangers",
         "team2Title": "Colorado Avalanche",
         "streamLink": "PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) SKY TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | Professional Women's Hockey League",
@@ -337,7 +297,7 @@
         "team1Title": "San Jose Sea Lions",
         "team2Title": "Minnesota Frost",
         "streamLink": "NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Primera A",
@@ -1810,6 +1770,26 @@
         "isHot": false
     },
     {
+        "eventTitle": "RUGBY | United Rugby Championship",
+        "matchTime": "2026-12-06 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/75331/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4203/image",
+        "team1Title": "Zebre Rugby",
+        "team2Title": "Munster",
+        "streamLink": "PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+        "isHot": false
+    },
+    {
+        "eventTitle": "RUGBY | United Rugby Championship",
+        "matchTime": "2026-12-06 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4214/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/21798/image",
+        "team1Title": "Glasgow Warriors",
+        "team2Title": "Benetton Treviso",
+        "streamLink": "PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Serie A",
         "matchTime": "2026-12-06 01:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2714/image",
@@ -1907,6 +1887,26 @@
         "team1Title": "USA",
         "team2Title": "Mexico",
         "streamLink": "CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-06 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34638/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/303253/image",
+        "team1Title": "Pittsburgh Panthers",
+        "team2Title": "Tarleton State Texans",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
+        "matchTime": "2026-12-06 02:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2999/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/25777/image",
+        "team1Title": "Sporting Braga",
+        "team2Title": "FC Arouca",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     }
 ]
