@@ -90,26 +90,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | South African Premier Division",
-        "matchTime": "2026-12-05 19:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/215399/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7663/image",
-        "team1Title": "Milford FC",
-        "team2Title": "Kaizer Chiefs",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/HH6666AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | South African Premier Division",
-        "matchTime": "2026-12-05 19:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7664/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/828831/image",
-        "team1Title": "Lamontville Golden Arrows",
-        "team2Title": "Kruger United",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/G000QQQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "RUGBY | France - Top 14",
         "matchTime": "2026-12-05 19:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4217/image",
@@ -607,7 +587,7 @@
         "team1Title": "Akhmat Grozny",
         "team2Title": "Lokomotiv Moscow",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Serie A",
@@ -617,7 +597,7 @@
         "team1Title": "Frosinone",
         "team2Title": "Inter",
         "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
@@ -627,7 +607,7 @@
         "team1Title": "Miami Hurricanes",
         "team2Title": "Wake Forest Demon Deacons",
         "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
@@ -637,7 +617,7 @@
         "team1Title": "Buffalo Bulls",
         "team2Title": "Toledo Rockets",
         "streamLink": "TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -647,7 +627,7 @@
         "team1Title": "Baylor Bears",
         "team2Title": "Memphis Tigers",
         "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UEFA World Cup Women's",
@@ -657,7 +637,7 @@
         "team1Title": "Sweden W",
         "team2Title": "Scotland W",
         "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -667,7 +647,7 @@
         "team1Title": "St. John's Red Storm",
         "team2Title": "Arizona Wildcats",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -677,7 +657,7 @@
         "team1Title": "Michigan Wolverines",
         "team2Title": "Louisville Cardinals",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "RUGBY | United Rugby Championship",
@@ -1907,6 +1887,26 @@
         "team1Title": "Red Arrows",
         "team2Title": "Maniema Union",
         "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/G000QQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | South African Premier Division",
+        "matchTime": "2026-12-05 19:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/215399/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7663/image",
+        "team1Title": "Milford FC",
+        "team2Title": "Kaizer Chiefs",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/HH6666AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | South African Premier Division",
+        "matchTime": "2026-12-05 19:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7664/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/828831/image",
+        "team1Title": "Lamontville Golden Arrows",
+        "team2Title": "Kruger United",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/G000QQQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
