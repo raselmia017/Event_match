@@ -200,16 +200,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-06 10:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34626/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34620/image",
-        "team1Title": "UCLA Bruins",
-        "team2Title": "Gonzaga Bulldogs",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | A-League Men",
         "matchTime": "2026-12-06 12:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/5971/image",
@@ -1906,6 +1896,16 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3415/image",
         "team1Title": "Portland Trail Blazers",
         "team2Title": "Memphis Grizzlies",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-06 10:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34626/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34620/image",
+        "team1Title": "UCLA Bruins",
+        "team2Title": "Gonzaga Bulldogs",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
