@@ -200,26 +200,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-06 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/66362/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34606/image",
-        "team1Title": "Iowa State Cyclones",
-        "team2Title": "Purdue Boilermakers",
-        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division III",
-        "matchTime": "2026-12-06 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/237806/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/334674/image",
-        "team1Title": "Northern Vermont Lyndon Hornets",
-        "team2Title": "Worcester State Lancers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | A-League Men",
         "matchTime": "2026-12-06 08:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/7568/image",
@@ -1906,6 +1886,26 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3422/image",
         "team1Title": "Detroit Pistons",
         "team2Title": "Boston Celtics",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-06 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/66362/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34606/image",
+        "team1Title": "Iowa State Cyclones",
+        "team2Title": "Purdue Boilermakers",
+        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division III",
+        "matchTime": "2026-12-06 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/237806/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/334674/image",
+        "team1Title": "Northern Vermont Lyndon Hornets",
+        "team2Title": "Worcester State Lancers",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
