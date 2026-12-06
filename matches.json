@@ -110,36 +110,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
-        "matchTime": "2026-12-06 03:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/47358/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4332/image",
-        "team1Title": "Georgia Bulldogs",
-        "team2Title": "Texas Longhorns",
-        "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "VOLLEYBALL | Brazil SuperLiga",
-        "matchTime": "2026-12-06 03:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7411/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7411/image",
-        "team1Title": "Fluminense",
-        "team2Title": "ABEL Moda",
-        "streamLink": "SPORTS TV BR,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd|drmScheme=clearkey&drmLicense=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Primera A",
-        "matchTime": "2026-12-06 03:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6112/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6102/image",
-        "team1Title": "Deportivo Cali",
-        "team2Title": "América de Cali",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
         "matchTime": "2026-12-06 04:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/86752/image",
@@ -1880,6 +1850,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-06 03:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/47358/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4332/image",
+        "team1Title": "Georgia Bulldogs",
+        "team2Title": "Texas Longhorns",
+        "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Liga Nacional Apertura",
         "matchTime": "2026-12-06 03:00:00",
         "team1Logo": "j",
@@ -1907,6 +1887,26 @@
         "team1Title": "Oregon Ducks",
         "team2Title": "USC Trojans",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "VOLLEYBALL | Brazil SuperLiga",
+        "matchTime": "2026-12-06 03:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7411/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7411/image",
+        "team1Title": "Fluminense",
+        "team2Title": "ABEL Moda",
+        "streamLink": "SPORTS TV BR,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd|drmScheme=clearkey&drmLicense=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Primera A",
+        "matchTime": "2026-12-06 03:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6112/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6102/image",
+        "team1Title": "Deportivo Cali",
+        "team2Title": "América de Cali",
+        "streamLink": "",
         "isHot": false
     }
 ]
