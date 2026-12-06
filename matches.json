@@ -200,16 +200,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "RUGBY | Prem Rugby",
-        "matchTime": "2026-12-06 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4195/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/43335/image",
-        "team1Title": "Sale Sharks",
-        "team2Title": "Exeter Chiefs",
-        "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | MLS",
         "matchTime": "2026-12-06 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/404108/image",
@@ -1906,6 +1896,16 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5970/image",
         "team1Title": "Sydney FC",
         "team2Title": "Melbourne Victory",
+        "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+        "isHot": false
+    },
+    {
+        "eventTitle": "RUGBY | Prem Rugby",
+        "matchTime": "2026-12-06 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4195/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/43335/image",
+        "team1Title": "Sale Sharks",
+        "team2Title": "Exeter Chiefs",
         "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
         "isHot": false
     }
