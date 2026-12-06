@@ -111,16 +111,6 @@
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-06 04:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86752/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/101887/image",
-        "team1Title": "Miami Hurricanes",
-        "team2Title": "Stetson Hatters",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
         "matchTime": "2026-12-06 04:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/41223/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/86644/image",
@@ -297,7 +287,7 @@
         "team1Title": "Wellington Phoenix",
         "team2Title": "Adelaide United",
         "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Liga MX, Apertura",
@@ -1907,6 +1897,16 @@
         "team1Title": "Deportivo Cali",
         "team2Title": "América de Cali",
         "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-06 04:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86752/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/101887/image",
+        "team1Title": "Miami Hurricanes",
+        "team2Title": "Stetson Hatters",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
