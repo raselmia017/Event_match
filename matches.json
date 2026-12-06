@@ -170,26 +170,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
-        "matchTime": "2026-12-06 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4375/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4313/image",
-        "team1Title": "Indiana Hoosiers",
-        "team2Title": "UCLA Bruins",
-        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-        "isHot": true
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
-        "matchTime": "2026-12-06 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/188116/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4302/image",
-        "team1Title": "UTSA Roadrunners",
-        "team2Title": "North Texas Mean Green",
-        "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-        "isHot": true
-    },
-    {
         "eventTitle": "HOCKEY | NHL",
         "matchTime": "2026-12-06 07:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3689/image",
@@ -197,16 +177,6 @@
         "team1Title": "Minnesota Wild",
         "team2Title": "Philadelphia Flyers",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | A-League Men",
-        "matchTime": "2026-12-06 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7568/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2946/image",
-        "team1Title": "Wellington Phoenix",
-        "team2Title": "Adelaide United",
-        "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
         "isHot": true
     },
     {
@@ -1890,6 +1860,26 @@
         "isHot": false
     },
     {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-06 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4375/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4313/image",
+        "team1Title": "Indiana Hoosiers",
+        "team2Title": "UCLA Bruins",
+        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-06 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/188116/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4302/image",
+        "team1Title": "UTSA Roadrunners",
+        "team2Title": "North Texas Mean Green",
+        "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+        "isHot": false
+    },
+    {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
         "matchTime": "2026-12-06 07:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/66362/image",
@@ -1907,6 +1897,16 @@
         "team1Title": "Northern Vermont Lyndon Hornets",
         "team2Title": "Worcester State Lancers",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | A-League Men",
+        "matchTime": "2026-12-06 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7568/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2946/image",
+        "team1Title": "Wellington Phoenix",
+        "team2Title": "Adelaide United",
+        "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
         "isHot": false
     }
 ]
