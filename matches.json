@@ -217,7 +217,7 @@
         "team1Title": "Charlotte FC",
         "team2Title": "FC Cincinnati",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "AMERICAN FOOTBALL | NFL",
