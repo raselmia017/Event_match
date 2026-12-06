@@ -170,26 +170,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Primera A",
-        "matchTime": "2026-12-06 06:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6103/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6117/image",
-        "team1Title": "Atlético Bucaramanga",
-        "team2Title": "Millonarios",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | MLS",
-        "matchTime": "2026-12-06 06:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2511/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2504/image",
-        "team1Title": "New England Revolution",
-        "team2Title": "Columbus Crew",
-        "streamLink": "TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-06 06:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3424/image",
@@ -1907,6 +1887,26 @@
         "team1Title": "Jamaica",
         "team2Title": "Canada",
         "streamLink": "TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Primera A",
+        "matchTime": "2026-12-06 06:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6103/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6117/image",
+        "team1Title": "Atlético Bucaramanga",
+        "team2Title": "Millonarios",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | MLS",
+        "matchTime": "2026-12-06 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2511/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2504/image",
+        "team1Title": "New England Revolution",
+        "team2Title": "Columbus Crew",
+        "streamLink": "TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
         "isHot": false
     }
 ]
