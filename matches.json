@@ -110,16 +110,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BOXING | AEW Collision",
-        "matchTime": "2026-12-06 06:00:00",
-        "team1Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-        "team2Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-        "team1Title": "AEW Collision",
-        "team2Title": "AEW COLLISION",
-        "streamLink": "HD QUALITY.,,https://chatgpt.hereisman.net/playlist/60709/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "HOCKEY | NHL",
         "matchTime": "2026-12-06 06:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3680/image",
@@ -206,16 +196,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/530472/image",
         "team1Title": "Los Angeles Kings",
         "team2Title": "Utah Mammoth",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-06 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3414/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3415/image",
-        "team1Title": "Portland Trail Blazers",
-        "team2Title": "Memphis Grizzlies",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
@@ -1830,6 +1810,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BOXING | AEW Collision",
+        "matchTime": "2026-12-06 06:00:00",
+        "team1Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+        "team2Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+        "team1Title": "AEW Collision",
+        "team2Title": "AEW COLLISION",
+        "streamLink": "HD QUALITY.,,https://chatgpt.hereisman.net/playlist/60709/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Primera A",
         "matchTime": "2026-12-06 06:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/6103/image",
@@ -1907,6 +1897,16 @@
         "team1Title": "Wellington Phoenix",
         "team2Title": "Adelaide United",
         "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-06 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3414/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3415/image",
+        "team1Title": "Portland Trail Blazers",
+        "team2Title": "Memphis Grizzlies",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
