@@ -110,16 +110,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | Argentina Liga Nacional",
-        "matchTime": "2026-12-06 05:05:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/272047/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/301968/image",
-        "team1Title": "Platense",
-        "team2Title": "Racing de Chivilcoy",
-        "streamLink": "DSPORTS2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504",
-        "isHot": true
-    },
-    {
         "eventTitle": "BOXING | AEW Collision",
         "matchTime": "2026-12-06 06:00:00",
         "team1Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
@@ -317,7 +307,7 @@
         "team1Title": "SPORTS LIVE",
         "team2Title": "SPORTS LIVE",
         "streamLink": "NFL SERVER FHD,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/jvrno3jef2/out/v1/0f66f4d875f04d7d91f6210461dd7b52/cenc.mpd|drmScheme=clearkey&drmLicense=b6e646d15d2ddfcf74c41ef6574b90fc:5c8bb38d3758dca73ad0ba63d6ba2841,) NFL NETWORK HD,,https://chatgpt.hereisman.net/playlist/54923/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -1897,6 +1887,16 @@
         "team1Title": "Houston Cougars",
         "team2Title": "Texas State Bobcats",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | Argentina Liga Nacional",
+        "matchTime": "2026-12-06 05:05:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/272047/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/301968/image",
+        "team1Title": "Platense",
+        "team2Title": "Racing de Chivilcoy",
+        "streamLink": "DSPORTS2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504",
         "isHot": false
     },
     {
