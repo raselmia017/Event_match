@@ -200,76 +200,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-07 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4393/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4419/image",
-        "team1Title": "Atlanta Falcons",
-        "team2Title": "Detroit Lions",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-07 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4425/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4420/image",
-        "team1Title": "New Orleans Saints",
-        "team2Title": "Green Bay Packers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-07 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4417/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4416/image",
-        "team1Title": "Cleveland Browns",
-        "team2Title": "Cincinnati Bengals",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-07 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4391/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4386/image",
-        "team1Title": "Chicago Bears",
-        "team2Title": "Jacksonville Jaguars",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-07 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4426/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4389/image",
-        "team1Title": "New York Giants",
-        "team2Title": "San Francisco 49ers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-07 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4388/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4429/image",
-        "team1Title": "Tampa Bay Buccaneers",
-        "team2Title": "Los Angeles Chargers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-07 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4431/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4432/image",
-        "team1Title": "Tennessee Titans",
-        "team2Title": "Washington Commanders",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Primera A",
         "matchTime": "2026-12-07 02:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/6118/image",
@@ -1907,6 +1837,76 @@
         "team1Title": "Charlotte FC",
         "team2Title": "FC Cincinnati",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4393/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4419/image",
+        "team1Title": "Atlanta Falcons",
+        "team2Title": "Detroit Lions",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4425/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4420/image",
+        "team1Title": "New Orleans Saints",
+        "team2Title": "Green Bay Packers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4417/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4416/image",
+        "team1Title": "Cleveland Browns",
+        "team2Title": "Cincinnati Bengals",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4391/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4386/image",
+        "team1Title": "Chicago Bears",
+        "team2Title": "Jacksonville Jaguars",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4426/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4389/image",
+        "team1Title": "New York Giants",
+        "team2Title": "San Francisco 49ers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4388/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4429/image",
+        "team1Title": "Tampa Bay Buccaneers",
+        "team2Title": "Los Angeles Chargers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4431/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4432/image",
+        "team1Title": "Tennessee Titans",
+        "team2Title": "Washington Commanders",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
