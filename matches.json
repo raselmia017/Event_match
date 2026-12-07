@@ -536,7 +536,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2845/image",
         "team1Title": "Real Sociedad B",
         "team2Title": "Leganés",
-        "streamLink": "LaLiga Hypermotion,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1576,7 +1576,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/86644/image",
         "team1Title": "Houston Cougars",
         "team2Title": "Texas State Bobcats",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1666,7 +1666,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/34606/image",
         "team1Title": "Iowa State Cyclones",
         "team2Title": "Purdue Boilermakers",
-        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+        "streamLink": "",
         "isHot": false
     },
     {
