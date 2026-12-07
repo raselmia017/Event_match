@@ -200,16 +200,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-07 07:20:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4345/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4324/image",
-        "team1Title": "Pittsburgh Steelers",
-        "team2Title": "Houston Texans",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "BOXING | Monday Night RAW",
         "matchTime": "2026-12-08 06:00:00",
         "team1Logo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
@@ -1907,6 +1897,16 @@
         "team1Title": "Vancouver Whitecaps",
         "team2Title": "San Jose Earthquakes",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-07 07:20:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4345/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4324/image",
+        "team1Title": "Pittsburgh Steelers",
+        "team2Title": "Houston Texans",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
