@@ -200,26 +200,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Primera A",
-        "matchTime": "2026-12-07 05:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6115/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6106/image",
-        "team1Title": "Independiente Medellín",
-        "team2Title": "Atlético Nacional",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | MLS",
-        "matchTime": "2026-12-07 05:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/22010/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/21825/image",
-        "team1Title": "Vancouver Whitecaps",
-        "team2Title": "San Jose Earthquakes",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "AMERICAN FOOTBALL | NFL",
         "matchTime": "2026-12-07 07:20:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4345/image",
@@ -1907,6 +1887,26 @@
         "team1Title": "New England Patriots",
         "team2Title": "Buffalo Bills",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Primera A",
+        "matchTime": "2026-12-07 05:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6115/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6106/image",
+        "team1Title": "Independiente Medellín",
+        "team2Title": "Atlético Nacional",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | MLS",
+        "matchTime": "2026-12-07 05:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22010/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/21825/image",
+        "team1Title": "Vancouver Whitecaps",
+        "team2Title": "San Jose Earthquakes",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     }
 ]
