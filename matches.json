@@ -250,26 +250,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Serie B",
-        "matchTime": "2026-12-09 00:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2711/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2706/image",
-        "team1Title": "Sampdoria",
-        "team2Title": "Modena",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/LTTTAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Elite",
-        "matchTime": "2026-12-09 00:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34469/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/264111/image",
-        "team1Title": "Al-Ahli",
-        "team2Title": "Shabab Al-Ahli Dubai",
-        "streamLink": "HD QUALITY,,https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8,) HD QUALITY 3,,https://live3979.zundrixmediapipeline.com/live/channel20.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/LTTTAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | UEFA Champions League",
         "matchTime": "2026-12-02 02:04:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3250/image",
@@ -387,7 +367,7 @@
         "team1Title": "Talleres de Córdoba Reserve",
         "team2Title": "Boca Juniors Reserve",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Primera A",
@@ -847,6 +827,26 @@
         "team1Title": "Horse Racing",
         "team2Title": "Horse Racing",
         "streamLink": "LOW QUALITY (USE VPN).,,http://193.47.62.55/hls/vavavavaq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) 2. LOW QUALITY (USE VPN),,http://193.47.62.55/hls/vavavava.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) FOX2 SPORTS FHD.,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Elite",
+        "matchTime": "2026-12-09 00:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34469/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/264111/image",
+        "team1Title": "Al-Ahli",
+        "team2Title": "Shabab Al-Ahli Dubai",
+        "streamLink": "HD QUALITY,,https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8,) HD QUALITY 3,,https://live3979.zundrixmediapipeline.com/live/channel20.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/LTTTAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie B",
+        "matchTime": "2026-12-09 00:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2711/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2706/image",
+        "team1Title": "Sampdoria",
+        "team2Title": "Modena",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/LTTTAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
