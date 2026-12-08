@@ -1,5 +1,25 @@
 [
     {
+        "eventTitle": "FOOTBALL | South African Premier Division",
+        "matchTime": "2026-12-08 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1113108/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/829159/image",
+        "team1Title": "Siwelele FC",
+        "team2Title": "Durban City FC",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/MUUUAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/MUUUAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | Champions League",
+        "matchTime": "2026-12-08 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3503/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6495/image",
+        "team1Title": "Peristeri BC",
+        "team2Title": "UCAM Murcia",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
         "eventTitle": "BASKETBALL | Champions League",
         "matchTime": "2026-12-08 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/361678/image",
@@ -160,26 +180,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | UEFA Youth League",
-        "matchTime": "2026-12-08 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/43728/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/44163/image",
-        "team1Title": "FC Bayern München U19",
-        "team2Title": "Slavia Praha U19",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/DAAAQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Liga F Moeve",
-        "matchTime": "2026-12-08 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/77879/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/202971/image",
-        "team1Title": "Club Atlético de Madrid",
-        "team2Title": "Costa Adeje Tenerife",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/DAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | International League T20",
         "matchTime": "2026-12-08 20:30:00",
         "team1Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
@@ -230,23 +230,13 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | South African Premier Division",
-        "matchTime": "2026-12-08 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1113108/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/829159/image",
-        "team1Title": "Siwelele FC",
-        "team2Title": "Durban City FC",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/MUUUAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | Champions League",
-        "matchTime": "2026-12-08 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3503/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6495/image",
-        "team1Title": "Peristeri BC",
-        "team2Title": "UCAM Murcia",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "eventTitle": "FOOTBALL | UEFA Champions League",
+        "matchTime": "2026-12-08 23:40:00",
+        "team1Logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "team2Logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+        "team1Title": "Goals Show Xtra",
+        "team2Title": "Goals Show Xtra",
+        "streamLink": "TNT3UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
         "isHot": true
     },
     {
@@ -266,17 +256,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2959/image",
         "team1Title": "Viking FK",
         "team2Title": "Feyenoord",
-        "streamLink": "CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/KKKKK.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | Champions League",
-        "matchTime": "2026-12-09 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/80759/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3539/image",
-        "team1Title": "Rasta Vechta",
-        "team2Title": "Cholet Basket",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) HD QUALITY,,https://hdl4.hzzdkj.cn/live/46858357.m3u8|Referer=http://www.fawanews.sc/,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/KKKKK.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -306,8 +286,8 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/264111/image",
         "team1Title": "Al-Ahli",
         "team2Title": "Shabab Al-Ahli Dubai",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "streamLink": "",
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Serie B",
@@ -317,7 +297,7 @@
         "team1Title": "Sampdoria",
         "team2Title": "Modena",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | Eurocup",
@@ -427,16 +407,6 @@
         "team1Title": "Wrexham",
         "team2Title": "Charlton Athletic",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA Champions League",
-        "matchTime": "2026-12-09 01:55:00",
-        "team1Logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "team2Logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "team1Title": "Goals Show Xtra",
-        "team2Title": "Goals Show Xtra",
-        "streamLink": "TNT3UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
         "isHot": false
     },
     {
@@ -606,7 +576,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2311/image",
         "team1Title": "Universitario de Deportes",
         "team2Title": "Alianza Lima",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -836,7 +806,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/6103/image",
         "team1Title": "América de Cali",
         "team2Title": "Atlético Bucaramanga",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1057,6 +1027,26 @@
         "team1Title": "Manchester United U19",
         "team2Title": "RB Leipzig U19",
         "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel14.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/vddddqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Youth League",
+        "matchTime": "2026-12-08 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/43728/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/44163/image",
+        "team1Title": "FC Bayern München U19",
+        "team2Title": "Slavia Praha U19",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/DAAAQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga F Moeve",
+        "matchTime": "2026-12-08 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/77879/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/202971/image",
+        "team1Title": "Club Atlético de Madrid",
+        "team2Title": "Costa Adeje Tenerife",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/DAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
