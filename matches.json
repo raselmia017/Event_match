@@ -1,5 +1,25 @@
 [
     {
+        "eventTitle": "SPORTS | apv soak test asset 2",
+        "matchTime": "5 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.756e3fd6-7799-472c-a85d-cdaf2966053f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.756e3fd6-7799-472c-a85d-cdaf2966053f/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "APV Soak Test Asset 2 - 7 Dec 2026",
+        "team2Title": "APV Soak Test Asset 2 - 7 Dec 2026",
+        "streamLink": "Fistly (Alpha),,https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc.mpd|drmScheme=clearkey&drmLicense=fd9c8ad5096afe6a6aa59fc42a29afdd:e72fb58bc4fa1586656ee7f26d813a5f,) Amazon (Alpha),,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc.mpd|drmScheme=clearkey&drmLicense=fd9c8ad5096afe6a6aa59fc42a29afdd:e72fb58bc4fa1586656ee7f26d813a5f",
+        "isHot": true
+    },
+    {
+        "eventTitle": "SPORTS | apv soak test asset 1",
+        "matchTime": "5 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.be5ca5ef-117c-4503-a5e3-4cd51c720c17/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.be5ca5ef-117c-4503-a5e3-4cd51c720c17/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "APV Soak Test Asset 1 - 7 Dec 2026",
+        "team2Title": "APV Soak Test Asset 1 - 7 Dec 2026",
+        "streamLink": "Fistly (Alpha),,https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc.mpd|drmScheme=clearkey&drmLicense=1b43e9c319cc1074eaf5b50ded702415:eb38d47743cdc921253bdc80ba65c4a9,) Amazon (Alpha),,https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/out/v1/249b120b597f4e61ae1c136c8b250ee3/cenc.mpd|drmScheme=clearkey&drmLicense=1b43e9c319cc1074eaf5b50ded702415:eb38d47743cdc921253bdc80ba65c4a9",
+        "isHot": true
+    },
+    {
         "eventTitle": "CRICKET | International League T20",
         "matchTime": "2026-12-08 20:30:48",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
@@ -386,6 +406,186 @@
         "team2Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
         "team1Title": "WWE RAW",
         "team2Title": "WWE RAW",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | A thrilling Matchday 6 contest awaits as Napoli meet Club Brugge. Catch the action LIVE on Sony LIV, only on Sony LIV.",
+        "matchTime": "Live at 6:25 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
+        "team2Title": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | A thrilling Matchday 6 contest awaits as Bayern Munich meet Slavia Praha. Catch the action LIVE on Sony LIV, only on Sony LIV.",
+        "matchTime": "Live at 8:25 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026",
+        "team2Title": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | UEFA Champions League: Watch Villarreal and Sabah face off at Estadio de la Cerámica broadcasting live from Villarreal.",
+        "matchTime": "Live at 11:10 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "team1Title": "Villarreal vs. Sabah",
+        "team2Title": "Villarreal vs. Sabah",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Watch Viking FK take on Feyenoord in the UEFA Champions League 2026-27 as two European contenders battle for crucial league-phase points.",
+        "matchTime": "Live at 11:10 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Viking FK vs Feyenoord - MD 6 - 8 Dec 2026",
+        "team2Title": "Viking FK vs Feyenoord - MD 6 - 8 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Watch FC Bayern München take on SK Slavia Praha in the UEFA Champions League as both sides chase vital league-phase points, LIVE only on Sony LIV.",
+        "matchTime": "Tomorrow 1:25 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1a3df489-096e-4e36-8f4a-624fb663cac2/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1a3df489-096e-4e36-8f4a-624fb663cac2/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "FC Bayern München vs SK Slavia Praha - 9 Dec 2026",
+        "team2Title": "FC Bayern München vs SK Slavia Praha - 9 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Watch Manchester United take on RB Leipzig in the UEFA Champions League 2026-27 as two European contenders battle for crucial league-phase points.",
+        "matchTime": "Tomorrow 1:25 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d41f8c3-b1e6-441d-ae67-53fa7820bd84/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d41f8c3-b1e6-441d-ae67-53fa7820bd84/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Manchester United vs RB Leipzig - 9 Dec 2026",
+        "team2Title": "Manchester United vs RB Leipzig - 9 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | UEFA Champions League: Watch Barcelona and Manchester City face off at Spotify Camp Nou broadcasting live from Barcelona.",
+        "matchTime": "Tomorrow 1:25 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.654db957-4bc1-4c1c-8ae1-6aab5c167f24/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.654db957-4bc1-4c1c-8ae1-6aab5c167f24/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "team1Title": "Barcelona vs. Manchester City",
+        "team2Title": "Barcelona vs. Manchester City",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Watch Roma take on Sporting Clube DP in the UEFA Champions League 2026-27 as two European contenders battle for crucial league-phase points.",
+        "matchTime": "Tomorrow 1:25 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7b135120-832c-42b6-98cc-46e35d56e053/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7b135120-832c-42b6-98cc-46e35d56e053/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Roma vs Sporting Clube DP - 9 Dec 2026",
+        "team2Title": "Roma vs Sporting Clube DP - 9 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Watch Aston Villa take on PSG in the UEFA Champions League 2026-27 as two European contenders battle for crucial league-phase points.",
+        "matchTime": "Tomorrow 1:25 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a128ffe-e404-4727-8f38-583cd249dac3/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a128ffe-e404-4727-8f38-583cd249dac3/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Aston Villa vs PSG - 9 Dec 2026",
+        "team2Title": "Aston Villa vs PSG - 9 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | UEFA Champions League: Watch Napoli and Club Brugge face off at Stadio Diego Armando Maradona broadcasting live from Napoli.",
+        "matchTime": "Tomorrow 1:25 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1c5422e-3fa5-4122-bee1-f33355916be5/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1c5422e-3fa5-4122-bee1-f33355916be5/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "team1Title": "Napoli vs. Club Brugge",
+        "team2Title": "Napoli vs. Club Brugge",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Watch Athens FC take on Galatasaray in the UEFA Champions League 2026-27 as two European contenders battle for crucial league-phase points.",
+        "matchTime": "Tomorrow 1:25 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e9d7a5d7-127f-4d95-8083-f48acd6301a8/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e9d7a5d7-127f-4d95-8083-f48acd6301a8/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Athens FC vs Galatasaray - 9 Dec 2026",
+        "team2Title": "Athens FC vs Galatasaray - 9 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Watch Odisha FC take on FC Goa in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+        "matchTime": "Tomorrow 4:30 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.65f8a6a0-8ffc-45d9-bc81-e059b82a0547/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.65f8a6a0-8ffc-45d9-bc81-e059b82a0547/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Odisha FC vs FC Goa - 9 Dec 2026",
+        "team2Title": "Odisha FC vs FC Goa - 9 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | A thrilling Matchday 6 contest awaits as PSV Eindhoven meet Atletico de Madrid. Catch the action LIVE on Sony LIV, only on Sony LIV.",
+        "matchTime": "Tomorrow 6:25 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e6a792a-1029-4066-96f7-34b8f6b9aa74/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e6a792a-1029-4066-96f7-34b8f6b9aa74/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026",
+        "team2Title": "PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Watch Mohun Bagan Super Giant take on Bengaluru FC in the ISL 2026-27 as both teams clash in a battle for crucial points and momentum.",
+        "matchTime": "Tomorrow 7 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cc628e04-f7f1-484c-8532-ffdb9b5c1608/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cc628e04-f7f1-484c-8532-ffdb9b5c1608/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026",
+        "team2Title": "Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | A thrilling Matchday 6 contest awaits as Arsenal meet Real Madrid. Catch the action LIVE on Sony LIV, only on Sony LIV.",
+        "matchTime": "Tomorrow 8:25 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Arsenal vs Real Madrid - 9 Dec 2026",
+        "team2Title": "Arsenal vs Real Madrid - 9 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Watch Slovan Bratislava take on FC Shakhtar Donetsk in a crucial UEFA Champions League 2026-27 league-phase clash.",
+        "matchTime": "Tomorrow 11:10 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6e286ae3-043f-4b2e-a274-c18eefdcddcf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6e286ae3-043f-4b2e-a274-c18eefdcddcf/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026",
+        "team2Title": "Slovan Bratislava vs FC Shakhtar Donetsk - 9 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Watch Real Betis take on Como in the UEFA Champions League 2026-27 as two European contenders battle for crucial league-phase points.",
+        "matchTime": "Tomorrow 11:10 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b87ad162-658c-4234-8c2f-7d9af09e37e1/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b87ad162-658c-4234-8c2f-7d9af09e37e1/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Real Betis vs Como - 9 Dec 2026",
+        "team2Title": "Real Betis vs Como - 9 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Catch Borussia Dortmund and Inter Milan battle for supremacy as two European powerhouses meet in the UEFA Champions League 2026-27.",
+        "matchTime": "Thu, Dec 10 1:25 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.05a2d66d-5da9-4ad5-b616-f57d6e834e0c/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.05a2d66d-5da9-4ad5-b616-f57d6e834e0c/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Borussia Dortmund vs Inter Milan - 10 Dec 2026",
+        "team2Title": "Borussia Dortmund vs Inter Milan - 10 Dec 2026",
         "streamLink": "",
         "isHot": false
     }
