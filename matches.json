@@ -568,5 +568,25 @@
         "team2Title": "Borussia Dortmund vs Inter Milan - 10 Dec 2026",
         "streamLink": "",
         "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | UEFA Champions League: Watch Stuttgart and Lille face off at Neckarstadion broadcasting live from Stuttgart.",
+        "matchTime": "Thu, Dec 10 1:25 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.16cda98a-33ad-44c1-a924-ed06dcf9bc95/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.16cda98a-33ad-44c1-a924-ed06dcf9bc95/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
+        "team1Title": "Stuttgart vs. Lille",
+        "team2Title": "Stuttgart vs. Lille",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Watch Arsenal and Real Madrid clash in the UEFA Champions League 2026-27 as two European giants chase glory on football's biggest stage.",
+        "matchTime": "Thu, Dec 10 1:25 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d387e1e-4d0f-44f3-91e8-c009d8c05f24/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d387e1e-4d0f-44f3-91e8-c009d8c05f24/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Arsenal FC vs Real Madrid - 10 Dec 2026",
+        "team2Title": "Arsenal FC vs Real Madrid - 10 Dec 2026",
+        "streamLink": "",
+        "isHot": false
     }
 ]
