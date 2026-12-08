@@ -1,5 +1,25 @@
 [
     {
+        "eventTitle": "FOOTBALL | Serie B",
+        "matchTime": "2026-12-09 00:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2711/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2706/image",
+        "team1Title": "Sampdoria",
+        "team2Title": "Modena",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/LTTTAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Elite",
+        "matchTime": "2026-12-09 00:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34469/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/264111/image",
+        "team1Title": "Al-Ahli",
+        "team2Title": "Shabab Al-Ahli Dubai",
+        "streamLink": "HD QUALITY,,https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8,) HD QUALITY 3,,https://live3979.zundrixmediapipeline.com/live/channel20.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/LTTTAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Liga F Moeve",
         "matchTime": "2026-12-09 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/305051/image",
@@ -16,7 +36,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/6660/image",
         "team1Title": "PAOK BC",
         "team2Title": "KK Bosna",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/MUUUAAqqQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -160,36 +180,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-08 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/117204/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/71044/image",
-        "team1Title": "Al-Hussein Irbid",
-        "team2Title": "Al Seeb SC",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCC.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Elite",
-        "matchTime": "2026-12-08 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34312/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/23400/image",
-        "team1Title": "Al-Gharafa",
-        "team2Title": "Al-Nassr",
-        "streamLink": "FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) BEIN SPORTS,,https://chatgpt.hereisman.net/playlist/62127/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUICKLY,,https://hdl4.hzzdkj.cn/live/30205969.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCCAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-08 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/61532/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/40655/image",
-        "team1Title": "Al-Shorta",
-        "team2Title": "East Bengal FC",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCCA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | Eurocup",
         "matchTime": "2026-12-08 22:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/265894/image",
@@ -260,26 +250,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | AFC Champions League Elite",
-        "matchTime": "2026-12-09 00:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34469/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/264111/image",
-        "team1Title": "Al-Ahli",
-        "team2Title": "Shabab Al-Ahli Dubai",
-        "streamLink": "FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Serie B",
-        "matchTime": "2026-12-09 00:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2711/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2706/image",
-        "team1Title": "Sampdoria",
-        "team2Title": "Modena",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | Eurocup",
         "matchTime": "2026-12-09 01:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3537/image",
@@ -296,7 +266,67 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/6889/image",
         "team1Title": "North Macedonia",
         "team2Title": "Norway",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/K555AAAQQAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Football League Trophy",
+        "matchTime": "2026-12-09 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/51/image",
+        "team1Title": "Accrington Stanley",
+        "team2Title": "Tranmere Rovers",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Football League Trophy",
+        "matchTime": "2026-12-09 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/95/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/457809/image",
+        "team1Title": "Oxford United",
+        "team2Title": "Brentford U21",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Football League Trophy",
+        "matchTime": "2026-12-09 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/68/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/65/image",
+        "team1Title": "Chesterfield",
+        "team2Title": "Oldham Athletic",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Football League Trophy",
+        "matchTime": "2026-12-09 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/59/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/43511/image",
+        "team1Title": "Huddersfield Town",
+        "team2Title": "Newcastle United U21",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Football League Trophy",
+        "matchTime": "2026-12-09 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/63/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86/image",
+        "team1Title": "Cambridge United",
+        "team2Title": "Exeter City",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Football League Trophy",
+        "matchTime": "2026-12-09 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/36539/image",
+        "team1Title": "Milton Keynes Dons",
+        "team2Title": "Chelsea U21",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": true
     },
     {
@@ -307,7 +337,7 @@
         "team1Title": "Croatia",
         "team2Title": "Netherlands",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HANDBALL | European Championship Women",
@@ -317,7 +347,7 @@
         "team1Title": "Serbia",
         "team2Title": "Sweden",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "VOLLEYBALL | Champions League",
@@ -327,7 +357,7 @@
         "team1Title": "Cucine Lube Civitanova",
         "team2Title": "Itas Trentino",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Championship",
@@ -1017,6 +1047,36 @@
         "team1Title": "Club Atlético de Madrid",
         "team2Title": "Costa Adeje Tenerife",
         "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/DAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-08 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/117204/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/71044/image",
+        "team1Title": "Al-Hussein Irbid",
+        "team2Title": "Al Seeb SC",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCC.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Elite",
+        "matchTime": "2026-12-08 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34312/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/23400/image",
+        "team1Title": "Al-Gharafa",
+        "team2Title": "Al-Nassr",
+        "streamLink": "FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) BEIN SPORTS,,https://chatgpt.hereisman.net/playlist/62127/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUICKLY,,https://hdl4.hzzdkj.cn/live/30205969.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCCAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-08 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/61532/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/40655/image",
+        "team1Title": "Al-Shorta",
+        "team2Title": "East Bengal FC",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCCA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
