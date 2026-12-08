@@ -1,5 +1,35 @@
 [
     {
+        "eventTitle": "CRICKET | Twenty20 International Women",
+        "matchTime": "2026-12-09 04:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/213120/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187808/image",
+        "team1Title": "West Indies Women",
+        "team2Title": "Pakistan Women",
+        "streamLink": "TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) WILLOW FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) HD QUALITY,,https://live.msnetworks.net/ptv-sports/master.m3u8,) HD QUALITY 2,,http://103.16.24.4:8083/4.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "OTHER | 2026 Global Lacrosse Games Men's",
+        "matchTime": "2026-12-09 04:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/189195/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5726/image",
+        "team1Title": "Canada",
+        "team2Title": "United States",
+        "streamLink": "TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Primera A",
+        "matchTime": "2026-12-09 04:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6117/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6112/image",
+        "team1Title": "Millonarios",
+        "team2Title": "Deportivo Cali",
+        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Campeonato de Reserva de Primera División",
         "matchTime": "2026-12-09 04:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/251006/image",
@@ -20,26 +50,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-09 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/9/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/24/image",
-        "team1Title": "Birmingham City",
-        "team2Title": "Watford",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/GUUUUAAAQQQA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUAAAQQQA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-09 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/37/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/36/image",
-        "team1Title": "West Ham United",
-        "team2Title": "Middlesbrough",
-        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pqtsspr457/out/v1/84d54201452a422293d471f2a44b6800/cenc.mpd|drmScheme=clearkey&drmLicense=cd87905829d7cfbb70be3bdb90f25545:97c45c0c29c6ddf6a47bdae9cf0c7e2b,) BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUAAAQQQAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "VOLLEYBALL | Club World Championships Women",
         "matchTime": "2026-12-09 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/299986/image",
@@ -56,96 +66,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3616/image",
         "team1Title": "La Laguna Tenerife",
         "team2Title": "London Lions",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-09 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/74/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5/image",
-        "team1Title": "Swansea City",
-        "team2Title": "Bolton Wanderers",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/GUUUUAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-09 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/25/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/15/image",
-        "team1Title": "Millwall",
-        "team2Title": "Sheffield United",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel8.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-09 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/8/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/61/image",
-        "team1Title": "West Bromwich Albion",
-        "team2Title": "Cardiff City",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/GUUUUAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-09 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/46/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/263/image",
-        "team1Title": "Blackburn Rovers",
-        "team2Title": "Norwich City",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/GUUUU.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUU.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-09 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3/image",
-        "team1Title": "Queens Park Rangers",
-        "team2Title": "Wolverhampton",
-        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kdvhgyemr1/out/v1/548eaa93412d4d30ab94f01198522020/cenc.mpd|drmScheme=clearkey&drmLicense=ad85091a6e7780e0cce4b0aa234ad1ce:49bd0e3f1d7bd88742c22d856738ee2f,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-09 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/64/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/47/image",
-        "team1Title": "Wrexham",
-        "team2Title": "Charlton Athletic",
-        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2rankxslmq/out/v1/1085efb6842242c6b8d788506e729f5a/cenc.mpd|drmScheme=clearkey&drmLicense=29034ef3e830aa15fc2ea4f745827fbf:45dc3a02e6f731aa672fa37605910b3b,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HANDBALL | European Championship Women",
-        "matchTime": "2026-12-09 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6884/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6871/image",
-        "team1Title": "Croatia",
-        "team2Title": "Netherlands",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/C666A.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HANDBALL | European Championship Women",
-        "matchTime": "2026-12-09 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6890/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6875/image",
-        "team1Title": "Serbia",
-        "team2Title": "Sweden",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/C666AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "VOLLEYBALL | Champions League",
-        "matchTime": "2026-12-09 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/24222/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/24221/image",
-        "team1Title": "Cucine Lube Civitanova",
-        "team2Title": "Itas Trentino",
         "streamLink": "",
         "isHot": true
     },
@@ -250,36 +170,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Primera A",
-        "matchTime": "2026-12-09 04:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6117/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6112/image",
-        "team1Title": "Millonarios",
-        "team2Title": "Deportivo Cali",
-        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-        "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | Twenty20 International Women",
-        "matchTime": "2026-12-09 04:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/213120/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187808/image",
-        "team1Title": "West Indies Women",
-        "team2Title": "Pakistan Women",
-        "streamLink": "TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) WILLOW FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) HD QUALITY,,https://live.msnetworks.net/ptv-sports/master.m3u8,) HD QUALITY 2,,http://103.16.24.4:8083/4.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "OTHER | 2026 Global Lacrosse Games Men's",
-        "matchTime": "2026-12-09 04:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/189195/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5726/image",
-        "team1Title": "Canada",
-        "team2Title": "United States",
-        "streamLink": "TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Liga 1 Te Apuesto",
         "matchTime": "2026-12-09 05:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2305/image",
@@ -297,7 +187,7 @@
         "team1Title": "Osasco São Cristóvão Saúde",
         "team2Title": "Alianza Lima",
         "streamLink": "SPORTV2 BR+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd|drmScheme=clearkey&drmLicense=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -307,7 +197,7 @@
         "team1Title": "Alabama Crimson Tide",
         "team2Title": "Houston Cougars",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -317,7 +207,7 @@
         "team1Title": "St. John's Red Storm",
         "team2Title": "Wagner Seahawks",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BOXING | WWE NXT",
@@ -840,6 +730,36 @@
         "isHot": false
     },
     {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-09 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6884/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6871/image",
+        "team1Title": "Croatia",
+        "team2Title": "Netherlands",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/C666A.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-09 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6890/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6875/image",
+        "team1Title": "Serbia",
+        "team2Title": "Sweden",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/C666AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "VOLLEYBALL | Champions League",
+        "matchTime": "2026-12-09 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/24222/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/24221/image",
+        "team1Title": "Cucine Lube Civitanova",
+        "team2Title": "Itas Trentino",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Football League Trophy",
         "matchTime": "2026-12-09 01:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/22/image",
@@ -847,6 +767,86 @@
         "team1Title": "Bradford City",
         "team2Title": "Nottingham Forest U21",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/C666.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/C666.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-09 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/74/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5/image",
+        "team1Title": "Swansea City",
+        "team2Title": "Bolton Wanderers",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/GUUUUAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-09 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/25/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/15/image",
+        "team1Title": "Millwall",
+        "team2Title": "Sheffield United",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel8.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-09 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/8/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/61/image",
+        "team1Title": "West Bromwich Albion",
+        "team2Title": "Cardiff City",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/GUUUUAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-09 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/46/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/263/image",
+        "team1Title": "Blackburn Rovers",
+        "team2Title": "Norwich City",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/GUUUU.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUU.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-09 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3/image",
+        "team1Title": "Queens Park Rangers",
+        "team2Title": "Wolverhampton",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kdvhgyemr1/out/v1/548eaa93412d4d30ab94f01198522020/cenc.mpd|drmScheme=clearkey&drmLicense=ad85091a6e7780e0cce4b0aa234ad1ce:49bd0e3f1d7bd88742c22d856738ee2f,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-09 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/64/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/47/image",
+        "team1Title": "Wrexham",
+        "team2Title": "Charlton Athletic",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2rankxslmq/out/v1/1085efb6842242c6b8d788506e729f5a/cenc.mpd|drmScheme=clearkey&drmLicense=29034ef3e830aa15fc2ea4f745827fbf:45dc3a02e6f731aa672fa37605910b3b,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-09 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/9/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/24/image",
+        "team1Title": "Birmingham City",
+        "team2Title": "Watford",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/GUUUUAAAQQQA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUAAAQQQA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-09 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/37/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/36/image",
+        "team1Title": "West Ham United",
+        "team2Title": "Middlesbrough",
+        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pqtsspr457/out/v1/84d54201452a422293d471f2a44b6800/cenc.mpd|drmScheme=clearkey&drmLicense=cd87905829d7cfbb70be3bdb90f25545:97c45c0c29c6ddf6a47bdae9cf0c7e2b,) BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/GUUUUAAAQQQAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
