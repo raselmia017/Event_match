@@ -1,5 +1,35 @@
 [
     {
+        "eventTitle": "BASKETBALL | Eurocup",
+        "matchTime": "2026-12-08 22:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/25759/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3530/image",
+        "team1Title": "Šiauliai",
+        "team2Title": "Fraport Skyliners Frankfurt",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-08 22:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/38452/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6873/image",
+        "team1Title": "Switzerland",
+        "team2Title": "Romania",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/NCCCAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie B",
+        "matchTime": "2026-12-08 22:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2707/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5324/image",
+        "team1Title": "Ascoli",
+        "team2Title": "Juve Stabia",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NCCCAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCCAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | AFC Champions League Two",
         "matchTime": "2026-12-08 22:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/117204/image",
@@ -16,7 +46,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/23400/image",
         "team1Title": "Al-Gharafa",
         "team2Title": "Al-Nassr",
-        "streamLink": "HD QUICKLY,,https://hdl4.hzzdkj.cn/live/30205969.m3u8,) SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCCAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) HD QUICKLY,,https://hdl4.hzzdkj.cn/live/30205969.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCCAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -70,36 +100,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Serie B",
-        "matchTime": "2026-12-08 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2722/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2770/image",
-        "team1Title": "L.R. Vicenza",
-        "team2Title": "Mantova",
-        "streamLink": "FOX SOCCER+ HD,,https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd|drmScheme=clearkey&drmLicense=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/vddddqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA Youth League",
-        "matchTime": "2026-12-08 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/90122/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/90138/image",
-        "team1Title": "Aston Villa U19",
-        "team2Title": "Paris Saint-Germain U19",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?|Referer=https://xlz.domainkqt.cc/",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA Youth League",
-        "matchTime": "2026-12-08 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/120848/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/136294/image",
-        "team1Title": "Manchester United U19",
-        "team2Title": "RB Leipzig U19",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel14.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/vddddqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHER | Horse Racing",
         "matchTime": "2026-12-08 18:05:00",
         "team1Logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
@@ -148,36 +148,6 @@
         "team2Title": "Sri Lanka",
         "streamLink": "FANCODE1 FHD.,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
         "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Serie B",
-        "matchTime": "2026-12-08 22:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2707/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5324/image",
-        "team1Title": "Ascoli",
-        "team2Title": "Juve Stabia",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NCCCAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCCAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | Eurocup",
-        "matchTime": "2026-12-08 22:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/25759/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3530/image",
-        "team1Title": "Šiauliai",
-        "team2Title": "Fraport Skyliners Frankfurt",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HANDBALL | European Championship Women",
-        "matchTime": "2026-12-08 22:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/38452/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6873/image",
-        "team1Title": "Switzerland",
-        "team2Title": "Romania",
-        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/NCCCAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | Champions League",
@@ -237,7 +207,7 @@
         "team1Title": "Siwelele FC",
         "team2Title": "Durban City FC",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/MUUUAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | Champions League",
@@ -247,7 +217,7 @@
         "team1Title": "Peristeri BC",
         "team2Title": "UCAM Murcia",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UEFA Champions League",
@@ -997,6 +967,36 @@
         "team1Title": "Monday Night RAW",
         "team2Title": "Monday Night RAW",
         "streamLink": "HD QUALITY +,,https://chatgpt.hereisman.net/playlist/58315/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) WWE RAW+ FHD,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) HD QUALITY+ 2,,https://chatgpt.hereisman.net/playlist/58315/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) WWE RAW+ HD 2,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) HD STREAMING,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/VEEEEAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) WWE HD,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) WWE RAW ATL,,https://admin2.formaturamaxi.com.br/wwealt.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie B",
+        "matchTime": "2026-12-08 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2722/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2770/image",
+        "team1Title": "L.R. Vicenza",
+        "team2Title": "Mantova",
+        "streamLink": "FOX SOCCER+ HD,,https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd|drmScheme=clearkey&drmLicense=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/vddddqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Youth League",
+        "matchTime": "2026-12-08 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/90122/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/90138/image",
+        "team1Title": "Aston Villa U19",
+        "team2Title": "Paris Saint-Germain U19",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel22.m3u8?|Referer=https://xlz.domainkqt.cc/",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Youth League",
+        "matchTime": "2026-12-08 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/120848/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/136294/image",
+        "team1Title": "Manchester United U19",
+        "team2Title": "RB Leipzig U19",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel14.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/vddddqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
