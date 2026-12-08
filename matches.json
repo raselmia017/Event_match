@@ -1,5 +1,45 @@
 [
     {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-08 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/117204/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/71044/image",
+        "team1Title": "Al-Hussein Irbid",
+        "team2Title": "Al Seeb SC",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCC.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Elite",
+        "matchTime": "2026-12-08 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34312/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/23400/image",
+        "team1Title": "Al-Gharafa",
+        "team2Title": "Al-Nassr",
+        "streamLink": "HD QUICKLY,,https://hdl4.hzzdkj.cn/live/30205969.m3u8,) SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCCAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-08 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/61532/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/40655/image",
+        "team1Title": "Al-Shorta",
+        "team2Title": "East Bengal FC",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCCA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | Eurocup",
+        "matchTime": "2026-12-08 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/265894/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/176632/image",
+        "team1Title": "Bahçeşehir Koleji",
+        "team2Title": "Balkan Botevgrad",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | UEFA Youth League",
         "matchTime": "2026-12-08 21:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/43728/image",
@@ -110,53 +150,13 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-08 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/117204/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/71044/image",
-        "team1Title": "Al-Hussein Irbid",
-        "team2Title": "Al Seeb SC",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?|Referer=https://xlz.domainkqt.cc/",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Elite",
-        "matchTime": "2026-12-08 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34312/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/23400/image",
-        "team1Title": "Al-Gharafa",
-        "team2Title": "Al-Nassr",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel1.m3u8?|Referer=https://xlz.domainkqt.cc/",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-08 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/61532/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/40655/image",
-        "team1Title": "Al-Shorta",
-        "team2Title": "East Bengal FC",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | Eurocup",
-        "matchTime": "2026-12-08 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/265894/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/176632/image",
-        "team1Title": "Bahçeşehir Koleji",
-        "team2Title": "Balkan Botevgrad",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Serie B",
         "matchTime": "2026-12-08 22:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2707/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/5324/image",
         "team1Title": "Ascoli",
         "team2Title": "Juve Stabia",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NCCCAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/NCCCAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -170,6 +170,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-08 22:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/38452/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6873/image",
+        "team1Title": "Switzerland",
+        "team2Title": "Romania",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/NCCCAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
         "eventTitle": "BASKETBALL | Champions League",
         "matchTime": "2026-12-08 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/361678/image",
@@ -177,7 +187,7 @@
         "team1Title": "SK Slavia Praha",
         "team2Title": "Surne Bilbao Basket",
         "streamLink": "NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Liga F Moeve",
@@ -186,8 +196,8 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/38323/image",
         "team1Title": "Fútbol Club Barcelona",
         "team2Title": "RCD Espanyol de Barcelona",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NCCCAAAAQA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | Eurocup",
@@ -197,7 +207,27 @@
         "team1Title": "Klaipėdos Neptūnas",
         "team2Title": "BV Chemnitz 99",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
+    },
+    {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-08 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/38459/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6887/image",
+        "team1Title": "Slovakia",
+        "team2Title": "Germany",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/MUUUA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-08 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6883/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/38453/image",
+        "team1Title": "Austria",
+        "team2Title": "Czechia",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/MUUU.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | South African Premier Division",
@@ -206,7 +236,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/829159/image",
         "team1Title": "Siwelele FC",
         "team2Title": "Durban City FC",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/MUUUAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
@@ -226,7 +256,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/267828/image",
         "team1Title": "Villarreal",
         "team2Title": "Sabah FK",
-        "streamLink": "TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+        "streamLink": "TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/KKKKKA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
@@ -236,7 +266,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2959/image",
         "team1Title": "Viking FK",
         "team2Title": "Feyenoord",
-        "streamLink": "CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+        "streamLink": "CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/KKKKK.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
@@ -296,6 +326,36 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/174558/image",
         "team1Title": "Le Mans Sarthe Basket",
         "team2Title": "Bertram Derthona Tortona",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-09 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6886/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6889/image",
+        "team1Title": "North Macedonia",
+        "team2Title": "Norway",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-09 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6884/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6871/image",
+        "team1Title": "Croatia",
+        "team2Title": "Netherlands",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-09 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6890/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6875/image",
+        "team1Title": "Serbia",
+        "team2Title": "Sweden",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     },
