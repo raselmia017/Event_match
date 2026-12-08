@@ -1,5 +1,15 @@
 [
     {
+        "eventTitle": "SPORTS | A thrilling Matchday 6 contest awaits as Napoli meet Club Brugge. Catch the action LIVE on Sony LIV, only on Sony LIV.",
+        "matchTime": "6:25 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
+        "team2Title": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
+        "streamLink": "Fistly (Alpha),,https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ak8l2banqj/out/v1/00e2c94619fe4fbaab7c39b2f6cd414a/cenc.mpd|drmScheme=clearkey&drmLicense=5c04b33f7ed83fb3df51d7d05c732f72:faa426486f61b9081f09ef407d74a7e0,) Amazon (Alpha),,https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ak8l2banqj/out/v1/00e2c94619fe4fbaab7c39b2f6cd414a/cenc.mpd|drmScheme=clearkey&drmLicense=5c04b33f7ed83fb3df51d7d05c732f72:faa426486f61b9081f09ef407d74a7e0",
+        "isHot": true
+    },
+    {
         "eventTitle": "CRICKET | International League T20",
         "matchTime": "2026-12-08 20:30:48",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
@@ -390,22 +400,32 @@
         "isHot": false
     },
     {
-        "eventTitle": "SPORTS | A thrilling Matchday 6 contest awaits as Napoli meet Club Brugge. Catch the action LIVE on Sony LIV, only on Sony LIV.",
-        "matchTime": "Live at 6:25 PM BDT",
-        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "team1Title": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
-        "team2Title": "Napoli vs Club Brugge - MD 6 - 8 Dec 2026",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
         "eventTitle": "SPORTS | A thrilling Matchday 6 contest awaits as Bayern Munich meet Slavia Praha. Catch the action LIVE on Sony LIV, only on Sony LIV.",
         "matchTime": "Live at 8:25 PM BDT",
         "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
         "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
         "team1Title": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026",
         "team2Title": "Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | KBC Season 18 on Sony LIV! Join Amitabh Bachchan as India's biggest quiz show returns. Play along live, answer in real time, win prizes.",
+        "matchTime": "Live at 9 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Kaun Banega Crorepati",
+        "team2Title": "Kaun Banega Crorepati",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "SPORTS | Hosted by Madhuri Dixit, Kon Honar Crorepati tests knowledge, courage and strategy for a chance to win big.",
+        "matchTime": "Live at 9 PM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1590d06-b4d6-4f0c-8346-c1b895c2dfd0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1590d06-b4d6-4f0c-8346-c1b895c2dfd0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Kon Honaar Crorepati",
+        "team2Title": "Kon Honaar Crorepati",
         "streamLink": "",
         "isHot": false
     },
@@ -566,26 +586,6 @@
         "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.05a2d66d-5da9-4ad5-b616-f57d6e834e0c/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
         "team1Title": "Borussia Dortmund vs Inter Milan - 10 Dec 2026",
         "team2Title": "Borussia Dortmund vs Inter Milan - 10 Dec 2026",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "SPORTS | UEFA Champions League: Watch Stuttgart and Lille face off at Neckarstadion broadcasting live from Stuttgart.",
-        "matchTime": "Thu, Dec 10 1:25 AM BDT",
-        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.16cda98a-33ad-44c1-a924-ed06dcf9bc95/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.16cda98a-33ad-44c1-a924-ed06dcf9bc95/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png",
-        "team1Title": "Stuttgart vs. Lille",
-        "team2Title": "Stuttgart vs. Lille",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "SPORTS | Watch Arsenal and Real Madrid clash in the UEFA Champions League 2026-27 as two European giants chase glory on football's biggest stage.",
-        "matchTime": "Thu, Dec 10 1:25 AM BDT",
-        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d387e1e-4d0f-44f3-91e8-c009d8c05f24/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d387e1e-4d0f-44f3-91e8-c009d8c05f24/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "team1Title": "Arsenal FC vs Real Madrid - 10 Dec 2026",
-        "team2Title": "Arsenal FC vs Real Madrid - 10 Dec 2026",
         "streamLink": "",
         "isHot": false
     }
