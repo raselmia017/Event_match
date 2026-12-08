@@ -966,7 +966,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4192/image",
         "team1Title": "Gloucester Rugby",
         "team2Title": "Newcastle Red Bulls",
-        "streamLink": "TNT5,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -976,7 +976,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4193/image",
         "team1Title": "Harlequin FC",
         "team2Title": "Leicester Tigers",
-        "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+        "streamLink": "",
         "isHot": false
     },
     {
