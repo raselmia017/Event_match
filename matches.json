@@ -220,16 +220,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-08 07:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4430/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4392/image",
-        "team1Title": "Seattle Seahawks",
-        "team2Title": "Dallas Cowboys",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "BOXING | WWE NXT",
         "matchTime": "2026-12-09 06:00:00",
         "team1Logo": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
@@ -1906,6 +1896,16 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4324/image",
         "team1Title": "Pittsburgh Steelers",
         "team2Title": "Houston Texans",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-08 07:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4430/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4392/image",
+        "team1Title": "Seattle Seahawks",
+        "team2Title": "Dallas Cowboys",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
