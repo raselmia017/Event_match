@@ -110,66 +110,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/40648/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/47482/image",
-        "team1Title": "Al Nahda SC",
-        "team2Title": "Al Faisaly SC",
-        "streamLink": "STREAM TV+ HD,,http://193.47.62.55/hls/T666AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/T666AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/40660/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/56021/image",
-        "team1Title": "Al-Rayyan",
-        "team2Title": "Al-Taawoun",
-        "streamLink": "STREAM TV+ HD,,http://193.47.62.55/hls/T666AAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/T666AAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/371631/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/32525/image",
-        "team1Title": "Al Khaldiya",
-        "team2Title": "Al Kuwait SC",
-        "streamLink": "STREAM TV+ HD,,http://193.47.62.55/hls/T666AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/T666AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/264115/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34017/image",
-        "team1Title": "Al-Wahda FC",
-        "team2Title": "Nasaf Qarshi",
-        "streamLink": "STREAM TV+ HD,,http://193.47.62.55/hls/T666.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/T666.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Tanzania Ligi Kuu Bara",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "http://api.sofascore.com/api/v1/unique-tournament/2353/image/dark",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/376323/image",
-        "team1Title": "Azam",
-        "team2Title": "Mashujaa",
-        "streamLink": "Link 1,,http://193.47.62.44/hls/T666AAAAqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA Youth League",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/78135/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/198794/image",
-        "team1Title": "Benfica U19",
-        "team2Title": "GNK Dinamo Zagreb U19",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/T666AAAAqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
         "matchTime": "2026-12-09 22:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/212443/image",
@@ -867,6 +807,66 @@
         "team1Title": "PAOK U19",
         "team2Title": "TSG Hoffenheim U19",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/T666AAAAq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/40648/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/47482/image",
+        "team1Title": "Al Nahda SC",
+        "team2Title": "Al Faisaly SC",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.55/hls/T666AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/T666AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/40660/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/56021/image",
+        "team1Title": "Al-Rayyan",
+        "team2Title": "Al-Taawoun",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.55/hls/T666AAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/T666AAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/371631/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/32525/image",
+        "team1Title": "Al Khaldiya",
+        "team2Title": "Al Kuwait SC",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.55/hls/T666AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/T666AA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/264115/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34017/image",
+        "team1Title": "Al-Wahda FC",
+        "team2Title": "Nasaf Qarshi",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.55/hls/T666.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/T666.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Tanzania Ligi Kuu Bara",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "http://api.sofascore.com/api/v1/unique-tournament/2353/image/dark",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/376323/image",
+        "team1Title": "Azam",
+        "team2Title": "Mashujaa",
+        "streamLink": "Link 1,,http://193.47.62.44/hls/T666AAAAqqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Youth League",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/78135/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/198794/image",
+        "team1Title": "Benfica U19",
+        "team2Title": "GNK Dinamo Zagreb U19",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/T666AAAAqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
