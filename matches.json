@@ -20,146 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | UEFA Champions League",
-        "matchTime": "2026-12-10 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/42/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2829/image",
-        "team1Title": "Arsenal",
-        "team2Title": "Real Madrid",
-        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n3cbcf8iey/out/v1/637591506c354904a9b6143a0bc5f143/cenc.mpd|drmScheme=clearkey&drmLicense=d5f59fe7d4e53de48e005dce40b5b231:9735e609490c81fb8dd309f6f1387b29,) DAZN - AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u04aantmue/out/v1/4f5764fbdc004314b7f69229c45a30e5/cenc.mpd|drmScheme=clearkey&drmLicense=e2fdb6c4949c2c229f25c78686cd9175:48bd277cb068e04d9d5786928932aabb,) SONYLIV - AQ,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd|drmScheme=clearkey&drmLicense=2845dee7930217818725f619b062e097:2683acd746a2e36108f0512f99e10073,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) DAZN - AQ 2,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2xoc1psrlx/out/v1/60dff04957f24a85a6f9c9191300204a/cenc.mpd|drmScheme=clearkey&drmLicense=38b7fe03363e663d4f73685a1372df36:39b7adac98f7036e080361feb3828826,) PARAMOUNT+ HD,,https://chatgpt.hereisman.net/playlist/62201/load-playlist-multi?.m3u8|Referer=https://gooz.aapmains.net,) SONYLIV,,https://live-pull.aisports.mobi/moviebox/football001/playlist.m3u8?sign=ab61688b8a99014b70e811ceedd641ba&t=1796824181|Referer=https://sportslivenow.top/,) HD,,https://hdl4.hzzdkj.cn/live/64551271.m3u8|Referer=http://www.fawanews.sc/,) TNT SPORTS HD,,https://chatgpt.hereisman.net/playlist/62200/load-playlist-multi?|Referer=https://gooz.aapmains.net,) BeIN Arabic HD,,https://cp11.adabmedia.com/hls2/bein1.m3u8,) BeIN Arabic,,https://y.kkkooora1.com/cdn/live3/master.m3u8,) SD STREAM,,http://193.47.62.50/hls/SZSZSZAA.m3u8|Referer=http://www.fawanews.sc/",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA Champions League",
-        "matchTime": "2026-12-10 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/44/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3002/image",
-        "team1Title": "Liverpool FC",
-        "team2Title": "FC Porto",
-        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ycpmhwq0g5/out/v1/1650d7fb9ceb4e53ad807820ffc422ba/cenc.mpd|drmScheme=clearkey&drmLicense=ca35c868099b59475c94acf7b841552c:d558c7cb75bd34d8e2aff8c4ca815fd9,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) SONYLIV - AQ,,https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd|drmScheme=clearkey&drmLicense=1de5e5852be6f4d1b6ee99fb1c45d424:25ff5c234e054f38de004913a4795c06,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a41ulnf0yb/out/v1/1eaded952d2a4bfebe135a2e30202c26/cenc.mpd|drmScheme=clearkey&drmLicense=881118c7a8020e00416e3473fa1f4eab:2181ef5890773f578a42f09edbde7419,) DAZN - AQ 2,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c8qexdbvby/out/v1/259f6f74390645ba8c395fc7eea303bd/cenc.mpd|drmScheme=clearkey&drmLicense=9247542da5df4dd8215ad793d7c07388:512d60c902580d25086b92370c2c249e,) TWO SPORTS - AQ,,https://d3r8pf1u64jsoc.cloudfront.net/out/v1/376321a2e3cc434baf3805af05a9aaac/index.mpd|drmScheme=clearkey&drmLicense=6c4ef154df2f1c07704f4ffae4005be6:294e0a27e76c43aeb16c2b71fc201cfb,) SONYLIV,,https://live-pull.aisports.mobi/moviebox/device02/playlist.m3u8?sign=d1331a0eeb5acb533ce46d7cdd890388&t=1796824160|Referer=https://sportslivenow.top/,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8,) HD STREAM,,https://hdl4.hzzdkj.cn/live/24481200.m3u8|Referer=http://www.fawanews.sc/",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga 2",
-        "matchTime": "2026-12-10 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/324871/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2826/image",
-        "team1Title": "FC Andorra",
-        "team2Title": "Mallorca",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga 2",
-        "matchTime": "2026-12-10 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/33779/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2822/image",
-        "team1Title": "Granada",
-        "team2Title": "CD Tenerife",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga 2",
-        "matchTime": "2026-12-10 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/5067/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2839/image",
-        "team1Title": "CD Castellón",
-        "team2Title": "Eibar",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA Champions League",
-        "matchTime": "2026-12-10 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2673/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2697/image",
-        "team1Title": "Borussia Dortmund",
-        "team2Title": "Inter",
-        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ypdn2nfa/out/v1/0eb3478adebd44799a63bfbcd308579a/cenc.mpd|drmScheme=clearkey&drmLicense=2e758024cdf4dfe3602dd1a2ab553846:f6ef0e8d2dfcec6b00e7cc27397bc4d0,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y38rguiswu/out/v1/c2abaec2f8584a539f9aea71ddc6c333/cenc.mpd|drmScheme=clearkey&drmLicense=02cd79ade42f40f626e5fd218e9cd3da:c32452fd81ee908b706fd70d60eb57c3,) CBS SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) PARAMOUNT+ HD,,https://chatgpt.hereisman.net/playlist/62207/load-playlist-multi?|Referer=https://gooz.aapmains.net,) SonyLiv,,https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/Footlive0912/ENG/master.m3u8|Referer=https://www.sonyliv.com/",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA Champions League",
-        "matchTime": "2026-12-10 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2058/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3052/image",
-        "team1Title": "LASK",
-        "team2Title": "Fenerbahçe",
-        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nvcqp7qhy9/out/v1/709f7f03757d4aafb30a771e4ae5884e/cenc.mpd|drmScheme=clearkey&drmLicense=78f4521b9e22afb3c7523391937097e2:8ad1676e75bc9c1cbabae3595432131c,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/da2zctrxqh/out/v1/a61913634c80436e84952fa78ad4ee68/cenc.mpd|drmScheme=clearkey&drmLicense=35272eb752d570f37fb2787d2e738fae:f9438ecb469228829b676c0c385eb8b6,) LOW SERVER,,http://193.47.62.41/hls/kikikia.m3u8|Referer=http://www.fawanews.sc/,) SonyLiv,,https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/Footlive0912/ENG/master.m3u8|Referer=https://www.sonyliv.com/",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA Champions League",
-        "matchTime": "2026-12-10 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2952/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2836/image",
-        "team1Title": "PSV Eindhoven",
-        "team2Title": "Atlético Madrid",
-        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c6j080zsmf/out/v1/628ec6d3a0a045d28ffc410e0f36a970/cenc.mpd|drmScheme=clearkey&drmLicense=2a953955ec6fc684b6839d52d128b4d9:d516d4c20ddc2272d852192342bcac05,) SONYLIV - AQ,,https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd|drmScheme=clearkey&drmLicense=905acb0184b8a648f19cab59bfee26f7:5e48fe14a08f71b2da9e262097be3d32,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zn4i1ucvz6/out/v1/9c1bfec911754ffe9317e3014b9c2f29/cenc.mpd|drmScheme=clearkey&drmLicense=0fb5041076544a77ad0f1d701a7ab5d7:3ef3289db3fdd6871ee36a6f2d09b33b,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8,) SD STREAM,,https://hdl4.hzzdkj.cn/live/61669063.m3u8|Referer=http://www.fawanews.sc/",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA Champions League",
-        "matchTime": "2026-12-10 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2677/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1643/image",
-        "team1Title": "VfB Stuttgart",
-        "team2Title": "LOSC Lille",
-        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0dvy5mep4p/out/v1/dba0c440efb7440ca6ba4c424c8b7d31/cenc.mpd|drmScheme=clearkey&drmLicense=72bb30d6708621c08094152d6b5b5aad:c2a93e22aece1d05ecc8ea5a7eed1f56,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yq36xyfnif/out/v1/17b8211ba88b42e5811af71d511e0bfb/cenc.mpd|drmScheme=clearkey&drmLicense=b542c512f57d41fb47a245f706384d90:bc6b359281102aab767de9118618d25a,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8,) SONYLIV ENG - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA Champions League",
-        "matchTime": "2026-12-10 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1648/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/656/image",
-        "team1Title": "RC Lens",
-        "team2Title": "Bodø/Glimt",
-        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bmsmwsj23m/out/v1/bd58e789ae804a4b9fa6a439d1056ee9/cenc.mpd|drmScheme=clearkey&drmLicense=8027a97831f3dde84bd3de9c7c926aea:e5403f33e883d340f9fa78a866e416dc,) SONYLIV - AQ,,https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd|drmScheme=clearkey&drmLicense=4a9a512d01e43a600b987f7dc589ee65:56948107ffeb2f5e83911fab300a1309,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zsldplyvpi/out/v1/db87f093b8834fad98b78a7ff7ec4754/cenc.mpd|drmScheme=clearkey&drmLicense=a506f4686b886e8ed5521f38fd227123:8ae24e1c5a5b8cbb8c937f4d3052c6d0",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-10 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/45/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6/image",
-        "team1Title": "Southampton",
-        "team2Title": "Burnley",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-10 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/27/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/58/image",
-        "team1Title": "Derby County",
-        "team2Title": "Bristol City",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-10 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/21/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2/image",
-        "team1Title": "Preston North End",
-        "team2Title": "Portsmouth",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-10 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/92/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/29/image",
-        "team1Title": "Lincoln City",
-        "team2Title": "Stoke City",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "HANDBALL | EHF Champions League",
         "matchTime": "2026-12-10 01:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3974/image",
@@ -197,7 +57,7 @@
         "team1Title": "Rutgers Scarlet Knights",
         "team2Title": "Michigan Wolverines",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BOXING | AEW COLLISION",
@@ -867,6 +727,146 @@
         "team1Title": "Weber State Wildcats",
         "team2Title": "Washington St Cougars",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-10 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/27/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/58/image",
+        "team1Title": "Derby County",
+        "team2Title": "Bristol City",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-10 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/21/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2/image",
+        "team1Title": "Preston North End",
+        "team2Title": "Portsmouth",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-10 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/92/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/29/image",
+        "team1Title": "Lincoln City",
+        "team2Title": "Stoke City",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Champions League",
+        "matchTime": "2026-12-10 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/42/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2829/image",
+        "team1Title": "Arsenal",
+        "team2Title": "Real Madrid",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n3cbcf8iey/out/v1/637591506c354904a9b6143a0bc5f143/cenc.mpd|drmScheme=clearkey&drmLicense=d5f59fe7d4e53de48e005dce40b5b231:9735e609490c81fb8dd309f6f1387b29,) DAZN - AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u04aantmue/out/v1/4f5764fbdc004314b7f69229c45a30e5/cenc.mpd|drmScheme=clearkey&drmLicense=e2fdb6c4949c2c229f25c78686cd9175:48bd277cb068e04d9d5786928932aabb,) SONYLIV - AQ,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd|drmScheme=clearkey&drmLicense=2845dee7930217818725f619b062e097:2683acd746a2e36108f0512f99e10073,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) DAZN - AQ 2,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2xoc1psrlx/out/v1/60dff04957f24a85a6f9c9191300204a/cenc.mpd|drmScheme=clearkey&drmLicense=38b7fe03363e663d4f73685a1372df36:39b7adac98f7036e080361feb3828826,) PARAMOUNT+ HD,,https://chatgpt.hereisman.net/playlist/62201/load-playlist-multi?.m3u8|Referer=https://gooz.aapmains.net,) SONYLIV,,https://live-pull.aisports.mobi/moviebox/football001/playlist.m3u8?sign=ab61688b8a99014b70e811ceedd641ba&t=1796824181|Referer=https://sportslivenow.top/,) HD,,https://hdl4.hzzdkj.cn/live/64551271.m3u8|Referer=http://www.fawanews.sc/,) TNT SPORTS HD,,https://chatgpt.hereisman.net/playlist/62200/load-playlist-multi?|Referer=https://gooz.aapmains.net,) BeIN Arabic HD,,https://cp11.adabmedia.com/hls2/bein1.m3u8,) BeIN Arabic,,https://y.kkkooora1.com/cdn/live3/master.m3u8,) SD STREAM,,http://193.47.62.50/hls/SZSZSZAA.m3u8|Referer=http://www.fawanews.sc/",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Champions League",
+        "matchTime": "2026-12-10 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/44/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3002/image",
+        "team1Title": "Liverpool FC",
+        "team2Title": "FC Porto",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ycpmhwq0g5/out/v1/1650d7fb9ceb4e53ad807820ffc422ba/cenc.mpd|drmScheme=clearkey&drmLicense=ca35c868099b59475c94acf7b841552c:d558c7cb75bd34d8e2aff8c4ca815fd9,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) SONYLIV - AQ,,https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd|drmScheme=clearkey&drmLicense=1de5e5852be6f4d1b6ee99fb1c45d424:25ff5c234e054f38de004913a4795c06,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a41ulnf0yb/out/v1/1eaded952d2a4bfebe135a2e30202c26/cenc.mpd|drmScheme=clearkey&drmLicense=881118c7a8020e00416e3473fa1f4eab:2181ef5890773f578a42f09edbde7419,) DAZN - AQ 2,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c8qexdbvby/out/v1/259f6f74390645ba8c395fc7eea303bd/cenc.mpd|drmScheme=clearkey&drmLicense=9247542da5df4dd8215ad793d7c07388:512d60c902580d25086b92370c2c249e,) TWO SPORTS - AQ,,https://d3r8pf1u64jsoc.cloudfront.net/out/v1/376321a2e3cc434baf3805af05a9aaac/index.mpd|drmScheme=clearkey&drmLicense=6c4ef154df2f1c07704f4ffae4005be6:294e0a27e76c43aeb16c2b71fc201cfb,) SONYLIV,,https://live-pull.aisports.mobi/moviebox/device02/playlist.m3u8?sign=d1331a0eeb5acb533ce46d7cdd890388&t=1796824160|Referer=https://sportslivenow.top/,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8,) HD STREAM,,https://hdl4.hzzdkj.cn/live/24481200.m3u8|Referer=http://www.fawanews.sc/",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-12-10 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/324871/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2826/image",
+        "team1Title": "FC Andorra",
+        "team2Title": "Mallorca",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-12-10 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/33779/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2822/image",
+        "team1Title": "Granada",
+        "team2Title": "CD Tenerife",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-12-10 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5067/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2839/image",
+        "team1Title": "CD Castellón",
+        "team2Title": "Eibar",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Champions League",
+        "matchTime": "2026-12-10 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2673/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2697/image",
+        "team1Title": "Borussia Dortmund",
+        "team2Title": "Inter",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ypdn2nfa/out/v1/0eb3478adebd44799a63bfbcd308579a/cenc.mpd|drmScheme=clearkey&drmLicense=2e758024cdf4dfe3602dd1a2ab553846:f6ef0e8d2dfcec6b00e7cc27397bc4d0,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y38rguiswu/out/v1/c2abaec2f8584a539f9aea71ddc6c333/cenc.mpd|drmScheme=clearkey&drmLicense=02cd79ade42f40f626e5fd218e9cd3da:c32452fd81ee908b706fd70d60eb57c3,) CBS SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) PARAMOUNT+ HD,,https://chatgpt.hereisman.net/playlist/62207/load-playlist-multi?|Referer=https://gooz.aapmains.net,) SonyLiv,,https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/Footlive0912/ENG/master.m3u8|Referer=https://www.sonyliv.com/",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Champions League",
+        "matchTime": "2026-12-10 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2058/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3052/image",
+        "team1Title": "LASK",
+        "team2Title": "Fenerbahçe",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nvcqp7qhy9/out/v1/709f7f03757d4aafb30a771e4ae5884e/cenc.mpd|drmScheme=clearkey&drmLicense=78f4521b9e22afb3c7523391937097e2:8ad1676e75bc9c1cbabae3595432131c,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/da2zctrxqh/out/v1/a61913634c80436e84952fa78ad4ee68/cenc.mpd|drmScheme=clearkey&drmLicense=35272eb752d570f37fb2787d2e738fae:f9438ecb469228829b676c0c385eb8b6,) LOW SERVER,,http://193.47.62.41/hls/kikikia.m3u8|Referer=http://www.fawanews.sc/,) SonyLiv,,https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/Footlive0912/ENG/master.m3u8|Referer=https://www.sonyliv.com/",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Champions League",
+        "matchTime": "2026-12-10 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2952/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2836/image",
+        "team1Title": "PSV Eindhoven",
+        "team2Title": "Atlético Madrid",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c6j080zsmf/out/v1/628ec6d3a0a045d28ffc410e0f36a970/cenc.mpd|drmScheme=clearkey&drmLicense=2a953955ec6fc684b6839d52d128b4d9:d516d4c20ddc2272d852192342bcac05,) SONYLIV - AQ,,https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd|drmScheme=clearkey&drmLicense=905acb0184b8a648f19cab59bfee26f7:5e48fe14a08f71b2da9e262097be3d32,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zn4i1ucvz6/out/v1/9c1bfec911754ffe9317e3014b9c2f29/cenc.mpd|drmScheme=clearkey&drmLicense=0fb5041076544a77ad0f1d701a7ab5d7:3ef3289db3fdd6871ee36a6f2d09b33b,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8,) SD STREAM,,https://hdl4.hzzdkj.cn/live/61669063.m3u8|Referer=http://www.fawanews.sc/",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Champions League",
+        "matchTime": "2026-12-10 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2677/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1643/image",
+        "team1Title": "VfB Stuttgart",
+        "team2Title": "LOSC Lille",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0dvy5mep4p/out/v1/dba0c440efb7440ca6ba4c424c8b7d31/cenc.mpd|drmScheme=clearkey&drmLicense=72bb30d6708621c08094152d6b5b5aad:c2a93e22aece1d05ecc8ea5a7eed1f56,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yq36xyfnif/out/v1/17b8211ba88b42e5811af71d511e0bfb/cenc.mpd|drmScheme=clearkey&drmLicense=b542c512f57d41fb47a245f706384d90:bc6b359281102aab767de9118618d25a,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8,) SONYLIV ENG - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Champions League",
+        "matchTime": "2026-12-10 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1648/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/656/image",
+        "team1Title": "RC Lens",
+        "team2Title": "Bodø/Glimt",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bmsmwsj23m/out/v1/bd58e789ae804a4b9fa6a439d1056ee9/cenc.mpd|drmScheme=clearkey&drmLicense=8027a97831f3dde84bd3de9c7c926aea:e5403f33e883d340f9fa78a866e416dc,) SONYLIV - AQ,,https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd|drmScheme=clearkey&drmLicense=4a9a512d01e43a600b987f7dc589ee65:56948107ffeb2f5e83911fab300a1309,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zsldplyvpi/out/v1/db87f093b8834fad98b78a7ff7ec4754/cenc.mpd|drmScheme=clearkey&drmLicense=a506f4686b886e8ed5521f38fd227123:8ae24e1c5a5b8cbb8c937f4d3052c6d0",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-10 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/45/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6/image",
+        "team1Title": "Southampton",
+        "team2Title": "Burnley",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": false
     }
 ]
