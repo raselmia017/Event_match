@@ -1,5 +1,55 @@
 [
     {
+        "eventTitle": "FOOTBALL | Liga F Moeve",
+        "matchTime": "2026-12-09 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/262253/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/77897/image",
+        "team1Title": "Real Club Deportivo de A Coruña",
+        "team2Title": "Real Sociedad",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | FIFA Intercontinental Cup",
+        "matchTime": "2026-12-09 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1963/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1931/image",
+        "team1Title": "Palmeiras",
+        "team2Title": "CD Toluca",
+        "streamLink": "TUDN MEXICO FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|drmScheme=clearkey&drmLicense=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411,) BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) beIN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) CANAL5 MX+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | Champions League",
+        "matchTime": "2026-12-09 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/45022/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5858/image",
+        "team1Title": "Trabzonspor",
+        "team2Title": "Rytas Vilnius",
+        "streamLink": "NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | Champions League",
+        "matchTime": "2026-12-09 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/45022/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5858/image",
+        "team1Title": "Trabzonspor",
+        "team2Title": "Rytas Vilnius",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-09 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/216392/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/249084/image",
+        "team1Title": "Baylor Bears",
+        "team2Title": "Texas Southern Tigers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62194/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | AFC Champions League Two",
         "matchTime": "2026-12-09 22:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/40648/image",
@@ -76,7 +126,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/271197/image",
         "team1Title": "Ball State Cardinals",
         "team2Title": "IUPUI Jaguars",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62195/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -86,7 +136,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/271021/image",
         "team1Title": "Saint Joseph's Hawks",
         "team2Title": "Columbia Lions",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62192/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -140,46 +190,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Liga F Moeve",
-        "matchTime": "2026-12-09 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/262253/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/77897/image",
-        "team1Title": "Real Club Deportivo de A Coruña",
-        "team2Title": "Real Sociedad",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | FIFA Intercontinental Cup",
-        "matchTime": "2026-12-09 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1963/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1931/image",
-        "team1Title": "Palmeiras",
-        "team2Title": "CD Toluca",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | Champions League",
-        "matchTime": "2026-12-09 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/45022/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5858/image",
-        "team1Title": "Trabzonspor",
-        "team2Title": "Rytas Vilnius",
-        "streamLink": "NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | Champions League",
-        "matchTime": "2026-12-09 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/45022/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5858/image",
-        "team1Title": "Trabzonspor",
-        "team2Title": "Rytas Vilnius",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | Champions League",
         "matchTime": "2026-12-09 23:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/75269/image",
@@ -196,8 +206,8 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3313/image",
         "team1Title": "ŠK Slovan Bratislava",
         "team2Title": "Shakhtar Donetsk",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "streamLink": "",
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UEFA Champions League",
@@ -206,8 +216,8 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2704/image",
         "team1Title": "Real Betis",
         "team2Title": "Como",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "streamLink": "TNT3UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+        "isHot": true
     },
     {
         "eventTitle": "HANDBALL | EHF Champions League",
@@ -217,7 +227,7 @@
         "team1Title": "MT Melsungen",
         "team2Title": "Aalborg Håndbold",
         "streamLink": "Caze TV FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iayg0kyrof/out/v1/91dc04907f56415b897faccfa9d252da/cenc.mpd|drmScheme=clearkey&drmLicense=1223d5105392cabf1bb9c2c1fdf6539a:340b409f4b8f78a343e0363a7938df38",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Serie B",
@@ -227,7 +237,7 @@
         "team1Title": "Hellas Verona",
         "team2Title": "US Avellino 1912",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Liga F Moeve",
@@ -237,7 +247,7 @@
         "team1Title": "SD Eibar",
         "team2Title": "Logroño United",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | LaLiga",
