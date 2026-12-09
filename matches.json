@@ -57,7 +57,7 @@
         "team1Title": "Odisha FC",
         "team2Title": "FC Goa",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "CRICKET | International League T20",
@@ -67,16 +67,6 @@
         "team1Title": "ILT20",
         "team2Title": "ILT20",
         "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxasvwzdif/out/v1/92e7d42863164e149eaf6cab902af505/cenc.mpd|drmScheme=clearkey&drmLicense=10949eb3849a702b971fc7b2052eb376:07a687cf09cb6085ffc117c603d69c93,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yxasvwzdif/out/v1/92e7d42863164e149eaf6cab902af505/cenc.mpd|drmScheme=clearkey&drmLicense=10949eb3849a702b971fc7b2052eb376:07a687cf09cb6085ffc117c603d69c93,) TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8,) FANCODE1 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-        "isHot": false
-    },
-    {
-        "eventTitle": "CRICKET | International Women Game",
-        "matchTime": "2026-12-11 04:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/213120/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187808/image",
-        "team1Title": "West Indies Women",
-        "team2Title": "Pakistan Women",
-        "streamLink": "TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) WILLOW FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) HD QUALITY,,https://live.msnetworks.net/ptv-sports/master.m3u8,) HD QUALITY 2,,http://103.16.24.4:8083/4.m3u8",
         "isHot": false
     },
     {
@@ -117,6 +107,16 @@
         "team1Title": "Washington Huskies",
         "team2Title": "Southern Utah Thunderbirds",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | International Women Game",
+        "matchTime": "2026-12-11 04:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/213120/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187808/image",
+        "team1Title": "West Indies Women",
+        "team2Title": "Pakistan Women",
+        "streamLink": "TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) WILLOW FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) HD QUALITY,,https://live.msnetworks.net/ptv-sports/master.m3u8,) HD QUALITY 2,,http://103.16.24.4:8083/4.m3u8",
         "isHot": false
     }
 ]
