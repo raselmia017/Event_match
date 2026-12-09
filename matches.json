@@ -1,5 +1,15 @@
 [
     {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-10 05:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86666/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34615/image",
+        "team1Title": "Rutgers Scarlet Knights",
+        "team2Title": "Michigan Wolverines",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Liga de Ascenso",
         "matchTime": "2026-12-10 05:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/5601/image",
@@ -36,16 +46,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/86602/image",
         "team1Title": "Sam Houston State Bearkats",
         "team2Title": "Denver Pioneers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-10 05:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86666/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34615/image",
-        "team1Title": "Rutgers Scarlet Knights",
-        "team2Title": "Michigan Wolverines",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
@@ -237,7 +237,7 @@
         "team1Title": "Dallas Stars",
         "team2Title": "Toronto Maple Leafs",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Women's Division I",
