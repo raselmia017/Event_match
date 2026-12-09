@@ -1,5 +1,85 @@
 [
     {
+        "eventTitle": "FOOTBALL | LaLiga",
+        "matchTime": "2026-12-10 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2818/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2825/image",
+        "team1Title": "Rayo Vallecano",
+        "team2Title": "Athletic Club",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie B",
+        "matchTime": "2026-12-10 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2731/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2742/image",
+        "team1Title": "Arezzo",
+        "team2Title": "Cesena",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie B",
+        "matchTime": "2026-12-10 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2715/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2761/image",
+        "team1Title": "Palermo",
+        "team2Title": "Cremonese",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie B",
+        "matchTime": "2026-12-10 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2796/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/43680/image",
+        "team1Title": "Catanzaro",
+        "team2Title": "Virtus Entella",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie B",
+        "matchTime": "2026-12-10 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2705/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2760/image",
+        "team1Title": "Empoli",
+        "team2Title": "Südtirol",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga F Moeve",
+        "matchTime": "2026-12-10 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/77903/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/114819/image",
+        "team1Title": "Sevilla FC",
+        "team2Title": "Granada Club de Fútbol",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | Champions League",
+        "matchTime": "2026-12-10 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3576/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7779/image",
+        "team1Title": "Openjobmetis Varese",
+        "team2Title": "Bamberg Baskets",
+        "streamLink": "NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-10 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86658/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86860/image",
+        "team1Title": "Weber State Wildcats",
+        "team2Title": "Washington St Cougars",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Serie B",
         "matchTime": "2026-12-10 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2701/image",
@@ -110,36 +190,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/212443/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/236863/image",
-        "team1Title": "Sacred Heart Pioneers",
-        "team2Title": "UMass Lowell River Hawks",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62193/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/271222/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/271197/image",
-        "team1Title": "Ball State Cardinals",
-        "team2Title": "IUPUI Jaguars",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62195/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/271256/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/271021/image",
-        "team1Title": "Saint Joseph's Hawks",
-        "team2Title": "Columbia Lions",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62192/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | International League T20",
         "matchTime": "2026-12-09 20:30:00",
         "team1Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
@@ -160,86 +210,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | LaLiga",
-        "matchTime": "2026-12-10 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2818/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2825/image",
-        "team1Title": "Rayo Vallecano",
-        "team2Title": "Athletic Club",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Serie B",
-        "matchTime": "2026-12-10 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2731/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2742/image",
-        "team1Title": "Arezzo",
-        "team2Title": "Cesena",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Serie B",
-        "matchTime": "2026-12-10 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2715/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2761/image",
-        "team1Title": "Palermo",
-        "team2Title": "Cremonese",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Serie B",
-        "matchTime": "2026-12-10 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2796/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/43680/image",
-        "team1Title": "Catanzaro",
-        "team2Title": "Virtus Entella",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Serie B",
-        "matchTime": "2026-12-10 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2705/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2760/image",
-        "team1Title": "Empoli",
-        "team2Title": "Südtirol",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Liga F Moeve",
-        "matchTime": "2026-12-10 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/77903/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/114819/image",
-        "team1Title": "Sevilla FC",
-        "team2Title": "Granada Club de Fútbol",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | Champions League",
-        "matchTime": "2026-12-10 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3576/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7779/image",
-        "team1Title": "Openjobmetis Varese",
-        "team2Title": "Bamberg Baskets",
-        "streamLink": "NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-10 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86658/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/86860/image",
-        "team1Title": "Weber State Wildcats",
-        "team2Title": "Washington St Cougars",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Championship",
         "matchTime": "2026-12-10 01:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/27/image",
@@ -247,7 +217,7 @@
         "team1Title": "Derby County",
         "team2Title": "Bristol City",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Championship",
@@ -257,7 +227,7 @@
         "team1Title": "Preston North End",
         "team2Title": "Portsmouth",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Championship",
@@ -267,7 +237,7 @@
         "team1Title": "Lincoln City",
         "team2Title": "Stoke City",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HANDBALL | EHF Champions League",
@@ -277,7 +247,7 @@
         "team1Title": "FC Barcelona HB",
         "team2Title": "SC Magdeburg",
         "streamLink": "Caze TV FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iayg0kyrof/out/v1/91dc04907f56415b897faccfa9d252da/cenc.mpd|drmScheme=clearkey&drmLicense=1223d5105392cabf1bb9c2c1fdf6539a:340b409f4b8f78a343e0363a7938df38",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | LaLiga 2",
@@ -287,7 +257,7 @@
         "team1Title": "FC Andorra",
         "team2Title": "Mallorca",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | LaLiga 2",
@@ -297,7 +267,7 @@
         "team1Title": "Granada",
         "team2Title": "CD Tenerife",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | LaLiga 2",
@@ -307,7 +277,7 @@
         "team1Title": "CD Castellón",
         "team2Title": "Eibar",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UEFA Champions League",
@@ -317,7 +287,7 @@
         "team1Title": "Borussia Dortmund",
         "team2Title": "Inter",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UEFA Champions League",
@@ -327,7 +297,7 @@
         "team1Title": "LASK",
         "team2Title": "Fenerbahçe",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UEFA Champions League",
@@ -337,7 +307,7 @@
         "team1Title": "Arsenal",
         "team2Title": "Real Madrid",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UEFA Champions League",
@@ -347,7 +317,7 @@
         "team1Title": "PSV Eindhoven",
         "team2Title": "Atlético Madrid",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UEFA Champions League",
@@ -357,7 +327,7 @@
         "team1Title": "Liverpool FC",
         "team2Title": "FC Porto",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UEFA Champions League",
@@ -367,7 +337,7 @@
         "team1Title": "VfB Stuttgart",
         "team2Title": "LOSC Lille",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UEFA Champions League",
@@ -377,7 +347,7 @@
         "team1Title": "RC Lens",
         "team2Title": "Bodø/Glimt",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Championship",
@@ -387,7 +357,7 @@
         "team1Title": "Southampton",
         "team2Title": "Burnley",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -867,6 +837,36 @@
         "team1Title": "Benfica U19",
         "team2Title": "GNK Dinamo Zagreb U19",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/T666AAAAqq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/212443/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/236863/image",
+        "team1Title": "Sacred Heart Pioneers",
+        "team2Title": "UMass Lowell River Hawks",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62193/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271222/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271197/image",
+        "team1Title": "Ball State Cardinals",
+        "team2Title": "IUPUI Jaguars",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62195/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271256/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271021/image",
+        "team1Title": "Saint Joseph's Hawks",
+        "team2Title": "Columbia Lions",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62192/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
