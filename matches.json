@@ -1,72 +1,12 @@
 [
     {
-        "eventTitle": "FOOTBALL | UEFA Youth League",
-        "matchTime": "2026-12-09 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/90120/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/120854/image",
-        "team1Title": "Arsenal U19",
-        "team2Title": "Real Madrid U19",
-        "streamLink": "STREAM TV+ HD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/KTTTAAq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | ASEAN Club Championship",
-        "matchTime": "2026-12-09 18:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/85743/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/512469/image",
-        "team1Title": "Ratchaburi",
-        "team2Title": "Manila Digger FC",
-        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/HYHYHYAAAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/HYHYHYAAAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Indian Super League",
-        "matchTime": "2026-12-09 17:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/174592/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/174594/image",
-        "team1Title": "Odisha FC",
-        "team2Title": "FC Goa",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/HYHYHYAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/HYHYHYAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | ASEAN Club Championship",
-        "matchTime": "2026-12-09 17:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3043/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/33120/image",
-        "team1Title": "Tampines Rovers",
-        "team2Title": "Công An Hồ Chí Minh City",
-        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/HYHYHYAAAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/HYHYHYAAAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | ASEAN Club Championship",
-        "matchTime": "2026-12-09 17:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/338334/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/189945/image",
-        "team1Title": "Kuching City",
-        "team2Title": "Borneo FC Samarinda",
-        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/HYHYHYAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/HYHYHYAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | Test International, Women",
-        "matchTime": "2026-12-09 14:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/213118/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/213119/image",
-        "team1Title": "South Africa Women",
-        "team2Title": "India Women",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s5dn9w3vqh/out/v1/df7e48e8633c40c5af68f8aa9ca43214/cenc.mpd|drmScheme=clearkey&drmLicense=85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/s5dn9w3vqh/out/v1/df7e48e8633c40c5af68f8aa9ca43214/cenc.mpd|drmScheme=clearkey&drmLicense=85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-        "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | One Day International U19",
-        "matchTime": "2026-12-09 10:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/213104/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/213107/image",
-        "team1Title": "Pakistan Under-19",
-        "team2Title": "England Under-19",
-        "streamLink": "SERVER TV+ HD,,https://live.msnetworks.net/ptv-sports/master.m3u8,) HD,,http://103.16.24.4:8083/4.m3u8",
+        "matchTime": "2026-12-09 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/370834/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/118670/image",
+        "team1Title": "Mohun Bagan Super Giant",
+        "team2Title": "Bengaluru FC",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": true
     },
     {
@@ -90,13 +30,43 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Indian Super League",
-        "matchTime": "2026-12-09 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/370834/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/118670/image",
-        "team1Title": "Mohun Bagan Super Giant",
-        "team2Title": "Bengaluru FC",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "eventTitle": "FOOTBALL | UEFA Youth League",
+        "matchTime": "2026-12-09 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/90120/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/120854/image",
+        "team1Title": "Arsenal U19",
+        "team2Title": "Real Madrid U19",
+        "streamLink": "STREAM TV+ HD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/KTTTAAq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Youth League",
+        "matchTime": "2026-12-09 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/43719/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/826804/image",
+        "team1Title": "Borussia Dortmund U19",
+        "team2Title": "Inter U20",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel13.m3u8|Referer=https://xlz.domainkqt.cc/",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | ASEAN Club Championship",
+        "matchTime": "2026-12-09 18:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/85743/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/512469/image",
+        "team1Title": "Ratchaburi",
+        "team2Title": "Manila Digger FC",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/HYHYHYAAAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/HYHYHYAAAAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "CRICKET | Test International, Women",
+        "matchTime": "2026-12-09 14:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/213118/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/213119/image",
+        "team1Title": "South Africa Women",
+        "team2Title": "India Women",
+        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s5dn9w3vqh/out/v1/df7e48e8633c40c5af68f8aa9ca43214/cenc.mpd|drmScheme=clearkey&drmLicense=85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/s5dn9w3vqh/out/v1/df7e48e8633c40c5af68f8aa9ca43214/cenc.mpd|drmScheme=clearkey&drmLicense=85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
         "isHot": true
     },
     {
@@ -497,6 +467,36 @@
         "team1Title": "Seoul E-Land FC",
         "team2Title": "Gwangju FC",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/joooa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/joooa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-09 17:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/174592/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/174594/image",
+        "team1Title": "Odisha FC",
+        "team2Title": "FC Goa",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/HYHYHYAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/HYHYHYAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | ASEAN Club Championship",
+        "matchTime": "2026-12-09 17:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3043/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/33120/image",
+        "team1Title": "Tampines Rovers",
+        "team2Title": "Công An Hồ Chí Minh City",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/HYHYHYAAAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/HYHYHYAAAAAQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | ASEAN Club Championship",
+        "matchTime": "2026-12-09 17:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/338334/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/189945/image",
+        "team1Title": "Kuching City",
+        "team2Title": "Borneo FC Samarinda",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/HYHYHYAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/HYHYHYAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
