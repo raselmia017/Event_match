@@ -40,26 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | UEFA Youth League",
-        "matchTime": "2026-12-09 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/90120/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/120854/image",
-        "team1Title": "Arsenal U19",
-        "team2Title": "Real Madrid U19",
-        "streamLink": "STREAM TV+ HD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/KTTTAAq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA Youth League",
-        "matchTime": "2026-12-09 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/43719/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/826804/image",
-        "team1Title": "Borussia Dortmund U19",
-        "team2Title": "Inter U20",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel13.m3u8|Referer=https://xlz.domainkqt.cc/",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Test International, Women",
         "matchTime": "2026-12-09 14:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/213118/image",
@@ -237,6 +217,16 @@
         "team1Title": "Sevilla FC",
         "team2Title": "Granada Club de Fútbol",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | Champions League",
+        "matchTime": "2026-12-10 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3576/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7779/image",
+        "team1Title": "Openjobmetis Varese",
+        "team2Title": "Bamberg Baskets",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -440,6 +430,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BASKETBALL | Argentina Liga Nacional",
+        "matchTime": "2026-12-10 07:05:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/125894/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/125872/image",
+        "team1Title": "Regatas Corrientes",
+        "team2Title": "Atenas de Córdoba",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
         "eventTitle": "CRICKET | Test Trans-Tasman Trophy",
         "matchTime": "2026-12-10 08:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
@@ -477,6 +477,26 @@
         "team1Title": "Spain U17",
         "team2Title": "Senegal U17",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Youth League",
+        "matchTime": "2026-12-09 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/90120/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/120854/image",
+        "team1Title": "Arsenal U19",
+        "team2Title": "Real Madrid U19",
+        "streamLink": "STREAM TV+ HD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/KTTTAAq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Youth League",
+        "matchTime": "2026-12-09 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/43719/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/826804/image",
+        "team1Title": "Borussia Dortmund U19",
+        "team2Title": "Inter U20",
+        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel13.m3u8|Referer=https://xlz.domainkqt.cc/",
         "isHot": false
     }
 ]
