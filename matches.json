@@ -26,7 +26,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3429/image",
         "team1Title": "Memphis Grizzlies",
         "team2Title": "San Antonio Spurs",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/AAAAAAQAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62183/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) QUALITY+ HD2,,https://chatgpt.hereisman.net/playlist/62180/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) QUALITY+ HD 3,,https://chatgpt.hereisman.net/playlist/62182/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/AAAAAAQAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -167,36 +167,6 @@
         "team1Title": "Southern Methodist Mustangs",
         "team2Title": "Texas San Antonio Roadrunners",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62184/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-09 06:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3697/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3681/image",
-        "team1Title": "Pittsburgh Penguins",
-        "team2Title": "Chicago Blackhawks",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62169/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/68257f46-9cf1-4166-8ab4-41d5eaacae4e/master.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-09 06:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86812/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/86604/image",
-        "team1Title": "Texas Tech Red Raiders",
-        "team2Title": "Nebraska-Omaha Mavericks",
-        "streamLink": "QUALITY+ HD,,https://chatgpt.hereisman.net/playlist/62176/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-09 06:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/41210/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/101865/image",
-        "team1Title": "Kentucky Wildcats",
-        "team2Title": "Bryant Bulldogs",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62170/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -957,6 +927,36 @@
         "team1Title": "Wake Forest Demon Deacons",
         "team2Title": "Hampton Pirates",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62161/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-09 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3697/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3681/image",
+        "team1Title": "Pittsburgh Penguins",
+        "team2Title": "Chicago Blackhawks",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62169/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/68257f46-9cf1-4166-8ab4-41d5eaacae4e/master.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-09 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86812/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86604/image",
+        "team1Title": "Texas Tech Red Raiders",
+        "team2Title": "Nebraska-Omaha Mavericks",
+        "streamLink": "QUALITY+ HD,,https://chatgpt.hereisman.net/playlist/62176/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-09 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/41210/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/101865/image",
+        "team1Title": "Kentucky Wildcats",
+        "team2Title": "Bryant Bulldogs",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62170/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
