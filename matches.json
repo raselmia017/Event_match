@@ -1,35 +1,5 @@
 [
     {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-10 04:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/271165/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/271017/image",
-        "team1Title": "Saint Mary's Gaels",
-        "team2Title": "San Diego State Aztecs",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-10 03:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/41205/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/86602/image",
-        "team1Title": "Sam Houston State Bearkats",
-        "team2Title": "Denver Pioneers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HANDBALL | EHF Champions League",
-        "matchTime": "2026-12-10 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3974/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3982/image",
-        "team1Title": "FC Barcelona HB",
-        "team2Title": "SC Magdeburg",
-        "streamLink": "Caze TV FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iayg0kyrof/out/v1/91dc04907f56415b897faccfa9d252da/cenc.mpd|drmScheme=clearkey&drmLicense=1223d5105392cabf1bb9c2c1fdf6539a:340b409f4b8f78a343e0363a7938df38",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Liga de Ascenso",
         "matchTime": "2026-12-10 05:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/5601/image",
@@ -46,6 +16,26 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/34642/image",
         "team1Title": "Pittsburgh Panthers",
         "team2Title": "West Virginia Mountaineers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-10 04:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271165/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271017/image",
+        "team1Title": "Saint Mary's Gaels",
+        "team2Title": "San Diego State Aztecs",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-10 03:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/41205/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86602/image",
+        "team1Title": "Sam Houston State Bearkats",
+        "team2Title": "Denver Pioneers",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
@@ -67,7 +57,7 @@
         "team1Title": "AEW COLLISION",
         "team2Title": "AEW COLLISION",
         "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) FOX SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd|drmScheme=clearkey&drmLicense=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/54227/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net/new-stream-embed/54227?ad=111",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -77,7 +67,7 @@
         "team1Title": "New Jersey Devils",
         "team2Title": "Detroit Red Wings",
         "streamLink": "NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | Professional Women's Hockey League",
@@ -87,7 +77,7 @@
         "team1Title": "Boston Fleet",
         "team2Title": "Ottawa Charge",
         "streamLink": "TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -97,7 +87,7 @@
         "team1Title": "Georgia Tech Yellow Jackets",
         "team2Title": "Citadel Bulldogs",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -107,7 +97,7 @@
         "team1Title": "Massachusetts Minutemen",
         "team2Title": "Western Michigan Broncos",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -117,7 +107,7 @@
         "team1Title": "East Carolina Pirates",
         "team2Title": "Coastal Carolina Chanticleers",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -127,7 +117,7 @@
         "team1Title": "Massachusetts Minutemen",
         "team2Title": "Western Michigan Broncos",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -137,7 +127,7 @@
         "team1Title": "Massachusetts Minutemen",
         "team2Title": "Western Michigan Broncos",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -147,7 +137,7 @@
         "team1Title": "Massachusetts Minutemen",
         "team2Title": "Western Michigan Broncos",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -157,7 +147,7 @@
         "team1Title": "Massachusetts Minutemen",
         "team2Title": "Western Michigan Broncos",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -167,7 +157,7 @@
         "team1Title": "Massachusetts Minutemen",
         "team2Title": "Western Michigan Broncos",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -177,7 +167,7 @@
         "team1Title": "Massachusetts Minutemen",
         "team2Title": "Western Michigan Broncos",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -187,7 +177,7 @@
         "team1Title": "Massachusetts Minutemen",
         "team2Title": "Western Michigan Broncos",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -197,7 +187,7 @@
         "team1Title": "Massachusetts Minutemen",
         "team2Title": "Western Michigan Broncos",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -207,7 +197,7 @@
         "team1Title": "Massachusetts Minutemen",
         "team2Title": "Western Michigan Broncos",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Women's Division I",
@@ -217,7 +207,7 @@
         "team1Title": "Notre Dame Fighting Irish",
         "team2Title": "Connecticut Huskies",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -227,7 +217,7 @@
         "team1Title": "Massachusetts Minutemen",
         "team2Title": "Western Michigan Broncos",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Women's Division I",
@@ -237,7 +227,7 @@
         "team1Title": "Oklahoma Sooners",
         "team2Title": "SIU Edwardsville Cougars",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -757,6 +747,16 @@
         "team1Title": "Lincoln City",
         "team2Title": "Stoke City",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | EHF Champions League",
+        "matchTime": "2026-12-10 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3974/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3982/image",
+        "team1Title": "FC Barcelona HB",
+        "team2Title": "SC Magdeburg",
+        "streamLink": "Caze TV FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iayg0kyrof/out/v1/91dc04907f56415b897faccfa9d252da/cenc.mpd|drmScheme=clearkey&drmLicense=1223d5105392cabf1bb9c2c1fdf6539a:340b409f4b8f78a343e0363a7938df38",
         "isHot": false
     },
     {
