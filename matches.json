@@ -1,5 +1,15 @@
 [
     {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-10 04:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271165/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271017/image",
+        "team1Title": "Saint Mary's Gaels",
+        "team2Title": "San Diego State Aztecs",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
         "matchTime": "2026-12-10 03:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/41205/image",
@@ -160,36 +170,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | Champions League",
-        "matchTime": "2026-12-10 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3576/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7779/image",
-        "team1Title": "Openjobmetis Varese",
-        "team2Title": "Bamberg Baskets",
-        "streamLink": "NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-10 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86658/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/86860/image",
-        "team1Title": "Weber State Wildcats",
-        "team2Title": "Washington St Cougars",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-10 04:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/271165/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/271017/image",
-        "team1Title": "Saint Mary's Gaels",
-        "team2Title": "San Diego State Aztecs",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Liga de Ascenso",
         "matchTime": "2026-12-10 05:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/5601/image",
@@ -197,7 +177,7 @@
         "team1Title": "Club Deportes Antofagasta",
         "team2Title": "San Luis de Quillota",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -207,7 +187,7 @@
         "team1Title": "Pittsburgh Panthers",
         "team2Title": "West Virginia Mountaineers",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
@@ -867,6 +847,26 @@
         "team1Title": "Sevilla FC",
         "team2Title": "Granada Club de Fútbol",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | Champions League",
+        "matchTime": "2026-12-10 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3576/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7779/image",
+        "team1Title": "Openjobmetis Varese",
+        "team2Title": "Bamberg Baskets",
+        "streamLink": "NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-10 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86658/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/86860/image",
+        "team1Title": "Weber State Wildcats",
+        "team2Title": "Washington St Cougars",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
