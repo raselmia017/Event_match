@@ -1,5 +1,45 @@
 [
     {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/40648/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/47482/image",
+        "team1Title": "Al Nahda SC",
+        "team2Title": "Al Faisaly SC",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/40660/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/56021/image",
+        "team1Title": "Al-Rayyan",
+        "team2Title": "Al-Taawoun",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/371631/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/32525/image",
+        "team1Title": "Al Khaldiya",
+        "team2Title": "Al Kuwait SC",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | AFC Champions League Two",
+        "matchTime": "2026-12-09 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/264115/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34017/image",
+        "team1Title": "Al-Wahda FC",
+        "team2Title": "Nasaf Qarshi",
+        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "CRICKET | International League T20",
         "matchTime": "2026-12-09 20:30:00",
         "team1Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
@@ -50,46 +90,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/40648/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/47482/image",
-        "team1Title": "Al Nahda SC",
-        "team2Title": "Al Faisaly SC",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/40660/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/56021/image",
-        "team1Title": "Al-Rayyan",
-        "team2Title": "Al-Taawoun",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/371631/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/32525/image",
-        "team1Title": "Al Khaldiya",
-        "team2Title": "Al Kuwait SC",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | AFC Champions League Two",
-        "matchTime": "2026-12-09 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/264115/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34017/image",
-        "team1Title": "Al-Wahda FC",
-        "team2Title": "Nasaf Qarshi",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Liga F Moeve",
         "matchTime": "2026-12-09 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/262253/image",
@@ -97,7 +97,7 @@
         "team1Title": "Real Club Deportivo de A Coruña",
         "team2Title": "Real Sociedad",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | FIFA Intercontinental Cup",
@@ -107,6 +107,36 @@
         "team1Title": "Palmeiras",
         "team2Title": "CD Toluca",
         "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | Champions League",
+        "matchTime": "2026-12-09 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/45022/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5858/image",
+        "team1Title": "Trabzonspor",
+        "team2Title": "Rytas Vilnius",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | Champions League",
+        "matchTime": "2026-12-09 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/45022/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5858/image",
+        "team1Title": "Trabzonspor",
+        "team2Title": "Rytas Vilnius",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | Champions League",
+        "matchTime": "2026-12-09 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/75269/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/174744/image",
+        "team1Title": "Hapoel Netanel Holon",
+        "team2Title": "KK Spartak Office Shoes",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -456,7 +486,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3696/image",
         "team1Title": "Los Angeles Kings",
         "team2Title": "San Jose Sharks",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -466,7 +496,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/34637/image",
         "team1Title": "Brigham Young Cougars",
         "team2Title": "Utah State Aggies",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
         "isHot": false
     },
     {
