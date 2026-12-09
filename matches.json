@@ -77,7 +77,7 @@
         "team1Title": "Al Nahda SC",
         "team2Title": "Al Faisaly SC",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | AFC Champions League Two",
@@ -87,7 +87,7 @@
         "team1Title": "Al-Rayyan",
         "team2Title": "Al-Taawoun",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | AFC Champions League Two",
@@ -97,7 +97,7 @@
         "team1Title": "Al Khaldiya",
         "team2Title": "Al Kuwait SC",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | AFC Champions League Two",
@@ -107,7 +107,7 @@
         "team1Title": "Al-Wahda FC",
         "team2Title": "Nasaf Qarshi",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Liga F Moeve",
@@ -147,6 +147,16 @@
         "team1Title": "Real Betis",
         "team2Title": "Como",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | EHF Champions League",
+        "matchTime": "2026-12-09 23:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4007/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4085/image",
+        "team1Title": "MT Melsungen",
+        "team2Title": "Aalborg Håndbold",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -257,6 +267,16 @@
         "team1Title": "Lincoln City",
         "team2Title": "Stoke City",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | EHF Champions League",
+        "matchTime": "2026-12-10 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3974/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3982/image",
+        "team1Title": "FC Barcelona HB",
+        "team2Title": "SC Magdeburg",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -390,6 +410,36 @@
         "isHot": false
     },
     {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-10 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3704/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3685/image",
+        "team1Title": "New Jersey Devils",
+        "team2Title": "Detroit Red Wings",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | Professional Women's Hockey League",
+        "matchTime": "2026-12-10 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/501486/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/501479/image",
+        "team1Title": "Boston Fleet",
+        "team2Title": "Ottawa Charge",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-10 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3684/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3693/image",
+        "team1Title": "Dallas Stars",
+        "team2Title": "Toronto Maple Leafs",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
         "eventTitle": "CRICKET | Test Trans-Tasman Trophy",
         "matchTime": "2026-12-10 08:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
@@ -397,6 +447,26 @@
         "team1Title": "Australia",
         "team2Title": "New Zealand",
         "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4raipkqu1/out/v1/66e56d9ba37f438e9dc84b047cc83bf3/cenc.mpd|drmScheme=clearkey&drmLicense=ceb3436f42b299e568634cce7a4991d3:6f4fd971a40c8d1daa41ad8db899368b,) TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/n4raipkqu1/out/v1/66e56d9ba37f438e9dc84b047cc83bf3/cenc.mpd|drmScheme=clearkey&drmLicense=ceb3436f42b299e568634cce7a4991d3:6f4fd971a40c8d1daa41ad8db899368b,) EUROSPORT FHD,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/A333Q.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-10 08:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3688/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3696/image",
+        "team1Title": "Los Angeles Kings",
+        "team2Title": "San Jose Sharks",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-10 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34604/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34637/image",
+        "team1Title": "Brigham Young Cougars",
+        "team2Title": "Utah State Aggies",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
