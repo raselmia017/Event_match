@@ -1,5 +1,15 @@
 [
     {
+        "eventTitle": "FOOTBALL | UEFA Youth League",
+        "matchTime": "2026-12-09 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/90120/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/120854/image",
+        "team1Title": "Arsenal U19",
+        "team2Title": "Real Madrid U19",
+        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/KTTTAAq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/KTTTAAq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | ASEAN Club Championship",
         "matchTime": "2026-12-09 18:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/85743/image",
@@ -70,26 +80,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "CRICKET | One Day International U19",
-        "matchTime": "2026-12-07 10:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/213104/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/213107/image",
-        "team1Title": "Pakistan Under-19",
-        "team2Title": "England Under-19",
-        "streamLink": "SERVER TV+ HD,,https://live.msnetworks.net/ptv-sports/master.m3u8,) HD QUALITY,,http://103.16.24.4:8083/4.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | UEFA Youth League",
-        "matchTime": "2026-12-09 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/90120/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/120854/image",
-        "team1Title": "Arsenal U19",
-        "team2Title": "Real Madrid U19",
-        "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/KTTTAAq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/KTTTAAq.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | AFC Champions League Two",
         "matchTime": "2026-12-09 19:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/469420/image",
@@ -97,7 +87,7 @@
         "team1Title": "Arkadag FK",
         "team2Title": "Al-Jazira",
         "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/HYHYHYAAAAAQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/HYHYHYAAAAAQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | AFC Champions League Two",
@@ -107,7 +97,7 @@
         "team1Title": "Gol Gohar Sirjan",
         "team2Title": "Al-Muharraq SC",
         "streamLink": "STREAM TV+ HD,,http://193.47.62.41/hls/KTTTA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/KTTTA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Indian Super League",
@@ -117,17 +107,7 @@
         "team1Title": "Mohun Bagan Super Giant",
         "team2Title": "Bengaluru FC",
         "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Indian Super League",
-        "matchTime": "2026-12-09 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/370834/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/118670/image",
-        "team1Title": "Mohun Bagan Super Giant",
-        "team2Title": "Bengaluru FC",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "CRICKET | International League T20",
@@ -136,7 +116,7 @@
         "team2Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
         "team1Title": "ILT20",
         "team2Title": "ILT20",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxasvwzdif/out/v1/92e7d42863164e149eaf6cab902af505/cenc.mpd|drmScheme=clearkey&drmLicense=10949eb3849a702b971fc7b2052eb376:07a687cf09cb6085ffc117c603d69c93,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yxasvwzdif/out/v1/92e7d42863164e149eaf6cab902af505/cenc.mpd|drmScheme=clearkey&drmLicense=10949eb3849a702b971fc7b2052eb376:07a687cf09cb6085ffc117c603d69c93,) TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8,) FANCODE1 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+        "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8,) FANCODE1 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
         "isHot": false
     },
     {
@@ -196,7 +176,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1931/image",
         "team1Title": "Palmeiras",
         "team2Title": "CD Toluca",
-        "streamLink": "STREAM TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
