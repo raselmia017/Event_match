@@ -1,5 +1,25 @@
 [
     {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-10 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271249/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/249419/image",
+        "team1Title": "Minnesota Golden Gophers",
+        "team2Title": "Northern Iowa Panthers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62253/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-10 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271077/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/249072/image",
+        "team1Title": "Iowa Hawkeyes",
+        "team2Title": "Iowa State Cyclones",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62252/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
         "eventTitle": "HOCKEY | NHL",
         "matchTime": "2026-12-10 06:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3684/image",
@@ -7,6 +27,26 @@
         "team1Title": "Dallas Stars",
         "team2Title": "Toronto Maple Leafs",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62243/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Primera A",
+        "matchTime": "2026-12-10 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6106/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6118/image",
+        "team1Title": "Atlético Nacional",
+        "team2Title": "Once Caldas",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/LOLOLOAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Primera A",
+        "matchTime": "2026-12-10 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6116/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6115/image",
+        "team1Title": "Independiente Santa Fe",
+        "team2Title": "Independiente Medellín",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/AFFFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -96,7 +136,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/34615/image",
         "team1Title": "Rutgers Scarlet Knights",
         "team2Title": "Michigan Wolverines",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62224/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62224/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/LOLOLOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -110,23 +150,13 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-10 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/271249/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/249419/image",
-        "team1Title": "Minnesota Golden Gophers",
-        "team2Title": "Northern Iowa Panthers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62253/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-10 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/271077/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/249072/image",
-        "team1Title": "Iowa Hawkeyes",
-        "team2Title": "Iowa State Cyclones",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62252/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "eventTitle": "FOOTBALL | Amistoso Internacional",
+        "matchTime": "2026-12-10 05:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/323787/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/132954/image",
+        "team1Title": "Peru",
+        "team2Title": "Panama",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.41/hls/LOLOLO.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -146,7 +176,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/34656/image",
         "team1Title": "Maryland Terrapins",
         "team2Title": "Michigan State Spartans",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/LOLOLOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -157,7 +187,7 @@
         "team1Title": "Boston College Eagles",
         "team2Title": "Northeastern Huskies",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NCAA Women's Division I",
@@ -167,7 +197,7 @@
         "team1Title": "Kentucky Wildcats",
         "team2Title": "Louisville Cardinals",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "CRICKET | Test Trans-Tasman Trophy",
@@ -186,7 +216,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3696/image",
         "team1Title": "Los Angeles Kings",
         "team2Title": "San Jose Sharks",
-        "streamLink": "PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/094163a6-e8e4-4e59-b366-744e188696c5/master.m3u8",
         "isHot": false
     },
     {
@@ -196,7 +226,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/34637/image",
         "team1Title": "Brigham Young Cougars",
         "team2Title": "Utah State Aggies",
-        "streamLink": "FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
+        "streamLink": "FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/LOLOLOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
