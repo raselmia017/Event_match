@@ -1,5 +1,25 @@
 [
     {
+        "eventTitle": "CRICKET | International League T20",
+        "matchTime": "2026-12-10 20:00:00",
+        "team1Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+        "team2Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+        "team1Title": "ILT20",
+        "team2Title": "ILT20",
+        "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) FANCODE1 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-10 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/174590/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/40078/image",
+        "team1Title": "Chennaiyin FC",
+        "team2Title": "Churchill Brothers SC",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | U17 World Championship",
         "matchTime": "2026-12-10 19:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/22479/image",
@@ -70,26 +90,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | ASEAN Club Championship",
-        "matchTime": "2026-12-10 17:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3041/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/64289/image",
-        "team1Title": "Lion City Sailors",
-        "team2Title": "Persib Bandung",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Indian Super League",
-        "matchTime": "2026-12-10 17:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/174598/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/331840/image",
-        "team1Title": "Kerala Blasters",
-        "team2Title": "Sporting Delhi",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Test International, Women",
         "matchTime": "2026-12-10 14:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/213118/image",
@@ -110,26 +110,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "CRICKET | International League T20",
-        "matchTime": "2026-12-10 20:00:00",
-        "team1Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-        "team2Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-        "team1Title": "ILT20",
-        "team2Title": "ILT20",
-        "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) FANCODE1 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Indian Super League",
-        "matchTime": "2026-12-10 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/174590/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/40078/image",
-        "team1Title": "Chennaiyin FC",
-        "team2Title": "Churchill Brothers SC",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Saudi Pro League",
         "matchTime": "2026-12-10 20:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/56035/image",
@@ -137,7 +117,7 @@
         "team1Title": "Al Faisaly",
         "team2Title": "Al-Khaleej",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | U17 World Championship",
@@ -147,7 +127,7 @@
         "team1Title": "France U17",
         "team2Title": "Italy U17",
         "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UEFA Conference League",
@@ -196,7 +176,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3275/image",
         "team1Title": "Kuopion Palloseura",
         "team2Title": "CSKA Sofia",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -206,7 +186,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5149/image",
         "team1Title": "FC Iberia 1999",
         "team2Title": "FK Crvena zvezda",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -216,7 +196,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2443/image",
         "team1Title": "FC København",
         "team2Title": "FC Lugano",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -226,7 +206,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/37946/image",
         "team1Title": "Getafe",
         "team2Title": "Inter Club d'Escaldes",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -236,7 +216,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1289/image",
         "team1Title": "Lincoln Red Imps",
         "team2Title": "FC Midtjylland",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -256,7 +236,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2686/image",
         "team1Title": "Riga FC",
         "team2Title": "Atalanta",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -266,7 +246,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3248/image",
         "team1Title": "SC Freiburg",
         "team2Title": "Panathinaikos FC",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -276,7 +256,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2999/image",
         "team1Title": "SK Brann",
         "team2Title": "Sporting Braga",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -286,7 +266,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2051/image",
         "team1Title": "AZ Alkmaar",
         "team2Title": "SK Sturm Graz",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -296,7 +276,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2962/image",
         "team1Title": "FC Ararat-Armenia",
         "team2Title": "NEC Nijmegen",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -316,7 +296,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3245/image",
         "team1Title": "NK Celje",
         "team2Title": "Olympiacos FC",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -326,7 +306,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2687/image",
         "team1Title": "Hapoel Be'er Sheva",
         "team2Title": "Juventus",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -336,7 +316,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2569/image",
         "team1Title": "RSC Anderlecht",
         "team2Title": "TSG Hoffenheim",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -356,7 +336,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2032/image",
         "team1Title": "Stade Rennais",
         "team2Title": "GNK Dinamo Zagreb",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -446,7 +426,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1292/image",
         "team1Title": "HNK Hajduk Split",
         "team2Title": "FC Nordsjælland",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -476,7 +456,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2903/image",
         "team1Title": "FC Thun",
         "team2Title": "KAA Gent",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -486,7 +466,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2955/image",
         "team1Title": "AGF",
         "team2Title": "FC Twente",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -496,7 +476,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2953/image",
         "team1Title": "Sint-Truidense VV",
         "team2Title": "AFC Ajax",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -506,7 +486,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/171626/image",
         "team1Title": "Mjällby AIF",
         "team2Title": "Pafos FC",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -516,7 +496,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/80741/image",
         "team1Title": "KF Egnatia",
         "team2Title": "FK Kauno Žalgiris",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -536,7 +516,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/664/image",
         "team1Title": "Levski Sofia",
         "team2Title": "Lillestrøm SK",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -546,7 +526,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1925/image",
         "team1Title": "Lech Poznań",
         "team2Title": "Ferencváros TC",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -576,7 +556,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3241/image",
         "team1Title": "Benfica",
         "team2Title": "OFI Crete",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -586,7 +566,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4860/image",
         "team1Title": "Olympique Lyonnais",
         "team2Title": "Royale Union Saint-Gilloise",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -596,7 +576,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/25787/image",
         "team1Title": "Real Sociedad",
         "team2Title": "Torreense",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -606,7 +586,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2218/image",
         "team1Title": "Red Bull Salzburg",
         "team2Title": "AC Sparta Praha",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -637,6 +617,16 @@
         "team1Title": "Club Xelajü",
         "team2Title": "Antigua Guatemala",
         "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Brasileirão Paulista Feminino",
+        "matchTime": "2026-12-11 04:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1981/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1963/image",
+        "team1Title": "São Paulo W",
+        "team2Title": "Palmeiras W",
+        "streamLink": "SPORTV BR+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b",
         "isHot": false
     },
     {
@@ -1037,6 +1027,26 @@
         "team1Title": "Water SPORTS",
         "team2Title": "Water SPORTS",
         "streamLink": "Link 1,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | ASEAN Club Championship",
+        "matchTime": "2026-12-10 17:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3041/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/64289/image",
+        "team1Title": "Lion City Sailors",
+        "team2Title": "Persib Bandung",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-10 17:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/174598/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/331840/image",
+        "team1Title": "Kerala Blasters",
+        "team2Title": "Sporting Delhi",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
