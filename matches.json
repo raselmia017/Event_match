@@ -1,5 +1,35 @@
 [
     {
+        "eventTitle": "FOOTBALL | ASEAN Club Championship",
+        "matchTime": "2026-12-10 17:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3041/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/64289/image",
+        "team1Title": "Lion City Sailors",
+        "team2Title": "Persib Bandung",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-10 17:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/174598/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/331840/image",
+        "team1Title": "Kerala Blasters",
+        "team2Title": "Sporting Delhi",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "OTHER | Water SPORTS",
+        "matchTime": "2026-12-10 17:15:00",
+        "team1Logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
+        "team2Logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
+        "team1Title": "Water SPORTS",
+        "team2Title": "Water SPORTS",
+        "streamLink": "Link 1,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+        "isHot": true
+    },
+    {
         "eventTitle": "OTHER | DARTS PDC",
         "matchTime": "2026-12-10 15:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
@@ -7,16 +37,6 @@
         "team1Title": "DARTS PDC",
         "team2Title": "DARTS PDC",
         "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBL",
-        "matchTime": "2026-12-10 14:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3613/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/400450/image",
-        "team1Title": "Illawarra Hawks",
-        "team2Title": "Tasmania Jackjumpers",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/KKKK.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -70,36 +90,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "OTHER | Water SPORTS",
-        "matchTime": "2026-12-10 17:15:00",
-        "team1Logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
-        "team2Logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
-        "team1Title": "Water SPORTS",
-        "team2Title": "Water SPORTS",
-        "streamLink": "Link 1,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | ASEAN Club Championship",
-        "matchTime": "2026-12-10 17:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3041/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/64289/image",
-        "team1Title": "Lion City Sailors",
-        "team2Title": "Persib Bandung",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Indian Super League",
-        "matchTime": "2026-12-10 17:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/174598/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/331840/image",
-        "team1Title": "Kerala Blasters",
-        "team2Title": "Sporting Delhi",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | ASEAN Club Championship",
         "matchTime": "2026-12-10 18:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3327/image",
@@ -117,7 +107,7 @@
         "team1Title": "Công An Hà Nội",
         "team2Title": "Preah Khan Reach Svay Rieng FC",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Saudi Pro League",
@@ -127,7 +117,7 @@
         "team1Title": "Abha",
         "team2Title": "Al-Riyadh",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOAAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOAAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | U17 World Championship",
@@ -1057,6 +1047,16 @@
         "team1Title": "AEW COLLISION",
         "team2Title": "AEW COLLISION",
         "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) FOX SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd|drmScheme=clearkey&drmLicense=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/54227/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net/new-stream-embed/54227?ad=111,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JJJJ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBL",
+        "matchTime": "2026-12-10 14:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3613/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/400450/image",
+        "team1Title": "Illawarra Hawks",
+        "team2Title": "Tasmania Jackjumpers",
+        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/KKKK.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
