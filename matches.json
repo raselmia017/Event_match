@@ -50,16 +50,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Indian Super League",
-        "matchTime": "2026-12-10 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/174590/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/40078/image",
-        "team1Title": "Chennaiyin FC",
-        "team2Title": "Churchill Brothers SC",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/KKKIa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/KKKIa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHER | BIATHLON",
         "matchTime": "2026-12-10 19:00:00",
         "team1Logo": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
@@ -127,7 +117,7 @@
         "team1Title": "Diriyah",
         "team2Title": "Al-Fayha",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | UEFA Conference League",
@@ -1047,6 +1037,16 @@
         "team1Title": "Spain U17",
         "team2Title": "Senegal U17",
         "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/KKKI.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-10 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/174590/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/40078/image",
+        "team1Title": "Chennaiyin FC",
+        "team2Title": "Churchill Brothers SC",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/KKKIa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/KKKIa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
