@@ -317,7 +317,7 @@
         "team1Title": "EA7 Emporio Armani Milano",
         "team2Title": "Bayern München",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | Euroleague",
@@ -327,7 +327,7 @@
         "team1Title": "Valencia Basket",
         "team2Title": "KK Crvena zvezda",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | Euroleague",
