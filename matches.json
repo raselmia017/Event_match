@@ -60,26 +60,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-10 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34646/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/87182/image",
-        "team1Title": "Boston College Eagles",
-        "team2Title": "Northeastern Huskies",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62260/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-10 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/216413/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/216384/image",
-        "team1Title": "Kentucky Wildcats",
-        "team2Title": "Louisville Cardinals",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62259/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Liga MX, Apertura Women's",
         "matchTime": "2026-12-10 08:00:00",
         "team1Logo": "https://static.flashscore.com/res/image/data/ro844CyS-lEs0thDm.png",
@@ -87,46 +67,6 @@
         "team1Title": "Chivas",
         "team2Title": "Monterrey",
         "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) FOX MX ONE+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd|drmScheme=clearkey&drmLicense=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297,) FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-10 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/371228/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/271038/image",
-        "team1Title": "California Baptist Lancers",
-        "team2Title": "Pepperdine Waves",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62258/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-10 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34644/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/303671/image",
-        "team1Title": "Utah Utes",
-        "team2Title": "California Baptist Lancers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62258/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-10 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34620/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/236896/image",
-        "team1Title": "Gonzaga Bulldogs",
-        "team2Title": "Incarnate Word Cardinals",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62256/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-10 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/249068/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/216393/image",
-        "team1Title": "Long Beach State 49ers",
-        "team2Title": "Idaho Vandals",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62261/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -147,16 +87,6 @@
         "team1Title": "Independiente Santa Fe",
         "team2Title": "Independiente Medellín",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/AFFFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BOXING | AEW COLLISION",
-        "matchTime": "2026-12-10 06:00:00",
-        "team1Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-        "team2Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-        "team1Title": "AEW COLLISION",
-        "team2Title": "AEW COLLISION",
-        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) FOX SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd|drmScheme=clearkey&drmLicense=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/54227/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net/new-stream-embed/54227?ad=111,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JJJJ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -1180,6 +1110,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BOXING | AEW COLLISION",
+        "matchTime": "2026-12-10 06:00:00",
+        "team1Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+        "team2Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+        "team1Title": "AEW COLLISION",
+        "team2Title": "AEW COLLISION",
+        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) FOX SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd|drmScheme=clearkey&drmLicense=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/54227/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net/new-stream-embed/54227?ad=111,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JJJJ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
         "eventTitle": "HOCKEY | NHL",
         "matchTime": "2026-12-10 06:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3704/image",
@@ -1287,6 +1227,66 @@
         "team1Title": "Maryland Terrapins",
         "team2Title": "Michigan State Spartans",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62255/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/LOLOLOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-10 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34646/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/87182/image",
+        "team1Title": "Boston College Eagles",
+        "team2Title": "Northeastern Huskies",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62260/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-10 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/216413/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/216384/image",
+        "team1Title": "Kentucky Wildcats",
+        "team2Title": "Louisville Cardinals",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62259/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-10 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/371228/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/271038/image",
+        "team1Title": "California Baptist Lancers",
+        "team2Title": "Pepperdine Waves",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62258/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-10 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34644/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/303671/image",
+        "team1Title": "Utah Utes",
+        "team2Title": "California Baptist Lancers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62258/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-10 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34620/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/236896/image",
+        "team1Title": "Gonzaga Bulldogs",
+        "team2Title": "Incarnate Word Cardinals",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62256/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-10 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/249068/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/216393/image",
+        "team1Title": "Long Beach State 49ers",
+        "team2Title": "Idaho Vandals",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62261/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
