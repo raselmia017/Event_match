@@ -77,7 +77,7 @@
         "team1Title": "Water SPORTS",
         "team2Title": "Water SPORTS",
         "streamLink": "Link 1,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | ASEAN Club Championship",
@@ -87,7 +87,7 @@
         "team1Title": "Lion City Sailors",
         "team2Title": "Persib Bandung",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Indian Super League",
@@ -97,7 +97,7 @@
         "team1Title": "Kerala Blasters",
         "team2Title": "Sporting Delhi",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | ASEAN Club Championship",
@@ -1006,7 +1006,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3614/image",
         "team1Title": "New Zealand Breakers",
         "team2Title": "Sydney Kings",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
