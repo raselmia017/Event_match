@@ -1,25 +1,5 @@
 [
     {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-10 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34604/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34637/image",
-        "team1Title": "Brigham Young Cougars",
-        "team2Title": "Utah State Aggies",
-        "streamLink": "FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/62265/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/LOLOLOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-10 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/41207/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/41220/image",
-        "team1Title": "St Mary's Gaels",
-        "team2Title": "New Mexico State Aggies",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62264/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Twenty20 International Women",
         "matchTime": "2026-12-10 09:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/213115/image",
@@ -37,36 +17,6 @@
         "team1Title": "Australia",
         "team2Title": "New Zealand",
         "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd|drmScheme=clearkey&drmLicense=8067349910a113946777931acd90f325:58561157f7f7a3280f912503a0d170aa,) TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd|drmScheme=clearkey&drmLicense=8067349910a113946777931acd90f325:58561157f7f7a3280f912503a0d170aa,) EUROSPORT FHD,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/A333Q.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FANCODE1 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Liga MX, Apertura Women's",
-        "matchTime": "2026-12-10 08:00:00",
-        "team1Logo": "https://static.flashscore.com/res/image/data/ro844CyS-lEs0thDm.png",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/274540/image",
-        "team1Title": "Chivas",
-        "team2Title": "Monterrey",
-        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) FOX MX ONE+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd|drmScheme=clearkey&drmLicense=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297,) FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Primera A",
-        "matchTime": "2026-12-10 06:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6106/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6118/image",
-        "team1Title": "Atlético Nacional",
-        "team2Title": "Once Caldas",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/LOLOLOAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Primera A",
-        "matchTime": "2026-12-10 06:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6116/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6115/image",
-        "team1Title": "Independiente Santa Fe",
-        "team2Title": "Independiente Medellín",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/AFFFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -1170,6 +1120,26 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Primera A",
+        "matchTime": "2026-12-10 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6106/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6118/image",
+        "team1Title": "Atlético Nacional",
+        "team2Title": "Once Caldas",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/LOLOLOAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Primera A",
+        "matchTime": "2026-12-10 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6116/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6115/image",
+        "team1Title": "Independiente Santa Fe",
+        "team2Title": "Independiente Medellín",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/AFFFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
         "eventTitle": "BASKETBALL | NCAA Women's Division I",
         "matchTime": "2026-12-10 07:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/271249/image",
@@ -1230,6 +1200,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Liga MX, Apertura Women's",
+        "matchTime": "2026-12-10 08:00:00",
+        "team1Logo": "https://static.flashscore.com/res/image/data/ro844CyS-lEs0thDm.png",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/274540/image",
+        "team1Title": "Chivas",
+        "team2Title": "Monterrey",
+        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) FOX MX ONE+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd|drmScheme=clearkey&drmLicense=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297,) FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
+        "isHot": false
+    },
+    {
         "eventTitle": "BASKETBALL | NCAA Women's Division I",
         "matchTime": "2026-12-10 08:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/371228/image",
@@ -1287,6 +1267,26 @@
         "team1Title": "Pepperdine Waves",
         "team2Title": "Prairie View A&M Panthers",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62263/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-10 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34604/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34637/image",
+        "team1Title": "Brigham Young Cougars",
+        "team2Title": "Utah State Aggies",
+        "streamLink": "FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/62265/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/LOLOLOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-10 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/41207/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/41220/image",
+        "team1Title": "St Mary's Gaels",
+        "team2Title": "New Mexico State Aggies",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62264/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     }
 ]
