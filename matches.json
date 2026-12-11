@@ -6,7 +6,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187755/image",
         "team1Title": "Australia",
         "team2Title": "New Zealand",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd|drmScheme=clearkey&drmLicense=8067349910a113946777931acd90f325:58561157f7f7a3280f912503a0d170aa,) TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd|drmScheme=clearkey&drmLicense=8067349910a113946777931acd90f325:58561157f7f7a3280f912503a0d170aa,) EUROSPORT FHD,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/A333Q.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FANCODE1 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -16,7 +16,7 @@
         "team2Logo": "https://i.ibb.co/jPv7P49q/Sktenn.png",
         "team1Title": "TENNIS | EVENTO",
         "team2Title": "TENNIS | EVENTO",
-        "streamLink": "TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -26,7 +26,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/213119/image",
         "team1Title": "South Africa Women",
         "team2Title": "India Women",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q9sxmfsvmw/out/v1/dd951f9edb7f4e8c93168c7c79c4b488/cenc.mpd|drmScheme=clearkey&drmLicense=1f05c1406225822d64a481123fb1fecd:d467ae1dd1115d8758db07e863e10a59,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/q9sxmfsvmw/out/v1/dd951f9edb7f4e8c93168c7c79c4b488/cenc.mpd|drmScheme=clearkey&drmLicense=1f05c1406225822d64a481123fb1fecd:d467ae1dd1115d8758db07e863e10a59",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -36,7 +36,7 @@
         "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
         "team1Title": "GOLF EVENTO",
         "team2Title": "GOLF EVENTO",
-        "streamLink": "SKY GOLF FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,) Golf Channel - HD,,https://dash3.antik.sk/live/test_golf_channel/playlist.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOO.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "SKY GOLF FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,) Golf Channel - HD,,https://dash3.antik.sk/live/test_golf_channel/playlist.m3u8",
         "isHot": true
     },
     {
@@ -46,7 +46,7 @@
         "team2Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
         "team1Title": "AEW COLLISION",
         "team2Title": "AEW COLLISION",
-        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) FOX SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd|drmScheme=clearkey&drmLicense=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/54227/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net/new-stream-embed/54227?ad=111,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JJJJ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -56,7 +56,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/400450/image",
         "team1Title": "Illawarra Hawks",
         "team2Title": "Tasmania Jackjumpers",
-        "streamLink": "LOW QUALITY (USE VPN),,http://193.47.62.55/hls/KKKK.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -66,7 +66,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
         "team1Title": "DARTS PDC",
         "team2Title": "DARTS PDC",
-        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -76,7 +76,7 @@
         "team2Logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
         "team1Title": "Water SPORTS",
         "team2Title": "Water SPORTS",
-        "streamLink": "Link 1,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -86,7 +86,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/64289/image",
         "team1Title": "Lion City Sailors",
         "team2Title": "Persib Bandung",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -96,7 +96,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/331840/image",
         "team1Title": "Kerala Blasters",
         "team2Title": "Sporting Delhi",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -106,7 +106,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/69658/image",
         "team1Title": "Johor Darul Ta'zim",
         "team2Title": "Shan United",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -116,7 +116,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/153474/image",
         "team1Title": "Công An Hà Nội",
         "team2Title": "Preah Khan Reach Svay Rieng FC",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -126,7 +126,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/168088/image",
         "team1Title": "Abha",
         "team2Title": "Al-Riyadh",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/GOOOAAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/GOOOAAAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -146,7 +146,7 @@
         "team2Logo": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
         "team1Title": "BIATHLON",
         "team2Title": "BIATHLON",
-        "streamLink": "TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -156,7 +156,7 @@
         "team2Logo": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
         "team1Title": "Snooker",
         "team2Title": "Snooker",
-        "streamLink": "TNT3UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/SASASAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -166,7 +166,7 @@
         "team2Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
         "team1Title": "ILT20",
         "team2Title": "ILT20",
-        "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) FANCODE1 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -176,7 +176,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/40078/image",
         "team1Title": "Chennaiyin FC",
         "team2Title": "Churchill Brothers SC",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/KKKIa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/KKKIa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -186,7 +186,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/167228/image",
         "team1Title": "Al Faisaly",
         "team2Title": "Al-Khaleej",
-        "streamLink": "SERVER TV+ HD,,https://live3979.zundrixmediapipeline.com/live/channel13.m3u8?|Referer=https://xlz.domainkqt.cc/,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/KKKIaa.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -196,7 +196,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/22616/image",
         "team1Title": "France U17",
         "team2Title": "Italy U17",
-        "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -206,7 +206,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/116223/image",
         "team1Title": "FC Kairat Almaty",
         "team2Title": "Universitatea Craiova",
-        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel19.m3u8?|Referer=https://xlz.domainkqt.cc/",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -226,7 +226,7 @@
         "team2Logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
         "team1Title": "Horse Racing",
         "team2Title": "Horse Racing",
-        "streamLink": "FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16,) HORSE TV,,https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8,) HNC Australia,,https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -236,7 +236,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/168094/image",
         "team1Title": "Diriyah",
         "team2Title": "Al-Fayha",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -276,7 +276,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/37946/image",
         "team1Title": "Getafe",
         "team2Title": "Inter Club d'Escaldes",
-        "streamLink": "",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -296,7 +296,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2205/image",
         "team1Title": "Trabzonspor",
         "team2Title": "FK Jablonec",
-        "streamLink": "NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -356,7 +356,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/7/image",
         "team1Title": "Jagiellonia Białystok",
         "team2Title": "Crystal Palace",
-        "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+        "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
         "isHot": false
     },
     {
@@ -376,7 +376,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2687/image",
         "team1Title": "Hapoel Be'er Sheva",
         "team2Title": "Juventus",
-        "streamLink": "",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -396,7 +396,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2352/image",
         "team1Title": "Omonia Nicosia",
         "team2Title": "Celtic",
-        "streamLink": "TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -416,7 +416,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2821/image",
         "team1Title": "Olympique de Marseille",
         "team2Title": "Celta Vigo",
-        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -426,7 +426,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3515/image",
         "team1Title": "Fenerbahçe Tarfin",
         "team2Title": "Anadolu Efes",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -436,7 +436,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/6288/image",
         "team1Title": "Rhein Neckar Löwen",
         "team2Title": "HC Erlangen",
-        "streamLink": "NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -456,7 +456,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3536/image",
         "team1Title": "Hapoel Tel-Aviv",
         "team2Title": "LDLC ASVEL Lyon-Villeurbanne",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -506,7 +506,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1653/image",
         "team1Title": "Brighton & Hove Albion",
         "team2Title": "AS Monaco",
-        "streamLink": "TNT3UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -516,7 +516,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5235/image",
         "team1Title": "Heart of Midlothian",
         "team2Title": "FK Borac Banja Luka",
-        "streamLink": "TNT4UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -606,7 +606,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4502/image",
         "team1Title": "Bournemouth",
         "team2Title": "FC Viktoria Plzeň",
-        "streamLink": "PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) NOVA1 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -616,7 +616,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3050/image",
         "team1Title": "Bayer 04 Leverkusen",
         "team2Title": "Beşiktaş JK",
-        "streamLink": "NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -636,7 +636,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4860/image",
         "team1Title": "Olympique Lyonnais",
         "team2Title": "Royale Union Saint-Gilloise",
-        "streamLink": "",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -656,7 +656,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2218/image",
         "team1Title": "Red Bull Salzburg",
         "team2Title": "AC Sparta Praha",
-        "streamLink": "",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
@@ -666,7 +666,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/299986/image",
         "team1Title": "VakıfBank",
         "team2Title": "Sesi Vôlei Bauru",
-        "streamLink": "SPORTV2 BR+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd|drmScheme=clearkey&drmLicense=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -696,7 +696,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1963/image",
         "team1Title": "São Paulo W",
         "team2Title": "Palmeiras W",
-        "streamLink": "SPORTV BR+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -706,7 +706,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187808/image",
         "team1Title": "West Indies Women",
         "team2Title": "Pakistan Women",
-        "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -756,7 +756,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3697/image",
         "team1Title": "Florida Panthers",
         "team2Title": "Pittsburgh Penguins",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -766,7 +766,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3686/image",
         "team1Title": "Buffalo Sabres",
         "team2Title": "Edmonton Oilers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -776,7 +776,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3675/image",
         "team1Title": "Montréal Canadiens",
         "team2Title": "Anaheim Ducks",
-        "streamLink": "TSN2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -796,7 +796,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3679/image",
         "team1Title": "New York Islanders",
         "team2Title": "Calgary Flames",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -816,7 +816,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/257523/image",
         "team1Title": "Ottawa Senators",
         "team2Title": "Vegas Golden Knights",
-        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -826,7 +826,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3681/image",
         "team1Title": "Winnipeg Jets",
         "team2Title": "Chicago Blackhawks",
-        "streamLink": "TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -836,7 +836,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/66362/image",
         "team1Title": "Iowa Hawkeyes",
         "team2Title": "Iowa State Cyclones",
-        "streamLink": "FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -906,7 +906,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/7044/image",
         "team1Title": "Sporting FC",
         "team2Title": "CS Cartaginés",
-        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -936,7 +936,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3705/image",
         "team1Title": "Vancouver Canucks",
         "team2Title": "Nashville Predators",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -946,7 +946,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3691/image",
         "team1Title": "Seattle Kraken",
         "team2Title": "Washington Capitals",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -956,7 +956,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3426/image",
         "team1Title": "Sacramento Kings",
         "team2Title": "Minnesota Timberwolves",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -996,7 +996,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/174106/image",
         "team1Title": "Adelaide United",
         "team2Title": "Sydney FC",
-        "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1016,7 +1016,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/174102/image",
         "team1Title": "Western Sydney Wanderers",
         "team2Title": "Newcastle Jets",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1026,7 +1026,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/371682/image",
         "team1Title": "Adelaide United",
         "team2Title": "Macarthur FC",
-        "streamLink": "TNT3UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1036,7 +1036,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/42210/image",
         "team1Title": "Perth Glory",
         "team2Title": "Melbourne City",
-        "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1046,7 +1046,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/56023/image",
         "team1Title": "Al-Qadsiah",
         "team2Title": "Al-Fateh",
-        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "streamLink": "",
         "isHot": false
     }
 ]
