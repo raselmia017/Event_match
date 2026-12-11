@@ -60,26 +60,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Liga MX, Apertura",
-        "matchTime": "2026-12-11 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1947/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1938/image",
-        "team1Title": "Cruz Azul",
-        "team2Title": "CD Guadalajara",
-        "streamLink": "TUDN MEXICO FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|drmScheme=clearkey&drmLicense=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411,) CANAL5 MX+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Primera División, Apertura",
-        "matchTime": "2026-12-11 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/262906/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7044/image",
-        "team1Title": "Sporting FC",
-        "team2Title": "CS Cartaginés",
-        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-11 08:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3416/image",
@@ -226,7 +206,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/56023/image",
         "team1Title": "Al-Qadsiah",
         "team2Title": "Al-Fateh",
-        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1047,6 +1027,26 @@
         "team1Title": "Milwaukee Bucks",
         "team2Title": "Toronto Raptors",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga MX, Apertura",
+        "matchTime": "2026-12-11 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1947/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1938/image",
+        "team1Title": "Cruz Azul",
+        "team2Title": "CD Guadalajara",
+        "streamLink": "TUDN MEXICO FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|drmScheme=clearkey&drmLicense=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411,) CANAL5 MX+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Primera División, Apertura",
+        "matchTime": "2026-12-11 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/262906/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7044/image",
+        "team1Title": "Sporting FC",
+        "team2Title": "CS Cartaginés",
+        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
         "isHot": false
     }
 ]
