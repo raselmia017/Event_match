@@ -20,16 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | A-League Women",
-        "matchTime": "2026-12-11 11:50:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/174076/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/174106/image",
-        "team1Title": "Adelaide United",
-        "team2Title": "Sydney FC",
-        "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Test Trans-Tasman Trophy",
         "matchTime": "2026-12-11 08:20:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
@@ -106,7 +96,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/56023/image",
         "team1Title": "Al-Qadsiah",
         "team2Title": "Al-Fateh",
-        "streamLink": "",
+        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
         "isHot": false
     },
     {
@@ -1047,6 +1037,16 @@
         "team1Title": "Los Angeles Clippers",
         "team2Title": "Houston Rockets",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | A-League Women",
+        "matchTime": "2026-12-11 11:50:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/174076/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/174106/image",
+        "team1Title": "Adelaide United",
+        "team2Title": "Sydney FC",
+        "streamLink": "TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
         "isHot": false
     }
 ]
