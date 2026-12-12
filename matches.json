@@ -1690,36 +1690,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
-        "matchTime": "2026-12-12 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6362/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3053/image",
-        "team1Title": "Alanyaspor",
-        "team2Title": "Samsunspor",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga 2",
-        "matchTime": "2026-12-12 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2845/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2869/image",
-        "team1Title": "Leganés",
-        "team2Title": "AD Ceuta",
-        "streamLink": "PlayZ TV LIVE,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga",
-        "matchTime": "2026-12-12 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2849/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2885/image",
-        "team1Title": "Levante UD",
-        "team2Title": "Deportivo Alavés",
-        "streamLink": "beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
-        "isHot": false
-    },
-    {
         "eventTitle": "SPORTS | Watch all the action from AfrAsia Bank Mauritius Open Day 2, LIVE on Sony LIV.",
         "matchTime": "Live at 2 PM BDT",
         "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.10c0c8a4-32f2-431d-b772-0a665552ccca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
