@@ -50,62 +50,12 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-12 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/23400/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34313/image",
-        "team1Title": "Al-Nassr",
-        "team2Title": "Al-Shabab",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
         "eventTitle": "RUGBY | European Rugby Challenge Cup",
         "matchTime": "2026-12-12 23:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/21798/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/52812/image",
         "team1Title": "Benetton Treviso",
         "team2Title": "Lyon Olympique Universitaire",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-12-12 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2527/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2674/image",
-        "team1Title": "Borussia M'gladbach",
-        "team2Title": "Eintracht Frankfurt",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga",
-        "matchTime": "2026-12-12 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2830/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2817/image",
-        "team1Title": "Málaga CF",
-        "team2Title": "FC Barcelona",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-12 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/17/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/38/image",
-        "team1Title": "Manchester City",
-        "team2Title": "Chelsea",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga 2",
-        "matchTime": "2026-12-12 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2851/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/24360/image",
-        "team1Title": "Real Oviedo",
-        "team2Title": "Real Sociedad B",
         "streamLink": "",
         "isHot": true
     },
@@ -160,16 +110,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "SPORTS | Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
-        "matchTime": "10:20 AM BDT",
-        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "team1Title": "Pakistan vs Thailand - 11 Dec 2026",
-        "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | 2. Bundesliga",
         "matchTime": "2026-12-13 01:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2595/image",
@@ -177,7 +117,7 @@
         "team1Title": "SG Dynamo Dresden",
         "team2Title": "Energie Cottbus",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Ligue 1",
@@ -187,7 +127,7 @@
         "team1Title": "Angers",
         "team2Title": "RC Strasbourg",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Serie A",
@@ -197,7 +137,7 @@
         "team1Title": "Como",
         "team2Title": "Bologna",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Ligue 1",
@@ -207,7 +147,7 @@
         "team1Title": "Le Havre",
         "team2Title": "Le Mans",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Ligue 1",
@@ -217,7 +157,7 @@
         "team1Title": "OGC Nice",
         "team2Title": "RC Lens",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Ligue 1",
@@ -227,7 +167,7 @@
         "team1Title": "Stade Brestois",
         "team2Title": "Troyes",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
@@ -237,7 +177,7 @@
         "team1Title": "PEC Zwolle",
         "team2Title": "Excelsior",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | LaLiga",
@@ -247,7 +187,7 @@
         "team1Title": "Real Betis",
         "team2Title": "Real Racing Club",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | LaLiga 2",
@@ -257,7 +197,17 @@
         "team1Title": "UD Las Palmas",
         "team2Title": "Celta Fortuna",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
+    },
+    {
+        "eventTitle": "SPORTS | Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
+        "matchTime": "10:20 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Pakistan vs Thailand - 11 Dec 2026",
+        "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
+        "streamLink": "",
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Liga Portugal Betclic",
@@ -1370,22 +1320,52 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Serie A",
-        "matchTime": "2026-12-12 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2689/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2793/image",
-        "team1Title": "Lecce",
-        "team2Title": "Sassuolo",
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-12 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/23400/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34313/image",
+        "team1Title": "Al-Nassr",
+        "team2Title": "Al-Shabab",
         "streamLink": "",
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | FIFA Intercontinental Cup",
-        "matchTime": "2026-12-12 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1963/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/7665/image",
-        "team1Title": "Palmeiras",
-        "team2Title": "Mamelodi Sundowns",
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-12 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2527/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2674/image",
+        "team1Title": "Borussia M'gladbach",
+        "team2Title": "Eintracht Frankfurt",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga",
+        "matchTime": "2026-12-12 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2830/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2817/image",
+        "team1Title": "Málaga CF",
+        "team2Title": "FC Barcelona",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-12 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/17/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/38/image",
+        "team1Title": "Manchester City",
+        "team2Title": "Chelsea",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-12-12 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2851/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/24360/image",
+        "team1Title": "Real Oviedo",
+        "team2Title": "Real Sociedad B",
         "streamLink": "",
         "isHot": false
     },
