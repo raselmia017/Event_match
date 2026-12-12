@@ -1,15 +1,5 @@
 [
     {
-        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
-        "matchTime": "2026-12-13 02:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3001/image",
-        "team1Title": "Gil Vicente",
-        "team2Title": "Sporting CP",
-        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "BOXING | UFC",
         "matchTime": "2026-12-13 04:00:55",
         "team1Logo": "https://img.sofascore.com/api/v1/team/461781/image",
@@ -17,6 +7,16 @@
         "team1Title": "C. Oliveira",
         "team2Title": "D. Lopes",
         "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/61pvjlznzc/out/v1/46f0da09d2bc42fead033b5743218008/cenc.mpd|drmScheme=clearkey&drmLicense=89254126d4d791c60652a59e70dcffe4:223bde6ccce31b260323c36bd4cb751f,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) UFC LIVE - AQ,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8,) CRICFy LIVE,,https://admin2.formaturamaxi.com.br/para.m3u8,) SportsNet - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ccupb3gevq/out/v1/d9d54c61efab463981d1a7d04ceeb44c/cenc.mpd|drmScheme=clearkey&drmLicense=60de674d9db66df9ba090e06871d3554:18071eac168232fc3d45549049c1de6b,) UFC TV - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd|drmScheme=clearkey&drmLicense=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47",
+        "isHot": true
+    },
+    {
+        "eventTitle": "CRICKET | Twenty20 International Women",
+        "matchTime": "2026-12-13 04:30:24",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/213120/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187808/image",
+        "team1Title": "West Indies Women",
+        "team2Title": "Pakistan Women",
+        "streamLink": "FANCODE 1 - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) FANCODE 2 - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
         "isHot": true
     },
     {
@@ -28,16 +28,6 @@
         "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
         "streamLink": "",
         "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | Twenty20 International Women",
-        "matchTime": "2026-12-13 04:30:24",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/213120/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187808/image",
-        "team1Title": "West Indies Women",
-        "team2Title": "Pakistan Women",
-        "streamLink": "FANCODE 1 - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) FANCODE 2 - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-        "isHot": false
     },
     {
         "eventTitle": "CRICKET | Trans-Tasman Trophy",
@@ -650,33 +640,13 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
-        "matchTime": "2026-12-13 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2971/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2967/image",
-        "team1Title": "PEC Zwolle",
-        "team2Title": "Excelsior",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga",
-        "matchTime": "2026-12-13 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2816/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2835/image",
-        "team1Title": "Real Betis",
-        "team2Title": "Real Racing Club",
-        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xjmhkbohib/out/v1/f3a5b3217dd84f79ad10dfc65821810b/cenc.mpd|drmScheme=clearkey&drmLicense=5f64bac4703a61723c596eed1bc5cf7f:5f5f0033db4eaa1ab0ca6633c7f8e98e,) beIN ENGLISH - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) ESPN DEPORTES - AQ,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) HD,,https://hlsdemo2.furcaloid.com/live/00586324.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga 2",
-        "matchTime": "2026-12-13 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6577/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/24336/image",
-        "team1Title": "UD Las Palmas",
-        "team2Title": "Celta Fortuna",
-        "streamLink": "CRICFy LIVE,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
+        "matchTime": "2026-12-13 02:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3001/image",
+        "team1Title": "Gil Vicente",
+        "team2Title": "Sporting CP",
+        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
         "isHot": false
     },
     {
