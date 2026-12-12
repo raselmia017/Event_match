@@ -1,15 +1,5 @@
 [
     {
-        "eventTitle": "MIXED MARTIAL ARTS | BKFC 97",
-        "matchTime": "2026-12-12 06:00:00",
-        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSrCV3GrmHUXSGDmU8Tr8RxNOSDnAYcHW6L7rHDYYNbScc9A7xDP-qEvG&s=10",
-        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSrCV3GrmHUXSGDmU8Tr8RxNOSDnAYcHW6L7rHDYYNbScc9A7xDP-qEvG&s=10",
-        "team1Title": "BKFC",
-        "team2Title": "BKFC",
-        "streamLink": "FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd|drmScheme=clearkey&drmLicense=fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Trans-Tasman Trophy",
         "matchTime": "2026-12-12 08:20:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
@@ -1757,6 +1747,16 @@
         "team1Title": "Jack Paul",
         "team2Title": "Cedric Doumbe",
         "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "MIXED MARTIAL ARTS | BKFC 97",
+        "matchTime": "2026-12-12 06:00:00",
+        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSrCV3GrmHUXSGDmU8Tr8RxNOSDnAYcHW6L7rHDYYNbScc9A7xDP-qEvG&s=10",
+        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSrCV3GrmHUXSGDmU8Tr8RxNOSDnAYcHW6L7rHDYYNbScc9A7xDP-qEvG&s=10",
+        "team1Title": "BKFC",
+        "team2Title": "BKFC",
+        "streamLink": "FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd|drmScheme=clearkey&drmLicense=fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681",
         "isHot": false
     },
     {
