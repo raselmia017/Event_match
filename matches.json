@@ -20,26 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "RUGBY | European Rugby Champions Cup",
-        "matchTime": "2026-12-12 21:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4193/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5753/image",
-        "team1Title": "Leicester Tigers",
-        "team2Title": "ASM Clermont Auvergne",
-        "streamLink": "PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
-        "isHot": true
-    },
-    {
-        "eventTitle": "RUGBY | European Rugby Champions Cup",
-        "matchTime": "2026-12-12 21:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/5754/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/245501/image",
-        "team1Title": "Montpellier Hérault Rugby",
-        "team2Title": "Vodacom Bulls XV",
-        "streamLink": "PREMIER RUGBY AQ,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd|drmScheme=clearkey&drmLicense=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4",
-        "isHot": true
-    },
-    {
         "eventTitle": "MIXED MARTIAL ARTS | PFL Africa",
         "matchTime": "2026-12-12 22:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
@@ -47,16 +27,6 @@
         "team1Title": "Boris Esperanca",
         "team2Title": "David Samuel",
         "streamLink": "AD SPORTS EN/AR - AQ,,https://sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd|drmScheme=clearkey&drmLicense=117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
-        "matchTime": "2026-12-12 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7040/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3061/image",
-        "team1Title": "Eyüpspor",
-        "team2Title": "Galatasaray",
-        "streamLink": "",
         "isHot": true
     },
     {
@@ -180,16 +150,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "SPORTS | Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
-        "matchTime": "10:20 AM BDT",
-        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "team1Title": "Pakistan vs Thailand - 11 Dec 2026",
-        "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
         "eventTitle": "HOCKEY | NHL",
         "matchTime": "2026-12-13 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3677/image",
@@ -197,7 +157,7 @@
         "team1Title": "Boston Bruins",
         "team2Title": "New Jersey Devils",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -207,7 +167,7 @@
         "team1Title": "Columbus Blue Jackets",
         "team2Title": "Montréal Canadiens",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Liga Portugal Betclic",
@@ -217,7 +177,7 @@
         "team1Title": "CS Marítimo",
         "team2Title": "Rio Ave",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | European Cup of Nations",
@@ -227,7 +187,17 @@
         "team1Title": "Hungary",
         "team2Title": "Ukraine",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
+    },
+    {
+        "eventTitle": "SPORTS | Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
+        "matchTime": "10:20 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Pakistan vs Thailand - 11 Dec 2026",
+        "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
+        "streamLink": "",
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | 2. Bundesliga",
@@ -1430,33 +1400,33 @@
         "isHot": false
     },
     {
-        "eventTitle": "DARTS | Darts Live - WM",
-        "matchTime": "2026-12-12 18:45:00",
-        "team1Logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "team2Logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "team1Title": "Darts",
-        "team2Title": "Darts",
-        "streamLink": "SPORT 1 DE AQ,,https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|drmScheme=clearkey&drmLicense=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0",
+        "eventTitle": "RUGBY | European Rugby Champions Cup",
+        "matchTime": "2026-12-12 21:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4193/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5753/image",
+        "team1Title": "Leicester Tigers",
+        "team2Title": "ASM Clermont Auvergne",
+        "streamLink": "PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | LaLiga 2",
+        "eventTitle": "RUGBY | European Rugby Champions Cup",
         "matchTime": "2026-12-12 21:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4488/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/24335/image",
-        "team1Title": "Cádiz",
-        "team2Title": "CE Sabadell",
-        "streamLink": "PlayZ TV LIVE,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5754/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/245501/image",
+        "team1Title": "Montpellier Hérault Rugby",
+        "team2Title": "Vodacom Bulls XV",
+        "streamLink": "PREMIER RUGBY AQ,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd|drmScheme=clearkey&drmLicense=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4",
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | LaLiga",
-        "matchTime": "2026-12-12 21:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2819/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2818/image",
-        "team1Title": "Villarreal",
-        "team2Title": "Rayo Vallecano",
-        "streamLink": "beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) D Sports ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) ESPN DEPORTES - AQ,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-12 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7040/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3061/image",
+        "team1Title": "Eyüpspor",
+        "team2Title": "Galatasaray",
+        "streamLink": "",
         "isHot": false
     },
     {
