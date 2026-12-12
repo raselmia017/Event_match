@@ -40,6 +40,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "CRICKET | Big Bash League",
+        "matchTime": "2026-12-12 16:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187761/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187735/image",
+        "team1Title": "Melbourne Renegades",
+        "team2Title": "Perth Scorchers",
+        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) WILLOW S2 - AQ,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) EUROSPORTS - AQ,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "SPORTS | Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
         "matchTime": "10:20 AM BDT",
         "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
@@ -48,16 +58,6 @@
         "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
         "streamLink": "",
         "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | Big Bash League",
-        "matchTime": "2026-12-12 16:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187761/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187735/image",
-        "team1Title": "Melbourne Renegades",
-        "team2Title": "Perth Scorchers",
-        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) WILLOW S2 - AQ,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) EUROSPORTS - AQ,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-        "isHot": false
     },
     {
         "eventTitle": "FOOTBALL | 2. Bundesliga",
