@@ -86,7 +86,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5968/image",
         "team1Title": "Central Coast Mariners",
         "team2Title": "Brisbane Roar",
-        "streamLink": "",
+        "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
         "isHot": false
     },
     {
@@ -550,6 +550,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "HOCKEY | Euro Hockey Tour",
+        "matchTime": "2026-12-12 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5734/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5730/image",
+        "team1Title": "Switzerland",
+        "team2Title": "Czechia",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Saudi Pro League",
         "matchTime": "2026-12-12 23:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/23400/image",
@@ -600,12 +610,42 @@
         "isHot": false
     },
     {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3677/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3704/image",
+        "team1Title": "Boston Bruins",
+        "team2Title": "New Jersey Devils",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3683/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3690/image",
+        "team1Title": "Columbus Blue Jackets",
+        "team2Title": "Montréal Canadiens",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Liga Portugal Betclic",
         "matchTime": "2026-12-13 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3007/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3036/image",
         "team1Title": "CS Marítimo",
         "team2Title": "Rio Ave",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | European Cup of Nations",
+        "matchTime": "2026-12-13 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7053/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5915/image",
+        "team1Title": "Hungary",
+        "team2Title": "Ukraine",
         "streamLink": "",
         "isHot": false
     },
@@ -710,12 +750,52 @@
         "isHot": false
     },
     {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 02:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3689/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3676/image",
+        "team1Title": "Minnesota Wild",
+        "team2Title": "Winnipeg Jets",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 02:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3694/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3697/image",
+        "team1Title": "Tampa Bay Lightning",
+        "team2Title": "Pittsburgh Penguins",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-13 04:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3415/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3410/image",
+        "team1Title": "Memphis Grizzlies",
+        "team2Title": "Milwaukee Bucks",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | MLS",
         "matchTime": "2026-12-13 05:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2511/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/404108/image",
         "team1Title": "New England Revolution",
         "team2Title": "Charlotte FC",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3678/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3675/image",
+        "team1Title": "Buffalo Sabres",
+        "team2Title": "Anaheim Ducks",
         "streamLink": "",
         "isHot": false
     },
@@ -730,6 +810,116 @@
         "isHot": false
     },
     {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3681/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/530472/image",
+        "team1Title": "Chicago Blackhawks",
+        "team2Title": "Utah Mammoth",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3685/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3687/image",
+        "team1Title": "Detroit Red Wings",
+        "team2Title": "Florida Panthers",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3700/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3686/image",
+        "team1Title": "Ottawa Senators",
+        "team2Title": "Edmonton Oilers",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3693/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/257523/image",
+        "team1Title": "Toronto Maple Leafs",
+        "team2Title": "Vegas Golden Knights",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-13 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3431/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3430/image",
+        "team1Title": "Washington Wizards",
+        "team2Title": "Charlotte Hornets",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-13 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3420/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3437/image",
+        "team1Title": "Philadelphia 76ers",
+        "team2Title": "Orlando Magic",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-13 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3432/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3428/image",
+        "team1Title": "Cleveland Cavaliers",
+        "team2Title": "Golden State Warriors",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3684/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3695/image",
+        "team1Title": "Dallas Stars",
+        "team2Title": "St. Louis Blues",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-13 07:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3435/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3421/image",
+        "team1Title": "Miami Heat",
+        "team2Title": "New York Knicks",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3682/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3691/image",
+        "team1Title": "Colorado Avalanche",
+        "team2Title": "Washington Capitals",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-13 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3416/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3426/image",
+        "team1Title": "Phoenix Suns",
+        "team2Title": "Minnesota Timberwolves",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | MLS",
         "matchTime": "2026-12-13 08:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/22010/image",
@@ -740,12 +930,62 @@
         "isHot": false
     },
     {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-13 08:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3434/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3417/image",
+        "team1Title": "Utah Jazz",
+        "team2Title": "Denver Nuggets",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3688/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3692/image",
+        "team1Title": "Los Angeles Kings",
+        "team2Title": "Vancouver Canucks",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-13 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3414/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3423/image",
+        "team1Title": "Portland Trail Blazers",
+        "team2Title": "Atlanta Hawks",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-13 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/381707/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3705/image",
+        "team1Title": "Seattle Kraken",
+        "team2Title": "Nashville Predators",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "CRICKET | Only Youth Test",
         "matchTime": "2026-12-13 10:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/213104/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/213107/image",
         "team1Title": "Pakistan Under-19",
         "team2Title": "England Under-19",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | A-League Men",
+        "matchTime": "2026-12-13 14:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/72926/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7568/image",
+        "team1Title": "Western Sydney Wanderers",
+        "team2Title": "Wellington Phoenix",
         "streamLink": "",
         "isHot": false
     },
@@ -770,6 +1010,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-13 16:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3065/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/7802/image",
+        "team1Title": "Kocaelispor",
+        "team2Title": "Gençlerbirliği",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
         "matchTime": "2026-12-13 17:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2952/image",
@@ -790,6 +1040,26 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-13 17:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/174600/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/40655/image",
+        "team1Title": "Mumbai City FC",
+        "team2Title": "East Bengal FC",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Women's Super League",
+        "matchTime": "2026-12-13 18:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/234204/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/142658/image",
+        "team1Title": "Crystal Palace",
+        "team2Title": "Manchester City",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Women's Super League",
         "matchTime": "2026-12-13 18:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/234204/image",
@@ -806,6 +1076,26 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/266376/image",
         "team1Title": "Manchester United",
         "team2Title": "Brighton",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Women's Super League",
+        "matchTime": "2026-12-13 18:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/301455/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/266376/image",
+        "team1Title": "Manchester United",
+        "team2Title": "Brighton",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-13 18:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2348/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2351/image",
+        "team1Title": "St. Johnstone",
+        "team2Title": "Rangers",
         "streamLink": "",
         "isHot": false
     },
@@ -890,12 +1180,42 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-13 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3064/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3086/image",
+        "team1Title": "Çaykur Rizespor",
+        "team2Title": "Başakşehir FK",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | LaLiga 2",
         "matchTime": "2026-12-13 19:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2839/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/2852/image",
         "team1Title": "Eibar",
         "team2Title": "Sporting Gijón",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-12-13 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2839/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2852/image",
+        "team1Title": "Eibar",
+        "team2Title": "Sporting Gijón",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-13 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3054/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3085/image",
+        "team1Title": "Göztepe",
+        "team2Title": "Konyaspor",
         "streamLink": "",
         "isHot": false
     },
@@ -926,6 +1246,456 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2959/image",
         "team1Title": "FC Groningen",
         "team2Title": "Feyenoord",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
+        "matchTime": "2026-12-13 19:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2951/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2959/image",
+        "team1Title": "FC Groningen",
+        "team2Title": "Feyenoord",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-13 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/42/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/60/image",
+        "team1Title": "Arsenal",
+        "team2Title": "Bournemouth",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Women's Super League",
+        "matchTime": "2026-12-13 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/66766/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/66774/image",
+        "team1Title": "Birmingham City W.F.C.",
+        "team2Title": "Liverpool FC",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-13 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/30/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/48/image",
+        "team1Title": "Brighton & Hove Albion",
+        "team2Title": "Everton",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-13 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/40078/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/174594/image",
+        "team1Title": "Churchill Brothers SC",
+        "team2Title": "FC Goa",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-13 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2697/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2696/image",
+        "team1Title": "Inter",
+        "team2Title": "Torino",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-13 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/92/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/263/image",
+        "team1Title": "Lincoln City",
+        "team2Title": "Norwich City",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Ligue 1",
+        "matchTime": "2026-12-13 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1656/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1643/image",
+        "team1Title": "Lorient",
+        "team2Title": "LOSC Lille",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-13 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/41/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/14/image",
+        "team1Title": "Sunderland",
+        "team2Title": "Nottingham Forest",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Women's Super League",
+        "matchTime": "2026-12-13 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/297802/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/266375/image",
+        "team1Title": "West Ham",
+        "team2Title": "Aston Villa",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-13 20:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2556/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2538/image",
+        "team1Title": "1. FSV Mainz 05",
+        "team2Title": "SC Freiburg",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-13 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2352/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2354/image",
+        "team1Title": "Celtic",
+        "team2Title": "Hibernian",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-13 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2353/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2346/image",
+        "team1Title": "Heart of Midlothian",
+        "team2Title": "Motherwell",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga",
+        "matchTime": "2026-12-13 21:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2832/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2825/image",
+        "team1Title": "Deportivo de A Coruña",
+        "team2Title": "Athletic Club",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-12-13 21:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/33779/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/24264/image",
+        "team1Title": "Granada",
+        "team2Title": "Girona FC",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
+        "matchTime": "2026-12-13 21:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/36365/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3013/image",
+        "team1Title": "Casa Pia",
+        "team2Title": "CD Nacional",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
+        "matchTime": "2026-12-13 21:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3014/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/49531/image",
+        "team1Title": "Moreirense",
+        "team2Title": "Famalicão",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
+        "matchTime": "2026-12-13 21:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2950/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2962/image",
+        "team1Title": "AZ Alkmaar",
+        "team2Title": "NEC Nijmegen",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Eliteserien",
+        "matchTime": "2026-12-13 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/656/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/822/image",
+        "team1Title": "Bodø/Glimt",
+        "team2Title": "Sarpsborg 08",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-13 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3052/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3051/image",
+        "team1Title": "Fenerbahçe",
+        "team2Title": "Trabzonspor",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Eliteserien",
+        "matchTime": "2026-12-13 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/664/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/660/image",
+        "team1Title": "Lillestrøm SK",
+        "team2Title": "Tromsø IL",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Trendyol 1.Lig",
+        "matchTime": "2026-12-13 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4952/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3055/image",
+        "team1Title": "Sarıyer",
+        "team2Title": "Bursaspor",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Eliteserien",
+        "matchTime": "2026-12-13 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1159/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/677/image",
+        "team1Title": "SK Brann",
+        "team2Title": "Aalesunds FK",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | U17 World Championship",
+        "matchTime": "2026-12-13 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22479/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/22616/image",
+        "team1Title": "Spain U17",
+        "team2Title": "Italy U17",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Eliteserien",
+        "matchTime": "2026-12-13 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1164/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/666/image",
+        "team1Title": "Viking FK",
+        "team2Title": "HamKam",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Ligue 1",
+        "matchTime": "2026-12-13 22:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1658/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1653/image",
+        "team1Title": "Stade Rennais",
+        "team2Title": "AS Monaco",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-13 22:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/11/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/40/image",
+        "team1Title": "Coventry City",
+        "team2Title": "Aston Villa",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-13 22:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2569/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2672/image",
+        "team1Title": "TSG Hoffenheim",
+        "team2Title": "FC Bayern München",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Stoiximan Super League",
+        "matchTime": "2026-12-13 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3250/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/267459/image",
+        "team1Title": "AEK Athens",
+        "team2Title": "NPS Volos",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-13 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2690/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2693/image",
+        "team1Title": "Parma",
+        "team2Title": "Fiorentina",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Czech First League",
+        "matchTime": "2026-12-13 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2216/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2219/image",
+        "team1Title": "SK Slavia Praha",
+        "team2Title": "FC Slovan Liberec",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-12-13 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2850/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5067/image",
+        "team1Title": "Córdoba",
+        "team2Title": "CD Castellón",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-12-13 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2826/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2854/image",
+        "team1Title": "Mallorca",
+        "team2Title": "Burgos Club de Fútbol",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga",
+        "matchTime": "2026-12-13 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2824/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2859/image",
+        "team1Title": "Real Sociedad",
+        "team2Title": "Getafe",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
+        "matchTime": "2026-12-14 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3009/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/190328/image",
+        "team1Title": "Vitória SC",
+        "team2Title": "FC Alverca",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-14 00:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2534/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2681/image",
+        "team1Title": "SV Werder Bremen",
+        "team2Title": "Bayer 04 Leverkusen",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
+        "matchTime": "2026-12-14 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2953/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2970/image",
+        "team1Title": "AFC Ajax",
+        "team2Title": "SC Cambuur",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-14 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/35/image",
+        "team1Title": "Crystal Palace",
+        "team2Title": "Manchester United",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Ligue 1",
+        "matchTime": "2026-12-14 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1649/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1641/image",
+        "team1Title": "Olympique Lyonnais",
+        "team2Title": "Olympique de Marseille",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-14 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2714/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2692/image",
+        "team1Title": "SSC Napoli",
+        "team2Title": "AC Milan",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga",
+        "matchTime": "2026-12-14 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2829/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2820/image",
+        "team1Title": "Real Madrid",
+        "team2Title": "Osasuna",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-12-14 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2831/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2822/image",
+        "team1Title": "Real Valladolid",
+        "team2Title": "CD Tenerife",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
+        "matchTime": "2026-12-14 02:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3002/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3035/image",
+        "team1Title": "FC Porto",
+        "team2Title": "CF Estrela Amadora",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | International Friendly Games",
+        "matchTime": "2026-12-14 02:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4724/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4769/image",
+        "team1Title": "USA",
+        "team2Title": "Jamaica",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga MX, Apertura",
+        "matchTime": "2026-12-14 08:05:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1938/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1947/image",
+        "team1Title": "CD Guadalajara",
+        "team2Title": "Cruz Azul",
         "streamLink": "",
         "isHot": false
     },
