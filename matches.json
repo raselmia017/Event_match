@@ -50,26 +50,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "RUGBY | European Rugby Challenge Cup",
-        "matchTime": "2026-12-12 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/21798/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/52812/image",
-        "team1Title": "Benetton Treviso",
-        "team2Title": "Lyon Olympique Universitaire",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "RUGBY | European Rugby Challenge Cup",
-        "matchTime": "2026-12-12 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4187/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4205/image",
-        "team1Title": "Sharks",
-        "team2Title": "Scarlets",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
         "eventTitle": "HOCKEY | NHL",
         "matchTime": "2026-12-13 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3677/image",
@@ -190,16 +170,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "SPORTS | Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
-        "matchTime": "10:20 AM BDT",
-        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "team1Title": "Pakistan vs Thailand - 11 Dec 2026",
-        "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Liga Portugal Betclic",
         "matchTime": "2026-12-13 02:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
@@ -207,7 +177,7 @@
         "team1Title": "Gil Vicente",
         "team2Title": "Sporting CP",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -217,7 +187,7 @@
         "team1Title": "Minnesota Wild",
         "team2Title": "Winnipeg Jets",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -227,7 +197,17 @@
         "team1Title": "Tampa Bay Lightning",
         "team2Title": "Pittsburgh Penguins",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
+    },
+    {
+        "eventTitle": "SPORTS | Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
+        "matchTime": "10:20 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Pakistan vs Thailand - 11 Dec 2026",
+        "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
+        "streamLink": "",
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -1310,12 +1290,22 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
-        "matchTime": "2026-12-13 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3007/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3036/image",
-        "team1Title": "CS Marítimo",
-        "team2Title": "Rio Ave",
+        "eventTitle": "RUGBY | European Rugby Challenge Cup",
+        "matchTime": "2026-12-12 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/21798/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/52812/image",
+        "team1Title": "Benetton Treviso",
+        "team2Title": "Lyon Olympique Universitaire",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "RUGBY | European Rugby Challenge Cup",
+        "matchTime": "2026-12-12 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4187/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4205/image",
+        "team1Title": "Sharks",
+        "team2Title": "Scarlets",
         "streamLink": "",
         "isHot": false
     },
