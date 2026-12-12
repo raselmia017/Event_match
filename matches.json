@@ -20,26 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "RUGBY | European Rugby Champions Cup",
-        "matchTime": "2026-12-12 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4184/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4217/image",
-        "team1Title": "Fidelity ADT Lions",
-        "team2Title": "Stade Toulousain",
-        "streamLink": "PREMIER RUGBY AQ,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd|drmScheme=clearkey&drmLicense=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4",
-        "isHot": true
-    },
-    {
-        "eventTitle": "RUGBY | European Rugby Challenge Cup",
-        "matchTime": "2026-12-12 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/8082/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4201/image",
-        "team1Title": "Ospreys",
-        "team2Title": "Harlequin FC",
-        "streamLink": "PREMIER SPORTS AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
-        "isHot": true
-    },
-    {
         "eventTitle": "SNOOKER | Shoot Out 2026",
         "matchTime": "2026-12-12 19:00:00",
         "team1Logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
@@ -47,36 +27,6 @@
         "team1Title": "SNOOKER",
         "team2Title": "SNOOKER",
         "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd|drmScheme=clearkey&drmLicense=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408,) EUROSPORT EN - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd|drmScheme=clearkey&drmLicense=8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae,) EUROSPORT CZ - AQ,,https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": true
-    },
-    {
-        "eventTitle": "RUGBY | European Rugby Challenge Cup",
-        "matchTime": "2026-12-12 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4211/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5748/image",
-        "team1Title": "Ulster Rugby",
-        "team2Title": "Aviron Bayonnais",
-        "streamLink": "PREMIER SPORTS AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Serie A",
-        "matchTime": "2026-12-12 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2719/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2688/image",
-        "team1Title": "Cagliari",
-        "team2Title": "Venezia",
-        "streamLink": "Sport CZ - AQ,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Indian Super League",
-        "matchTime": "2026-12-12 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/494686/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/174602/image",
-        "team1Title": "Inter Kashi FC",
-        "team2Title": "NorthEast United FC",
-        "streamLink": "SONYLIV ENG - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262,) SONYLIV HIN - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262",
         "isHot": true
     },
     {
@@ -300,16 +250,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "SPORTS | Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
-        "matchTime": "10:20 AM BDT",
-        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-        "team1Title": "Pakistan vs Thailand - 11 Dec 2026",
-        "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
         "eventTitle": "MIXED MARTIAL ARTS | PFL Africa",
         "matchTime": "2026-12-12 22:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
@@ -317,7 +257,7 @@
         "team1Title": "Boris Esperanca",
         "team2Title": "David Samuel",
         "streamLink": "AD SPORTS EN/AR - AQ,,https://sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd|drmScheme=clearkey&drmLicense=117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Trendyol Süper Lig",
@@ -327,7 +267,7 @@
         "team1Title": "Eyüpspor",
         "team2Title": "Galatasaray",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "CRICKET | T20 International",
@@ -337,7 +277,7 @@
         "team1Title": "South Africa",
         "team2Title": "Bangladesh",
         "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd|drmScheme=clearkey&drmLicense=da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) TAPMAD - AQ [ASIA],,https://multiregion-asia-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd|drmScheme=clearkey&drmLicense=da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05,) A SPORTS - AQ,,https://live.msnetworks.net/a-sports/master.m3u8,) T SPORTS HD,,https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8,) WILLOW S2 - AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd|drmScheme=clearkey&drmLicense=75618c52b15ad78906145f950e5bc90c:dbbdd2ad2479bc2e942835c0ab833c49,) TAMASHA PRO AQ,,https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Ligue 1",
@@ -347,7 +287,17 @@
         "team1Title": "Paris Saint-Germain",
         "team2Title": "Paris FC",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
+    },
+    {
+        "eventTitle": "SPORTS | Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
+        "matchTime": "10:20 AM BDT",
+        "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team2Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+        "team1Title": "Pakistan vs Thailand - 11 Dec 2026",
+        "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
+        "streamLink": "",
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Serie A",
@@ -1687,6 +1637,56 @@
         "team1Title": "Jack Paul",
         "team2Title": "Cedric Doumbe",
         "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "RUGBY | European Rugby Champions Cup",
+        "matchTime": "2026-12-12 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4184/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4217/image",
+        "team1Title": "Fidelity ADT Lions",
+        "team2Title": "Stade Toulousain",
+        "streamLink": "PREMIER RUGBY AQ,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd|drmScheme=clearkey&drmLicense=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4",
+        "isHot": false
+    },
+    {
+        "eventTitle": "RUGBY | European Rugby Challenge Cup",
+        "matchTime": "2026-12-12 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/8082/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4201/image",
+        "team1Title": "Ospreys",
+        "team2Title": "Harlequin FC",
+        "streamLink": "PREMIER SPORTS AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+        "isHot": false
+    },
+    {
+        "eventTitle": "RUGBY | European Rugby Challenge Cup",
+        "matchTime": "2026-12-12 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4211/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5748/image",
+        "team1Title": "Ulster Rugby",
+        "team2Title": "Aviron Bayonnais",
+        "streamLink": "PREMIER SPORTS AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-12 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2719/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2688/image",
+        "team1Title": "Cagliari",
+        "team2Title": "Venezia",
+        "streamLink": "Sport CZ - AQ,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-12 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/494686/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/174602/image",
+        "team1Title": "Inter Kashi FC",
+        "team2Title": "NorthEast United FC",
+        "streamLink": "SONYLIV ENG - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262,) SONYLIV HIN - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262",
         "isHot": false
     },
     {
