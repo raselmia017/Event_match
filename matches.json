@@ -20,16 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
-        "matchTime": "2026-12-12 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6362/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3053/image",
-        "team1Title": "Alanyaspor",
-        "team2Title": "Samsunspor",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
         "eventTitle": "RUGBY | European Rugby Champions Cup",
         "matchTime": "2026-12-12 19:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4184/image",
@@ -37,26 +27,6 @@
         "team1Title": "Fidelity ADT Lions",
         "team2Title": "Stade Toulousain",
         "streamLink": "PREMIER RUGBY AQ,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd|drmScheme=clearkey&drmLicense=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga 2",
-        "matchTime": "2026-12-12 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2845/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2869/image",
-        "team1Title": "Leganés",
-        "team2Title": "AD Ceuta",
-        "streamLink": "PlayZ TV LIVE,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga",
-        "matchTime": "2026-12-12 19:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2849/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2885/image",
-        "team1Title": "Levante UD",
-        "team2Title": "Deportivo Alavés",
-        "streamLink": "beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
         "isHot": true
     },
     {
@@ -170,6 +140,166 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-12 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/46/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/27/image",
+        "team1Title": "Blackburn Rovers",
+        "team2Title": "Derby County",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-12 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/61/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/45/image",
+        "team1Title": "Cardiff City",
+        "team2Title": "Southampton",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iftau1eokl/out/v1/dc618d225bfe44ceac0ae9b99f6c6354/cenc.mpd|drmScheme=clearkey&drmLicense=8e8fe2bbec998e71d1824fb61106d362:10f32b73f2c89b10a977f4fd22fb486e",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-12 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/47/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/74/image",
+        "team1Title": "Charlton Athletic",
+        "team2Title": "Swansea City",
+        "streamLink": "beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-12 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2349/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2359/image",
+        "team1Title": "Dundee United",
+        "team2Title": "St. Mirren",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-12 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2363/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2355/image",
+        "team1Title": "Falkirk FC",
+        "team2Title": "Aberdeen",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-12 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/43/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/50/image",
+        "team1Title": "Fulham",
+        "team2Title": "Brentford",
+        "streamLink": "Sky Sport Mix - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-12 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/32/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/39/image",
+        "team1Title": "Ipswich Town",
+        "team2Title": "Newcastle United",
+        "streamLink": "HD,,https://hlsdemo2.furcaloid.com/live/00584136.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-12 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/44/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34/image",
+        "team1Title": "Liverpool FC",
+        "team2Title": "Leeds United",
+        "streamLink": "HD STREAM,,https://hlsdemo2.furcaloid.com/live/00584135.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-12 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/9/image",
+        "team1Title": "Portsmouth",
+        "team2Title": "Birmingham City",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-12 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/15/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6/image",
+        "team1Title": "Sheffield United",
+        "team2Title": "Burnley",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yrnrsd9jtg/out/v1/ed2b260f840643108bb6308b9f6e9c7c/cenc.mpd|drmScheme=clearkey&drmLicense=f201ec2fbbc2f6a1dd52563ecbc3ca28:a39113269797ce6f7507fd73a766d717",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-12 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/37/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/58/image",
+        "team1Title": "West Ham United",
+        "team2Title": "Bristol City",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xul63bevxx/out/v1/35706f3a884b48fe8d976b7c00f35059/cenc.mpd|drmScheme=clearkey&drmLicense=f7fe542695defab3444ffd6d0f9f499b:a8388b934568655c12d7d37ddd56c0fb",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-12 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/25/image",
+        "team1Title": "Wolverhampton",
+        "team2Title": "Millwall",
+        "streamLink": "CBS SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-12-12 21:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4488/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/24335/image",
+        "team1Title": "Cádiz",
+        "team2Title": "CE Sabadell",
+        "streamLink": "PlayZ TV LIVE,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+        "isHot": true
+    },
+    {
+        "eventTitle": "RUGBY | European Rugby Champions Cup",
+        "matchTime": "2026-12-12 21:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4193/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5753/image",
+        "team1Title": "Leicester Tigers",
+        "team2Title": "ASM Clermont Auvergne",
+        "streamLink": "PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+        "isHot": true
+    },
+    {
+        "eventTitle": "RUGBY | European Rugby Champions Cup",
+        "matchTime": "2026-12-12 21:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5754/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/245501/image",
+        "team1Title": "Montpellier Hérault Rugby",
+        "team2Title": "Vodacom Bulls XV",
+        "streamLink": "PREMIER RUGBY AQ,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd|drmScheme=clearkey&drmLicense=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga",
+        "matchTime": "2026-12-12 21:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2819/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2818/image",
+        "team1Title": "Villarreal",
+        "team2Title": "Rayo Vallecano",
+        "streamLink": "beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) D Sports ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) ESPN DEPORTES - AQ,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+        "isHot": true
+    },
+    {
         "eventTitle": "SPORTS | Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
         "matchTime": "10:20 AM BDT",
         "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
@@ -180,183 +310,13 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/46/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/27/image",
-        "team1Title": "Blackburn Rovers",
-        "team2Title": "Derby County",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/61/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/45/image",
-        "team1Title": "Cardiff City",
-        "team2Title": "Southampton",
-        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iftau1eokl/out/v1/dc618d225bfe44ceac0ae9b99f6c6354/cenc.mpd|drmScheme=clearkey&drmLicense=8e8fe2bbec998e71d1824fb61106d362:10f32b73f2c89b10a977f4fd22fb486e",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/47/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/74/image",
-        "team1Title": "Charlton Athletic",
-        "team2Title": "Swansea City",
-        "streamLink": "beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Scottish Premiership",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2349/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2359/image",
-        "team1Title": "Dundee United",
-        "team2Title": "St. Mirren",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Scottish Premiership",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2363/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2355/image",
-        "team1Title": "Falkirk FC",
-        "team2Title": "Aberdeen",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/43/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/50/image",
-        "team1Title": "Fulham",
-        "team2Title": "Brentford",
-        "streamLink": "Sky Sport Mix - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/32/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/39/image",
-        "team1Title": "Ipswich Town",
-        "team2Title": "Newcastle United",
-        "streamLink": "HD,,https://hlsdemo2.furcaloid.com/live/00584136.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/44/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34/image",
-        "team1Title": "Liverpool FC",
-        "team2Title": "Leeds United",
-        "streamLink": "HD STREAM,,https://hlsdemo2.furcaloid.com/live/00584135.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/9/image",
-        "team1Title": "Portsmouth",
-        "team2Title": "Birmingham City",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/15/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6/image",
-        "team1Title": "Sheffield United",
-        "team2Title": "Burnley",
-        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yrnrsd9jtg/out/v1/ed2b260f840643108bb6308b9f6e9c7c/cenc.mpd|drmScheme=clearkey&drmLicense=f201ec2fbbc2f6a1dd52563ecbc3ca28:a39113269797ce6f7507fd73a766d717",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/37/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/58/image",
-        "team1Title": "West Ham United",
-        "team2Title": "Bristol City",
-        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xul63bevxx/out/v1/35706f3a884b48fe8d976b7c00f35059/cenc.mpd|drmScheme=clearkey&drmLicense=f7fe542695defab3444ffd6d0f9f499b:a8388b934568655c12d7d37ddd56c0fb",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/25/image",
-        "team1Title": "Wolverhampton",
-        "team2Title": "Millwall",
-        "streamLink": "CBS SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga 2",
-        "matchTime": "2026-12-12 21:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4488/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/24335/image",
-        "team1Title": "Cádiz",
-        "team2Title": "CE Sabadell",
-        "streamLink": "PlayZ TV LIVE,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
-        "isHot": false
-    },
-    {
-        "eventTitle": "RUGBY | European Rugby Champions Cup",
-        "matchTime": "2026-12-12 21:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4193/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5753/image",
-        "team1Title": "Leicester Tigers",
-        "team2Title": "ASM Clermont Auvergne",
-        "streamLink": "PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
-        "isHot": false
-    },
-    {
-        "eventTitle": "RUGBY | European Rugby Champions Cup",
-        "matchTime": "2026-12-12 21:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/5754/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/245501/image",
-        "team1Title": "Montpellier Hérault Rugby",
-        "team2Title": "Vodacom Bulls XV",
-        "streamLink": "PREMIER RUGBY AQ,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8vtcz6sg7o/out/v1/d663c09f7d744d55a1c4110a926baa5c/cenc.mpd|drmScheme=clearkey&drmLicense=941897bbc20f9d7b130aee8e246b3f25:f9552c2c90b7a192c71867c2b0baf3a4",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga",
-        "matchTime": "2026-12-12 21:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2819/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2818/image",
-        "team1Title": "Villarreal",
-        "team2Title": "Rayo Vallecano",
-        "streamLink": "beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) D Sports ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) ESPN DEPORTES - AQ,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
-        "matchTime": "2026-12-12 21:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4500/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3011/image",
-        "team1Title": "Estoril Praia",
-        "team2Title": "Santa Clara",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
         "eventTitle": "MIXED MARTIAL ARTS | PFL Africa",
         "matchTime": "2026-12-12 22:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
         "team2Logo": "https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
         "team1Title": "Boris Esperanca",
         "team2Title": "David Samuel",
-        "streamLink": "",
+        "streamLink": "AD SPORTS EN/AR - AQ,,https://sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd|drmScheme=clearkey&drmLicense=117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13,) TAPMAD - AQ,,https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
         "isHot": false
     },
     {
@@ -376,7 +336,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187744/image",
         "team1Title": "South Africa",
         "team2Title": "Bangladesh",
-        "streamLink": "",
+        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd|drmScheme=clearkey&drmLicense=da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) TAPMAD - AQ [ASIA],,https://multiregion-asia-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kszmhqvswj/out/v1/3335458c30b64de1a0fab00786f878bc/cenc.mpd|drmScheme=clearkey&drmLicense=da30de34e5e45b5d278f8edf9ae04a5f:bebf124f0f6586abd3383104cf66af05,) A SPORTS - AQ,,https://live.msnetworks.net/a-sports/master.m3u8,) T SPORTS HD,,https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8,) WILLOW S2 - AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd|drmScheme=clearkey&drmLicense=75618c52b15ad78906145f950e5bc90c:dbbdd2ad2479bc2e942835c0ab833c49,) TAMASHA PRO AQ,,https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8",
         "isHot": false
     },
     {
@@ -886,16 +846,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/417772/image",
         "team1Title": "United Arab Emirates",
         "team2Title": "Italy",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "CRICKET | Youth Test International - m",
-        "matchTime": "2026-12-13 10:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/213104/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/213107/image",
-        "team1Title": "Pakistan Under-19",
-        "team2Title": "England Under-19",
         "streamLink": "",
         "isHot": false
     },
@@ -1737,6 +1687,36 @@
         "team1Title": "Jack Paul",
         "team2Title": "Cedric Doumbe",
         "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-12 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6362/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3053/image",
+        "team1Title": "Alanyaspor",
+        "team2Title": "Samsunspor",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-12-12 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2845/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2869/image",
+        "team1Title": "Leganés",
+        "team2Title": "AD Ceuta",
+        "streamLink": "PlayZ TV LIVE,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | LaLiga",
+        "matchTime": "2026-12-12 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2849/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2885/image",
+        "team1Title": "Levante UD",
+        "team2Title": "Deportivo Alavés",
+        "streamLink": "beIN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
         "isHot": false
     },
     {
