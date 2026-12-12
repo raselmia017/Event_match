@@ -1760,26 +1760,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-12 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3696/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3688/image",
-        "team1Title": "San Jose Sharks",
-        "team2Title": "Los Angeles Kings",
-        "streamLink": "PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) NOVA SPORT CZ AQ,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | A-League Men",
-        "matchTime": "2026-12-12 10:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/800224/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5971/image",
-        "team1Title": "Auckland FC",
-        "team2Title": "Sydney FC",
-        "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-        "isHot": false
-    },
-    {
         "eventTitle": "SPORTS | Watch all the action from AfrAsia Bank Mauritius Open Day 2, LIVE on Sony LIV.",
         "matchTime": "Live at 2 PM BDT",
         "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.10c0c8a4-32f2-431d-b772-0a665552ccca/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
