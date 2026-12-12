@@ -20,16 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-12 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3696/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3688/image",
-        "team1Title": "San Jose Sharks",
-        "team2Title": "Los Angeles Kings",
-        "streamLink": "PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) NOVA SPORT CZ AQ,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Mens CWC Qualifiers Playoff",
         "matchTime": "2026-12-12 09:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/199275/image",
@@ -50,16 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | A-League Men",
-        "matchTime": "2026-12-12 10:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/800224/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5971/image",
-        "team1Title": "Auckland FC",
-        "team2Title": "Sydney FC",
-        "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | ACC Women's U19 Asia Cup 2026",
         "matchTime": "2026-12-12 10:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-f8WXHBnZ_I--KDLmDvYm3nSTtxI9z9hepaQhpPg_RQ&s=10",
@@ -67,6 +47,16 @@
         "team1Title": "UAE",
         "team2Title": "Nepal",
         "streamLink": "WILLOW - AQ,,https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/gv1yad9pfz/out/v1/f258ae02039b44df9f8b1cd4e3078ebf/cenc.mpd|drmScheme=clearkey&drmLicense=d558fc98e5c9a9af977c8e2548aeebd9:38965d0cf54bef90049023ed6806f9d9,) SONYLIV ENG - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797092422~acl=/*~id=31595338306964617455961978355672~hmac=7c59d4f9ad21a21f8ccec9a23a7e342aa4274f1fa6a95ff91c4624084fd76a22,) STARZPLAY - AQ,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) WILLOW- ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/gv1yad9pfz/out/v1/f258ae02039b44df9f8b1cd4e3078ebf/cenc.mpd|drmScheme=clearkey&drmLicense=d558fc98e5c9a9af977c8e2548aeebd9:38965d0cf54bef90049023ed6806f9d9,) TEN CRICKET HD,,https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | A-League Men",
+        "matchTime": "2026-12-12 12:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5966/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5968/image",
+        "team1Title": "Central Coast Mariners",
+        "team2Title": "Brisbane Roar",
+        "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
         "isHot": true
     },
     {
@@ -78,16 +68,6 @@
         "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
         "streamLink": "",
         "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | A-League Men",
-        "matchTime": "2026-12-12 12:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/5966/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5968/image",
-        "team1Title": "Central Coast Mariners",
-        "team2Title": "Brisbane Roar",
-        "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-        "isHot": false
     },
     {
         "eventTitle": "CRICKET | Test International, Women",
@@ -1777,6 +1757,26 @@
         "team1Title": "Jack Paul",
         "team2Title": "Cedric Doumbe",
         "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-12 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3696/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3688/image",
+        "team1Title": "San Jose Sharks",
+        "team2Title": "Los Angeles Kings",
+        "streamLink": "PREMIER SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) NOVA SPORT CZ AQ,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | A-League Men",
+        "matchTime": "2026-12-12 10:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/800224/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5971/image",
+        "team1Title": "Auckland FC",
+        "team2Title": "Sydney FC",
+        "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
         "isHot": false
     },
     {
