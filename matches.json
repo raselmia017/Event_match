@@ -56,7 +56,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2553/image",
         "team1Title": "Eintracht Braunschweig",
         "team2Title": "Karlsruher SC",
-        "streamLink": "",
+        "streamLink": "SKY BUNDESLIGA - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvs2xhdiej/out/v1/433bf6d117f7498bbec46459d95e4856/cenc.mpd|drmScheme=clearkey&drmLicense=eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da",
         "isHot": false
     },
     {
@@ -76,7 +76,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2541/image",
         "team1Title": "Holstein Kiel",
         "team2Title": "Hannover 96",
-        "streamLink": "",
+        "streamLink": "SKY BUNDESLIGA - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd|drmScheme=clearkey&drmLicense=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f",
         "isHot": false
     },
     {
@@ -96,16 +96,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/24/image",
         "team1Title": "Queens Park Rangers",
         "team2Title": "Watford",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "CRICKET | T20 International",
-        "matchTime": "2026-12-12 18:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187744/image",
-        "team1Title": "South Africa",
-        "team2Title": "Bangladesh",
         "streamLink": "",
         "isHot": false
     },
@@ -436,6 +426,16 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3061/image",
         "team1Title": "Eyüpspor",
         "team2Title": "Galatasaray",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | T20 International",
+        "matchTime": "2026-12-12 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187744/image",
+        "team1Title": "South Africa",
+        "team2Title": "Bangladesh",
         "streamLink": "",
         "isHot": false
     },
