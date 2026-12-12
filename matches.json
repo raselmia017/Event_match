@@ -90,16 +90,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
-        "matchTime": "2026-12-13 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3007/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3036/image",
-        "team1Title": "CS Marítimo",
-        "team2Title": "Rio Ave",
-        "streamLink": "",
-        "isHot": true
-    },
-    {
         "eventTitle": "HOCKEY | European Cup of Nations",
         "matchTime": "2026-12-13 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/7053/image",
@@ -1320,52 +1310,12 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-12 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/23400/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34313/image",
-        "team1Title": "Al-Nassr",
-        "team2Title": "Al-Shabab",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-12-12 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2527/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2674/image",
-        "team1Title": "Borussia M'gladbach",
-        "team2Title": "Eintracht Frankfurt",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga",
-        "matchTime": "2026-12-12 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2830/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2817/image",
-        "team1Title": "Málaga CF",
-        "team2Title": "FC Barcelona",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-12 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/17/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/38/image",
-        "team1Title": "Manchester City",
-        "team2Title": "Chelsea",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga 2",
-        "matchTime": "2026-12-12 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2851/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/24360/image",
-        "team1Title": "Real Oviedo",
-        "team2Title": "Real Sociedad B",
+        "eventTitle": "FOOTBALL | Liga Portugal Betclic",
+        "matchTime": "2026-12-13 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3007/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3036/image",
+        "team1Title": "CS Marítimo",
+        "team2Title": "Rio Ave",
         "streamLink": "",
         "isHot": false
     },
