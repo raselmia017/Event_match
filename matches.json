@@ -196,7 +196,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2688/image",
         "team1Title": "Cagliari",
         "team2Title": "Venezia",
-        "streamLink": "",
+        "streamLink": "Sport CZ - AQ,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
         "isHot": false
     },
     {
@@ -206,7 +206,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/174602/image",
         "team1Title": "Inter Kashi FC",
         "team2Title": "NorthEast United FC",
-        "streamLink": "",
+        "streamLink": "SONYLIV ENG - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262,) SONYLIV HIN - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797124549~acl=/*~id=38137245248305606620758693239205~hmac=e885731e74b33d3ba87421f3d4d9c82c4aa6b76893380ea8b0e8663ed797e262",
         "isHot": false
     },
     {
@@ -336,16 +336,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/39/image",
         "team1Title": "Ipswich Town",
         "team2Title": "Newcastle United",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Scottish Premiership",
-        "matchTime": "2026-12-12 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2347/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2357/image",
-        "team1Title": "Kilmarnock",
-        "team2Title": "Dundee FC",
         "streamLink": "",
         "isHot": false
     },
@@ -1777,26 +1767,6 @@
         "team1Title": "Jack Paul",
         "team2Title": "Cedric Doumbe",
         "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "CRICKET | ACC Women's U19 Asia Cup 2026",
-        "matchTime": "2026-12-12 15:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187809/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187756/image",
-        "team1Title": "Bangladesh W",
-        "team2Title": "Sri Lanka W",
-        "streamLink": "WILLOW - AQ,,https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd|drmScheme=clearkey&drmLicense=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64,) SONYLIV ENG - AQ,,https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797108794~acl=/*~id=24989807340118093951548478403095~hmac=53b3f8619bb54690ab4eb8d011d7ae801ecc1644f77d0e139bf933c2697a4e0d,) STARZPLAY - AQ,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) WILLOW- ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd|drmScheme=clearkey&drmLicense=caac544e858d2997b432c5e1d7c05bf6:d1b486cad7e1c6297d92efc26fd3be64,) TEN CRICKET HD,,https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "CRICKET | Big Bash League",
-        "matchTime": "2026-12-12 16:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187761/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187735/image",
-        "team1Title": "Melbourne Renegades",
-        "team2Title": "Perth Scorchers",
-        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) WILLOW S2 - AQ,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) EUROSPORTS - AQ,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
         "isHot": false
     },
     {
