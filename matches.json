@@ -40,6 +40,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-13 17:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2699/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2702/image",
+        "team1Title": "Lazio",
+        "team2Title": "AS Roma",
+        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ievaxrbsxp/out/v1/84bf5abded7244538c12ca5800fe8bbc/cenc.mpd|drmScheme=clearkey&drmLicense=401cb2709c38c4985c972ace96e40798:750cc3bc476cd5b9fccfa2a57e8d2733,) PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jd6rxbovky/out/v1/87f602e1fa8840f48f82e45419fde1a8/cenc.mpd|drmScheme=clearkey&drmLicense=02959d7b794aa6a7d21c8348308c7556:9bfe9cb6dc41b7c1d18807465d2a8baf,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd|drmScheme=clearkey&drmLicense=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) DAZN ITALIA - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zwajtzs12i/out/v1/1ce9e16d368d4bc7b78b4e5870a4479c/cenc.mpd|drmScheme=clearkey&drmLicense=8daf80ff3b4da449f742603726b74985:34c3341f9380af008c71e367babc8005,) SPORT 1 CZ - AQ,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "isHot": true
+    },
+    {
         "eventTitle": "SPORTS | Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
         "matchTime": "10:20 AM BDT",
         "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
@@ -48,16 +58,6 @@
         "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
         "streamLink": "",
         "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Serie A",
-        "matchTime": "2026-12-13 17:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2699/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2702/image",
-        "team1Title": "Lazio",
-        "team2Title": "AS Roma",
-        "streamLink": "",
-        "isHot": false
     },
     {
         "eventTitle": "FOOTBALL | U17 World Championship",
