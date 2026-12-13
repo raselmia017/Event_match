@@ -10,16 +10,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "CRICKET | Women's U19 Asia Cup",
-        "matchTime": "2026-12-13 15:00:00",
-        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "team1Title": "Asia Cup",
-        "team2Title": "Asia Cup",
-        "streamLink": "STARZPLAY FHD,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd|drmScheme=clearkey&drmLicense=b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469,) T SPORTS HD,,http://103.209.196.22:84/feed1001/index.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | One Day International",
         "matchTime": "2026-12-13 14:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187765/image",
@@ -91,6 +81,26 @@
     },
     {
         "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
+        "matchTime": "2026-12-13 19:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2961/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2966/image",
+        "team1Title": "Willem II Tilburg",
+        "team2Title": "ADO Den Haag",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.44/hls/Y444AAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
+        "matchTime": "2026-12-13 19:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2951/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2959/image",
+        "team1Title": "FC Groningen",
+        "team2Title": "Feyenoord",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.44/hls/Y444AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
         "matchTime": "2026-12-13 17:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2952/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/2972/image",
@@ -107,6 +117,16 @@
         "team1Title": "Senegal U17",
         "team2Title": "France U17",
         "streamLink": "TSN4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) FOX2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|drmScheme=clearkey&drmLicense=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae,) SPORTV2 BR+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd|drmScheme=clearkey&drmLicense=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/M777AA.m3u8|Referer=http://www.fawanews.sc/",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Women's FA Cup",
+        "matchTime": "2026-12-13 19:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/334609/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/334606/image",
+        "team1Title": "Ipswich Town Women",
+        "team2Title": "Southampton FC Women",
+        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
         "isHot": true
     },
     {
@@ -547,7 +567,7 @@
         "team1Title": "1. FSV Mainz 05",
         "team2Title": "SC Freiburg",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Scottish Premiership",
@@ -581,26 +601,6 @@
     },
     {
         "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
-        "matchTime": "2026-12-13 19:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2961/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2966/image",
-        "team1Title": "Willem II Tilburg",
-        "team2Title": "ADO Den Haag",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.44/hls/Y444AAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
-        "matchTime": "2026-12-13 19:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2951/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2959/image",
-        "team1Title": "FC Groningen",
-        "team2Title": "Feyenoord",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.44/hls/Y444AAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
         "matchTime": "2026-12-13 21:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2950/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/2962/image",
@@ -628,16 +628,6 @@
         "team2Title": "Italy U17",
         "streamLink": "TSN4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) FOX1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd|drmScheme=clearkey&drmLicense=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16,) DSPORTS2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504",
         "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Women's FA Cup",
-        "matchTime": "2026-12-13 19:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/334609/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/334606/image",
-        "team1Title": "Ipswich Town Women",
-        "team2Title": "Southampton FC Women",
-        "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8,) TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Trendyol Süper Lig",
@@ -738,6 +728,16 @@
         "team2Title": "Aston Villa",
         "streamLink": "SERVER TV+ HD,,https://file.genoads.com/ch1.m3u8",
         "isHot": true
+    },
+    {
+        "eventTitle": "CRICKET | Women's U19 Asia Cup",
+        "matchTime": "2026-12-13 15:00:00",
+        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "team1Title": "Asia Cup",
+        "team2Title": "Asia Cup",
+        "streamLink": "STARZPLAY FHD,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd|drmScheme=clearkey&drmLicense=b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469,) T SPORTS HD,,http://103.209.196.22:84/feed1001/index.m3u8",
+        "isHot": false
     },
     {
         "eventTitle": "FOOTBALL | A-League Men",
