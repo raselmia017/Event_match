@@ -10,6 +10,26 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-14 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5138/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3050/image",
+        "team1Title": "Gaziantep FK",
+        "team2Title": "Beşiktaş JK",
+        "streamLink": "beIN SPORTS US FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/JVVVAAQQQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Stoiximan Super League",
+        "matchTime": "2026-12-14 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/120224/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3241/image",
+        "team1Title": "AE Kifisia",
+        "team2Title": "OFI Crete",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/JVVVAAQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Egyptian Premier League",
         "matchTime": "2026-12-14 21:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/43563/image",
@@ -31,32 +51,12 @@
     },
     {
         "eventTitle": "HANDBALL | European Championship Women",
-        "matchTime": "2026-12-14 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/38458/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6873/image",
-        "team1Title": "Montenegro",
-        "team2Title": "Romania",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGG.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HANDBALL | European Championship Women",
         "matchTime": "2026-12-14 22:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/6889/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/6892/image",
         "team1Title": "Norway",
         "team2Title": "Spain",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGGQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BOXING | WWE Monday Night RAW: Perth",
-        "matchTime": "2026-12-13 21:01:00",
-        "team1Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "team2Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "team1Title": "WWE RAW Perth",
-        "team2Title": "WWE RAW Perth",
-        "streamLink": "TV SPORTS,,https://chatgpt.hereisman.net/playlist/62619/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8",
         "isHot": true
     },
     {
@@ -77,7 +77,7 @@
         "team1Title": "Snooker",
         "team2Title": "Snooker",
         "streamLink": "TNT3UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/SASASAAQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "OTHER | TENNIS | EVENTO",
@@ -210,23 +210,23 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
-        "matchTime": "2026-12-14 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/5138/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3050/image",
-        "team1Title": "Gaziantep FK",
-        "team2Title": "Beşiktaş JK",
-        "streamLink": "beIN SPORTS US FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Serie A",
         "matchTime": "2026-12-14 23:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2686/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/2713/image",
         "team1Title": "Atalanta",
         "team2Title": "Genoa",
-        "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+        "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/62623/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | SuperLiga României",
+        "matchTime": "2026-12-14 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3291/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/25856/image",
+        "team1Title": "SC Oțelul Galați",
+        "team2Title": "FC Petrolul Ploiești",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.50/hls/KSSSA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -257,7 +257,7 @@
         "team1Title": "Piast Gliwice",
         "team2Title": "Zagłębie Lubin",
         "streamLink": "BeIN SPORTS3 -- FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | LaLiga",
@@ -480,6 +480,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BOXING | WWE Monday Night RAW",
+        "matchTime": "2026-12-15 06:25:00",
+        "team1Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "team2Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "team1Title": "WWE RAW: The John Cena Classic",
+        "team2Title": "WWE RAW: The John Cena Classic",
+        "streamLink": "TV SPORTS,,https://chatgpt.hereisman.net/playlist/62619/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "BOXING | WWE NXT",
         "matchTime": "2026-12-16 06:00:00",
         "team1Logo": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
@@ -527,6 +537,16 @@
         "team1Title": "Kerala Blasters",
         "team2Title": "Punjab FC",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-14 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/38458/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6873/image",
+        "team1Title": "Montenegro",
+        "team2Title": "Romania",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGG.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
