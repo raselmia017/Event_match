@@ -120,6 +120,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-15 07:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4386/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4345/image",
+        "team1Title": "Jacksonville Jaguars",
+        "team2Title": "Pittsburgh Steelers",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "CRICKET | Twenty20 International Women",
         "matchTime": "2026-12-15 09:00:58",
         "team1Logo": "https://img.sofascore.com/api/v1/team/213115/image",
