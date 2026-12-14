@@ -16,7 +16,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4414/image",
         "team1Title": "Green Bay Packers",
         "team2Title": "Buffalo Bills",
-        "streamLink": "",
+        "streamLink": "TSN SPORTS 1 - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN SPORTS 2 - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) TSN SPORTS 3 - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) TSN SPORTS 5 - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
         "isHot": false
     },
     {
@@ -217,36 +217,6 @@
         "team1Title": "Yair Rodriguez",
         "team2Title": "Steve Garcia",
         "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-14 03:05:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4390/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4429/image",
-        "team1Title": "Las Vegas Raiders",
-        "team2Title": "Los Angeles Chargers",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-14 03:25:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4389/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4387/image",
-        "team1Title": "San Francisco 49ers",
-        "team2Title": "Los Angeles Rams",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-14 03:25:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4430/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4426/image",
-        "team1Title": "Seattle Seahawks",
-        "team2Title": "New York Giants",
-        "streamLink": "TSN SPORTS 1 - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN SPORTS 3 - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) TSN SPORTS 5 - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
         "isHot": false
     },
     {
