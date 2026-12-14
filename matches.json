@@ -20,23 +20,13 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Serie A",
-        "matchTime": "2026-12-14 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2686/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2713/image",
-        "team1Title": "Atalanta",
-        "team2Title": "Genoa",
-        "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/62623/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | SuperLiga României",
-        "matchTime": "2026-12-14 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3291/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/25856/image",
-        "team1Title": "SC Oțelul Galați",
-        "team2Title": "FC Petrolul Ploiești",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.50/hls/KSSSA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-15 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/96/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/33/image",
+        "team1Title": "Hull City",
+        "team2Title": "Tottenham Hotspur",
+        "streamLink": "SKY SPORT PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd|drmScheme=clearkey&drmLicense=09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39,) SKY SPORTS EPL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
         "isHot": true
     },
     {
@@ -60,6 +50,26 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | LaLiga",
+        "matchTime": "2026-12-15 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2814/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2821/image",
+        "team1Title": "Espanyol",
+        "team2Title": "Celta Vigo",
+        "streamLink": "PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) ESPN DEPORTES+ FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) FANCODE FHD2,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-15 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2687/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2729/image",
+        "team1Title": "Juventus",
+        "team2Title": "Monza",
+        "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+        "isHot": true
+    },
+    {
         "eventTitle": "HOCKEY | NHL",
         "matchTime": "2026-12-15 01:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3700/image",
@@ -67,16 +77,6 @@
         "team1Title": "Ottawa Senators",
         "team2Title": "Buffalo Sabres",
         "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Women's Division I",
-        "matchTime": "2026-12-14 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/271189/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/401921/image",
-        "team1Title": "Alabama Crimson Tide",
-        "team2Title": "West Georgia Wolves",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62621/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -208,36 +208,6 @@
         "team2Title": "Adelaide Strikers",
         "streamLink": "SERVER TV+ HD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) FANCODE FHD 2,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) EUROSPORTS FHD,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
         "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-15 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/96/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/33/image",
-        "team1Title": "Hull City",
-        "team2Title": "Tottenham Hotspur",
-        "streamLink": "SKY SPORT PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yd0huk04ob/out/v1/bc2ed690e3134c4c82a7c51b7174b5ae/cenc.mpd|drmScheme=clearkey&drmLicense=09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39,) SKY SPORTS EPL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | LaLiga",
-        "matchTime": "2026-12-15 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2814/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2821/image",
-        "team1Title": "Espanyol",
-        "team2Title": "Celta Vigo",
-        "streamLink": "PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) ESPN DEPORTES+ FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) FANCODE FHD2,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Serie A",
-        "matchTime": "2026-12-15 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2687/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2729/image",
-        "team1Title": "Juventus",
-        "team2Title": "Monza",
-        "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
-        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Liga Portugal Betclic",
@@ -520,6 +490,26 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-14 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2686/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2713/image",
+        "team1Title": "Atalanta",
+        "team2Title": "Genoa",
+        "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/62623/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | SuperLiga României",
+        "matchTime": "2026-12-14 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3291/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/25856/image",
+        "team1Title": "SC Oțelul Galați",
+        "team2Title": "FC Petrolul Ploiești",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.50/hls/KSSSA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Egyptian Premier League",
         "matchTime": "2026-12-14 21:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/43563/image",
@@ -567,6 +557,16 @@
         "team1Title": "Sacred Heart Pioneers",
         "team2Title": "Queens Royals",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62620/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-14 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271189/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/401921/image",
+        "team1Title": "Alabama Crimson Tide",
+        "team2Title": "West Georgia Wolves",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62621/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": false
     },
     {
