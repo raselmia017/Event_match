@@ -177,7 +177,7 @@
         "team1Title": "Montréal Canadiens",
         "team2Title": "Edmonton Oilers",
         "streamLink": "PREMIERE2 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "HOCKEY | NHL",
@@ -257,7 +257,7 @@
         "team1Title": "Boston Celtics",
         "team2Title": "Washington Wizards",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -327,7 +327,7 @@
         "team1Title": "WWE RAW: The John Cena Classic",
         "team2Title": "WWE RAW: The John Cena Classic",
         "streamLink": "TV SPORTS,,https://chatgpt.hereisman.net/playlist/62619/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BOXING | WWE NXT",
