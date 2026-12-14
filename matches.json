@@ -30,23 +30,23 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Egyptian Premier League",
-        "matchTime": "2026-12-14 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/43563/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/42368/image",
-        "team1Title": "Smouha",
-        "team2Title": "Zamalek SC",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGGQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-14 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2686/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2713/image",
+        "team1Title": "Atalanta",
+        "team2Title": "Genoa",
+        "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/62623/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Egyptian Premier League",
-        "matchTime": "2026-12-14 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/373168/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/43567/image",
-        "team1Title": "ZED FC",
-        "team2Title": "Suez Petrojet FC",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGGQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "eventTitle": "FOOTBALL | SuperLiga României",
+        "matchTime": "2026-12-14 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3291/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/25856/image",
+        "team1Title": "SC Oțelul Galați",
+        "team2Title": "FC Petrolul Ploiești",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.50/hls/KSSSA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -67,6 +67,16 @@
         "team1Title": "Sacred Heart Pioneers",
         "team2Title": "Queens Royals",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62620/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Women's Division I",
+        "matchTime": "2026-12-14 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/271189/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/401921/image",
+        "team1Title": "Alabama Crimson Tide",
+        "team2Title": "West Georgia Wolves",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62621/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -196,7 +206,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187764/image",
         "team1Title": "Brisbane Heat",
         "team2Title": "Sydney Sixers",
-        "streamLink": "SERVER TV+ HD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) FANCODE FHD2,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+        "streamLink": "SERVER TV+ HD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) FANCODE FHD2,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) EUROSPORTS FHD,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
         "isHot": false
     },
     {
@@ -206,28 +216,8 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187763/image",
         "team1Title": "Sydney Thunder",
         "team2Title": "Adelaide Strikers",
-        "streamLink": "SERVER TV+ HD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) FANCODE FHD 2,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+        "streamLink": "SERVER TV+ HD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) FANCODE FHD 2,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) EUROSPORTS FHD,,https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
         "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Serie A",
-        "matchTime": "2026-12-14 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2686/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2713/image",
-        "team1Title": "Atalanta",
-        "team2Title": "Genoa",
-        "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) HD QUALITY,,https://chatgpt.hereisman.net/playlist/62623/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | SuperLiga României",
-        "matchTime": "2026-12-14 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3291/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/25856/image",
-        "team1Title": "SC Oțelul Galați",
-        "team2Title": "FC Petrolul Ploiești",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.50/hls/KSSSA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Premier League",
@@ -307,6 +297,16 @@
         "team1Title": "Jacksonville Jaguars",
         "team2Title": "Pittsburgh Steelers",
         "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) ESPN DEPORTES+ FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Women's U19 Asia Cup",
+        "matchTime": "2026-12-15 11:00:00",
+        "team1Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "team2Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        "team1Title": "Women's U19 Asia Cup",
+        "team2Title": "Women's U19 Asia Cup",
+        "streamLink": "WILLOW SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k1xaein7ce/out/v1/0637e31a55074dc3bb585913925d6f91/cenc.mpd|drmScheme=clearkey&drmLicense=7adfc46274647c124f2e6be4f25c200a:b7811cdef969d99998f9fa7e31d026bc,) STARZPLAY FHD,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) T SPORTS HD,,http://103.209.196.22:84/feed1001/index.m3u8",
         "isHot": false
     },
     {
@@ -537,6 +537,26 @@
         "team1Title": "Kerala Blasters",
         "team2Title": "Punjab FC",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Egyptian Premier League",
+        "matchTime": "2026-12-14 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/43563/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/42368/image",
+        "team1Title": "Smouha",
+        "team2Title": "Zamalek SC",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGGQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Egyptian Premier League",
+        "matchTime": "2026-12-14 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/373168/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/43567/image",
+        "team1Title": "ZED FC",
+        "team2Title": "Suez Petrojet FC",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGGQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
