@@ -60,6 +60,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-14 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/212443/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/303244/image",
+        "team1Title": "Sacred Heart Pioneers",
+        "team2Title": "Queens Royals",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
         "eventTitle": "OTHER | Snooker",
         "matchTime": "2026-12-15 00:00:00",
         "team1Logo": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
@@ -207,7 +217,7 @@
         "team1Title": "Gaziantep FK",
         "team2Title": "Beşiktaş JK",
         "streamLink": "beIN SPORTS US FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Serie A",
@@ -477,16 +487,6 @@
         "team1Title": "Norway",
         "team2Title": "Spain",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGGQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-14 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/212443/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/303244/image",
-        "team1Title": "Sacred Heart Pioneers",
-        "team2Title": "Queens Royals",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
