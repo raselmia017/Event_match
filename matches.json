@@ -20,26 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
-        "matchTime": "2026-12-14 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/5138/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3050/image",
-        "team1Title": "Gaziantep FK",
-        "team2Title": "Beşiktaş JK",
-        "streamLink": "beIN SPORTS US FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/JVVVAAQQQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Stoiximan Super League",
-        "matchTime": "2026-12-14 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/120224/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3241/image",
-        "team1Title": "AE Kifisia",
-        "team2Title": "OFI Crete",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/JVVVAAQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Serie A",
         "matchTime": "2026-12-14 23:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2686/image",
@@ -60,6 +40,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | LaLiga 2",
+        "matchTime": "2026-12-15 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/47321/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/324871/image",
+        "team1Title": "CD Eldense",
+        "team2Title": "FC Andorra",
+        "streamLink": "SERVER TV+ HD,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Ekstraklasa",
         "matchTime": "2026-12-15 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/7918/image",
@@ -77,16 +67,6 @@
         "team1Title": "Ottawa Senators",
         "team2Title": "Buffalo Sabres",
         "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HANDBALL | European Championship Women",
-        "matchTime": "2026-12-14 22:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6889/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6892/image",
-        "team1Title": "Norway",
-        "team2Title": "Spain",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGGQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -240,16 +220,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | LaLiga 2",
-        "matchTime": "2026-12-15 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/47321/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/324871/image",
-        "team1Title": "CD Eldense",
-        "team2Title": "FC Andorra",
-        "streamLink": "SERVER TV+ HD,,https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|drmScheme=clearkey&drmLicense=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | LaLiga",
         "matchTime": "2026-12-15 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2814/image",
@@ -277,7 +247,7 @@
         "team1Title": "Benfica",
         "team2Title": "Sporting Braga",
         "streamLink": "DSPORTS2 ARG+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd|drmScheme=clearkey&drmLicense=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504,) SportDigital FussBall,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) beIN SPORTS US FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | A-League Men",
@@ -530,6 +500,26 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-14 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5138/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3050/image",
+        "team1Title": "Gaziantep FK",
+        "team2Title": "Beşiktaş JK",
+        "streamLink": "beIN SPORTS US FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN ESPNAOL FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) LOW QUALITY (USE VPN),,http://193.47.62.55/hls/JVVVAAQQQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Stoiximan Super League",
+        "matchTime": "2026-12-14 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/120224/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3241/image",
+        "team1Title": "AE Kifisia",
+        "team2Title": "OFI Crete",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.55/hls/JVVVAAQQQQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Egyptian Premier League",
         "matchTime": "2026-12-14 21:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/43563/image",
@@ -557,6 +547,16 @@
         "team1Title": "Montenegro",
         "team2Title": "Romania",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGG.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-14 22:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6889/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6892/image",
+        "team1Title": "Norway",
+        "team2Title": "Spain",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGGQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
