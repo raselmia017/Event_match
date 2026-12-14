@@ -10,16 +10,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Indian Super League",
-        "matchTime": "2026-12-14 20:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/174598/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/230661/image",
-        "team1Title": "Kerala Blasters",
-        "team2Title": "Punjab FC",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Egyptian Premier League",
         "matchTime": "2026-12-14 21:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/43563/image",
@@ -50,6 +40,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "HANDBALL | European Championship Women",
+        "matchTime": "2026-12-14 22:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6889/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/6892/image",
+        "team1Title": "Norway",
+        "team2Title": "Spain",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGGQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
         "eventTitle": "BOXING | WWE Monday Night RAW: Perth",
         "matchTime": "2026-12-13 21:01:00",
         "team1Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
@@ -66,7 +66,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/303244/image",
         "team1Title": "Sacred Heart Pioneers",
         "team2Title": "Queens Royals",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62620/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -227,7 +227,7 @@
         "team1Title": "Atalanta",
         "team2Title": "Genoa",
         "streamLink": "BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | Premier League",
@@ -480,16 +480,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "HANDBALL | European Championship Women",
-        "matchTime": "2026-12-14 22:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6889/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/6892/image",
-        "team1Title": "Norway",
-        "team2Title": "Spain",
-        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/NGGGQ.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "BOXING | WWE NXT",
         "matchTime": "2026-12-16 06:00:00",
         "team1Logo": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
@@ -527,6 +517,16 @@
         "team1Title": "AEW Saturday Night Collision",
         "team2Title": "AEW Saturday Night Collision",
         "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-14 20:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/174598/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/230661/image",
+        "team1Title": "Kerala Blasters",
+        "team2Title": "Punjab FC",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
