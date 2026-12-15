@@ -10,86 +10,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-16 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/24323/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2819/image",
-        "team1Title": "Antequera",
-        "team2Title": "Villarreal",
-        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oreeiwkz9c/out/v1/eef46c5a493a44ceae447801b21fe8cf/cenc.mpd|drmScheme=clearkey&drmLicense=3ac43001e4f34af8cadbe2617d3e83fd:32b51a972110ad4b9db20abedc5ede80,) HD SERVER,,https://hdl4.hzzdkj.cn/live/46503855.m3u8,) SD SERVER,,http://193.47.62.43/hls/FOOOQQQQ.m3u8,) DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oreeiwkz9c/out/v1/eef46c5a493a44ceae447801b21fe8cf/cenc.mpd|drmScheme=clearkey&drmLicense=3ac43001e4f34af8cadbe2617d3e83fd:32b51a972110ad4b9db20abedc5ede80",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | League One",
-        "matchTime": "2026-12-16 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/23/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4/image",
-        "team1Title": "Barnsley",
-        "team2Title": "MK Dons",
-        "streamLink": "SD SERVER,,http://193.47.62.43/hls/FOOO.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Coppa Italia",
-        "matchTime": "2026-12-16 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2685/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2715/image",
-        "team1Title": "Bologna",
-        "team2Title": "Palermo",
-        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/clg3t7fktp/out/v1/90ec3ab4b43b40509894572f998a0f59/cenc.mpd|drmScheme=clearkey&drmLicense=62a58dda431725e24849538880615ca3:d9a0d5ba4b38380f0be2f7c4ab63e154,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7,) D SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fw21hw16wn/out/v1/e4bc1d6725fc4b4ca7a78df3488f5f7f/cenc.mpd|drmScheme=clearkey&drmLicense=710e667229ad748adcb86b98d8b82169:4ba55f69bb80b49567b561788bde3b7c,) HD SERVER,,https://hdl4.hzzdkj.cn/live/54462271.m3u8,) SD SERVER,,http://193.47.62.43/hls/FOOOQQQ.m3u8,) PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/clg3t7fktp/out/v1/90ec3ab4b43b40509894572f998a0f59/cenc.mpd|drmScheme=clearkey&drmLicense=62a58dda431725e24849538880615ca3:d9a0d5ba4b38380f0be2f7c4ab63e154,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fw21hw16wn/out/v1/e4bc1d6725fc4b4ca7a78df3488f5f7f/cenc.mpd|drmScheme=clearkey&drmLicense=710e667229ad748adcb86b98d8b82169:4ba55f69bb80b49567b561788bde3b7c",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-16 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/24329/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2833/image",
-        "team1Title": "Cartagena",
-        "team2Title": "Sevilla",
-        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ch9tdmh552/out/v1/5133e1c727b84960b5bc03542a526272/cenc.mpd|drmScheme=clearkey&drmLicense=ed6b8f48d8de00408bc0f9b948aaa091:eb34761f1bd2a9ee0ba4d873264749f2,) HD SERVER,,https://hdl4.hzzdkj.cn/live/02354520.m3u8,) SD SERVER,,http://193.47.62.43/hls/FOOOQQQQA.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | League One",
-        "matchTime": "2026-12-16 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/84/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/95/image",
-        "team1Title": "Doncaster",
-        "team2Title": "Oxford Utd",
-        "streamLink": "CBS GOLAZO FHD,,https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) SD SERVER,,http://193.47.62.43/hls/FOOOQ.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | EFL Cup",
-        "matchTime": "2026-12-16 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/17/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/22/image",
-        "team1Title": "Man City",
-        "team2Title": "Bradford",
-        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fprczoglxo/out/v1/23efc1e05cf84aeebbd5156bacf83fbf/cenc.mpd|drmScheme=clearkey&drmLicense=73635617e976c60b6c6cd1627a5deece:35c6ed229f811509916e6ff9836d2265,) beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) SKY SPORTS PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) SKY FOOTBALL HD,,https://chatgpt.hereisman.net/playlist/62673/load-playlist-multi,) HD SERVER,,https://hdl4.hzzdkj.cn/live/73873881.m3u8,) SD SERVER,,http://193.47.62.50/hls/KRRR.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | League One",
-        "matchTime": "2026-12-16 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/54/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/56/image",
-        "team1Title": "Peterborough Utd",
-        "team2Title": "Notts County",
-        "streamLink": "SD SERVER,,http://193.47.62.43/hls/FOOOQQ.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-16 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2815/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2817/image",
-        "team1Title": "Real Zaragoza",
-        "team2Title": "Barcelona",
-        "streamLink": "PREMIER SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) TVE La 1 ES FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c7di7zkdor/out/v1/f7d5b356e048494a8325563e8916d50b/cenc.mpd|drmScheme=clearkey&drmLicense=745cd6ec34a58f2f7ac2af35dc3da6d2:ae008f1e47e6567fe4201a6ff8f1ae54,) DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjmqhe0orj/out/v1/ef2e008f372e4ee4ba61a8040ae1a5d7/cenc.mpd|drmScheme=clearkey&drmLicense=79393b2a1456a6fd374898c7a6866294:8ad8654ed8796f94918509fbfc2cd733,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) LaLiga HD,,https://chatgpt.hereisman.net/playlist/62675/load-playlist-multi,) HD SERVER,,https://hdl4.hzzdkj.cn/live/89148898.m3u8,) SD SERVER,,http://193.47.62.50/hls/KRRRA.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHERS | GOLF EVENTOS",
         "matchTime": "2026-11-06 11:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
@@ -100,16 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | Euroleague",
-        "matchTime": "2026-12-16 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3540/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/26071/image",
-        "team1Title": "Real Madrid",
-        "team2Title": "Bayern",
-        "streamLink": "SD SERVER,,http://193.47.62.43/hls/LSSSSAAAQ.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
         "matchTime": "2026-12-16 04:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4373/image",
@@ -117,36 +27,6 @@
         "team1Title": "Tulsa",
         "team2Title": "Kennesaw St.",
         "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-16 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/24329/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2833/image",
-        "team1Title": "FC Cartagena",
-        "team2Title": "Sevilla",
-        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ch9tdmh552/out/v1/5133e1c727b84960b5bc03542a526272/cenc.mpd|drmScheme=clearkey&drmLicense=ed6b8f48d8de00408bc0f9b948aaa091:eb34761f1bd2a9ee0ba4d873264749f2,) HD,,https://hdl4.hzzdkj.cn/live/02354520.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | EFL Cup",
-        "matchTime": "2026-12-16 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/17/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/22/image",
-        "team1Title": "Manchester City",
-        "team2Title": "Bradford City",
-        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7uamn2vx4y/out/v1/34c1d065ea004f1e9b76b682d961de12/cenc.mpd|drmScheme=clearkey&drmLicense=965e84da492b849eb6a58bb4458b4757:b347a4177712d1b8c77939203012e4e6,) PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fprczoglxo/out/v1/23efc1e05cf84aeebbd5156bacf83fbf/cenc.mpd|drmScheme=clearkey&drmLicense=73635617e976c60b6c6cd1627a5deece:35c6ed229f811509916e6ff9836d2265,) beIN ENGLISH - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SKY SPORTS PL - AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) SKY TOP EVENT - AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) HD,,https://hdl4.hzzdkj.cn/live/73873881.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-16 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2815/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2817/image",
-        "team1Title": "Real Zaragoza",
-        "team2Title": "FC Barcelona",
-        "streamLink": "PREMIER SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) TVE La 1 ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c7di7zkdor/out/v1/f7d5b356e048494a8325563e8916d50b/cenc.mpd|drmScheme=clearkey&drmLicense=745cd6ec34a58f2f7ac2af35dc3da6d2:ae008f1e47e6567fe4201a6ff8f1ae54,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjmqhe0orj/out/v1/ef2e008f372e4ee4ba61a8040ae1a5d7/cenc.mpd|drmScheme=clearkey&drmLicense=79393b2a1456a6fd374898c7a6866294:8ad8654ed8796f94918509fbfc2cd733,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) HD,,https://hdl4.hzzdkj.cn/live/89148898.m3u8",
         "isHot": true
     },
     {
@@ -600,6 +480,36 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-16 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/24323/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2819/image",
+        "team1Title": "Antequera",
+        "team2Title": "Villarreal",
+        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oreeiwkz9c/out/v1/eef46c5a493a44ceae447801b21fe8cf/cenc.mpd|drmScheme=clearkey&drmLicense=3ac43001e4f34af8cadbe2617d3e83fd:32b51a972110ad4b9db20abedc5ede80,) HD SERVER,,https://hdl4.hzzdkj.cn/live/46503855.m3u8,) SD SERVER,,http://193.47.62.43/hls/FOOOQQQQ.m3u8,) DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oreeiwkz9c/out/v1/eef46c5a493a44ceae447801b21fe8cf/cenc.mpd|drmScheme=clearkey&drmLicense=3ac43001e4f34af8cadbe2617d3e83fd:32b51a972110ad4b9db20abedc5ede80",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | League One",
+        "matchTime": "2026-12-16 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/23/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4/image",
+        "team1Title": "Barnsley",
+        "team2Title": "MK Dons",
+        "streamLink": "SD SERVER,,http://193.47.62.43/hls/FOOO.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Coppa Italia",
+        "matchTime": "2026-12-16 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2685/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2715/image",
+        "team1Title": "Bologna",
+        "team2Title": "Palermo",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/clg3t7fktp/out/v1/90ec3ab4b43b40509894572f998a0f59/cenc.mpd|drmScheme=clearkey&drmLicense=62a58dda431725e24849538880615ca3:d9a0d5ba4b38380f0be2f7c4ab63e154,) FUBO SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7,) D SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fw21hw16wn/out/v1/e4bc1d6725fc4b4ca7a78df3488f5f7f/cenc.mpd|drmScheme=clearkey&drmLicense=710e667229ad748adcb86b98d8b82169:4ba55f69bb80b49567b561788bde3b7c,) HD SERVER,,https://hdl4.hzzdkj.cn/live/54462271.m3u8,) SD SERVER,,http://193.47.62.43/hls/FOOOQQQ.m3u8,) PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/clg3t7fktp/out/v1/90ec3ab4b43b40509894572f998a0f59/cenc.mpd|drmScheme=clearkey&drmLicense=62a58dda431725e24849538880615ca3:d9a0d5ba4b38380f0be2f7c4ab63e154,) FUBO SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd|drmScheme=clearkey&drmLicense=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fw21hw16wn/out/v1/e4bc1d6725fc4b4ca7a78df3488f5f7f/cenc.mpd|drmScheme=clearkey&drmLicense=710e667229ad748adcb86b98d8b82169:4ba55f69bb80b49567b561788bde3b7c",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Bundesliga Conference",
         "matchTime": "2026-12-12 20:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
@@ -607,6 +517,26 @@
         "team1Title": "Bundesliga Conference",
         "team2Title": "Bundesliga Conference",
         "streamLink": "DAZN ENG FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/peg0u7lcfx/out/v1/062b2e49d5bb499695e5f50f0b91fac0/cenc.mpd|drmScheme=clearkey&drmLicense=5b1f3dbc0ca1753a924f1a4393d18bec:032e453d99cb77801ef3c46293e15978,) DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cu3r593vpq/out/v1/89e94d13a5d0433dbfa8bc0d9336b3dd/cenc.mpd|drmScheme=clearkey&drmLicense=03c07ea8ffbaf0f723ee9243936319b2:b4f3464c657e11ddf1d443a67465509e",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-16 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/24329/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2833/image",
+        "team1Title": "Cartagena",
+        "team2Title": "Sevilla",
+        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ch9tdmh552/out/v1/5133e1c727b84960b5bc03542a526272/cenc.mpd|drmScheme=clearkey&drmLicense=ed6b8f48d8de00408bc0f9b948aaa091:eb34761f1bd2a9ee0ba4d873264749f2,) HD SERVER,,https://hdl4.hzzdkj.cn/live/02354520.m3u8,) SD SERVER,,http://193.47.62.43/hls/FOOOQQQQA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | League One",
+        "matchTime": "2026-12-16 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/84/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/95/image",
+        "team1Title": "Doncaster",
+        "team2Title": "Oxford Utd",
+        "streamLink": "CBS GOLAZO FHD,,https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) SD SERVER,,http://193.47.62.43/hls/FOOOQ.m3u8",
         "isHot": false
     },
     {
@@ -627,6 +557,36 @@
         "team1Title": "Europa",
         "team2Title": "Málaga",
         "streamLink": "FANCODE FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel12.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | EFL Cup",
+        "matchTime": "2026-12-16 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/17/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/22/image",
+        "team1Title": "Man City",
+        "team2Title": "Bradford",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fprczoglxo/out/v1/23efc1e05cf84aeebbd5156bacf83fbf/cenc.mpd|drmScheme=clearkey&drmLicense=73635617e976c60b6c6cd1627a5deece:35c6ed229f811509916e6ff9836d2265,) beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) SKY SPORTS PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) SKY FOOTBALL HD,,https://chatgpt.hereisman.net/playlist/62673/load-playlist-multi,) HD SERVER,,https://hdl4.hzzdkj.cn/live/73873881.m3u8,) SD SERVER,,http://193.47.62.50/hls/KRRR.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | League One",
+        "matchTime": "2026-12-16 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/54/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/56/image",
+        "team1Title": "Peterborough Utd",
+        "team2Title": "Notts County",
+        "streamLink": "SD SERVER,,http://193.47.62.43/hls/FOOOQQ.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-16 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2815/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2817/image",
+        "team1Title": "Real Zaragoza",
+        "team2Title": "Barcelona",
+        "streamLink": "PREMIER SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) TVE La 1 ES FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c7di7zkdor/out/v1/f7d5b356e048494a8325563e8916d50b/cenc.mpd|drmScheme=clearkey&drmLicense=745cd6ec34a58f2f7ac2af35dc3da6d2:ae008f1e47e6567fe4201a6ff8f1ae54,) DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjmqhe0orj/out/v1/ef2e008f372e4ee4ba61a8040ae1a5d7/cenc.mpd|drmScheme=clearkey&drmLicense=79393b2a1456a6fd374898c7a6866294:8ad8654ed8796f94918509fbfc2cd733,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) LaLiga HD,,https://chatgpt.hereisman.net/playlist/62675/load-playlist-multi,) HD SERVER,,https://hdl4.hzzdkj.cn/live/89148898.m3u8,) SD SERVER,,http://193.47.62.50/hls/KRRRA.m3u8",
         "isHot": false
     },
     {
@@ -680,6 +640,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BASKETBALL | Euroleague",
+        "matchTime": "2026-12-16 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3540/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/26071/image",
+        "team1Title": "Real Madrid",
+        "team2Title": "Bayern",
+        "streamLink": "SD SERVER,,http://193.47.62.43/hls/LSSSSAAAQ.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "BOXING | TNA iMPACT",
         "matchTime": "2026-11-20 06:00:00",
         "team1Logo": "https://i.ibb.co/RkFszNyM/20260313-082317.png",
@@ -687,6 +657,36 @@
         "team1Title": "TNA iMPACT",
         "team2Title": "TNA iMPACT",
         "streamLink": "TNA LIVE HD,,https://word.onnext.site/dailymotion/live/playlist/54.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-16 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/24329/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2833/image",
+        "team1Title": "FC Cartagena",
+        "team2Title": "Sevilla",
+        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ch9tdmh552/out/v1/5133e1c727b84960b5bc03542a526272/cenc.mpd|drmScheme=clearkey&drmLicense=ed6b8f48d8de00408bc0f9b948aaa091:eb34761f1bd2a9ee0ba4d873264749f2,) HD,,https://hdl4.hzzdkj.cn/live/02354520.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | EFL Cup",
+        "matchTime": "2026-12-16 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/17/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/22/image",
+        "team1Title": "Manchester City",
+        "team2Title": "Bradford City",
+        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7uamn2vx4y/out/v1/34c1d065ea004f1e9b76b682d961de12/cenc.mpd|drmScheme=clearkey&drmLicense=965e84da492b849eb6a58bb4458b4757:b347a4177712d1b8c77939203012e4e6,) PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fprczoglxo/out/v1/23efc1e05cf84aeebbd5156bacf83fbf/cenc.mpd|drmScheme=clearkey&drmLicense=73635617e976c60b6c6cd1627a5deece:35c6ed229f811509916e6ff9836d2265,) beIN ENGLISH - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SKY SPORTS PL - AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) SKY TOP EVENT - AQ,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) HD,,https://hdl4.hzzdkj.cn/live/73873881.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-16 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2815/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2817/image",
+        "team1Title": "Real Zaragoza",
+        "team2Title": "FC Barcelona",
+        "streamLink": "PREMIER SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) TVE La 1 ES - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c7di7zkdor/out/v1/f7d5b356e048494a8325563e8916d50b/cenc.mpd|drmScheme=clearkey&drmLicense=745cd6ec34a58f2f7ac2af35dc3da6d2:ae008f1e47e6567fe4201a6ff8f1ae54,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjmqhe0orj/out/v1/ef2e008f372e4ee4ba61a8040ae1a5d7/cenc.mpd|drmScheme=clearkey&drmLicense=79393b2a1456a6fd374898c7a6866294:8ad8654ed8796f94918509fbfc2cd733,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) HD,,https://hdl4.hzzdkj.cn/live/89148898.m3u8",
         "isHot": false
     }
 ]
