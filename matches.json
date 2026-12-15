@@ -81,42 +81,12 @@
     },
     {
         "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-15 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3409/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3435/image",
-        "team1Title": "Chicago Bulls",
-        "team2Title": "Miami Heat",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62648/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/fad6c0f5-909b-4f94-befd-a87c9bee8e21/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/LLLLA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-15 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3415/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3428/image",
-        "team1Title": "Memphis Grizzlies",
-        "team2Title": "Golden State Warriors",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62651/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/bd70625b-1ece-4dfe-8d2b-38b88279dbba/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JJJJAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-15 08:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3416/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3423/image",
         "team1Title": "Phoenix Suns",
         "team2Title": "Atlanta Hawks",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62660/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/109d616d-ada2-481b-996a-a492718d6a60/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-15 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3411/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3410/image",
-        "team1Title": "Dallas Mavericks",
-        "team2Title": "Milwaukee Bucks",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62649/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -297,7 +267,7 @@
         "team1Title": "Women's U19 Asia Cup",
         "team2Title": "Women's U19 Asia Cup",
         "streamLink": "WILLOW SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k1xaein7ce/out/v1/0637e31a55074dc3bb585913925d6f91/cenc.mpd|drmScheme=clearkey&drmLicense=7adfc46274647c124f2e6be4f25c200a:b7811cdef969d99998f9fa7e31d026bc,) STARZPLAY FHD,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) T SPORTS HD,,http://103.209.196.22:84/feed1001/index.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BOXING | WWE NXT",
@@ -521,6 +491,16 @@
     },
     {
         "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-15 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3409/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3435/image",
+        "team1Title": "Chicago Bulls",
+        "team2Title": "Miami Heat",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62648/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/fad6c0f5-909b-4f94-befd-a87c9bee8e21/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/LLLLA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-15 06:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3424/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3436/image",
@@ -537,6 +517,26 @@
         "team1Title": "Boston Celtics",
         "team2Title": "Washington Wizards",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62645/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/10beca4d-88e9-48fd-bb87-e8eb3827f9c8/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JJJJA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-15 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3415/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3428/image",
+        "team1Title": "Memphis Grizzlies",
+        "team2Title": "Golden State Warriors",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62651/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/bd70625b-1ece-4dfe-8d2b-38b88279dbba/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JJJJAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-15 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3411/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3410/image",
+        "team1Title": "Dallas Mavericks",
+        "team2Title": "Milwaukee Bucks",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62649/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
