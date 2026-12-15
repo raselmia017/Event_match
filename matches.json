@@ -688,25 +688,5 @@
         "team2Title": "TNA iMPACT",
         "streamLink": "TNA LIVE HD,,https://word.onnext.site/dailymotion/live/playlist/54.m3u8",
         "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-16 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/135672/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2830/image",
-        "team1Title": "CE Europa",
-        "team2Title": "Málaga CF",
-        "streamLink": "FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) CRICFy LIVE,,https://live3979.zundrixmediapipeline.com/live/channel12.m3u8?",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-16 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/24379/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2816/image",
-        "team1Title": "Zamora CF",
-        "team2Title": "Real Betis",
-        "streamLink": "PREMIER SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|drmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pxa7i435wx/out/v1/19fb6a17a83548aa9ab6014096bd1c29/cenc.mpd|drmScheme=clearkey&drmLicense=e5fc34cf4871a43ad094eaa9c26b959b:13d47a3571c167350b6803d64203a182",
-        "isHot": false
     }
 ]
