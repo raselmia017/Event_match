@@ -110,6 +110,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-16 04:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4373/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/296494/image",
+        "team1Title": "Tulsa",
+        "team2Title": "Kennesaw St.",
+        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Copa del Rey",
         "matchTime": "2026-12-16 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/24329/image",
@@ -337,16 +347,6 @@
         "team1Title": "Trail Blazers",
         "team2Title": "Nuggets",
         "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
-        "matchTime": "2026-12-16 04:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4373/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/296494/image",
-        "team1Title": "Tulsa",
-        "team2Title": "Kennesaw St.",
-        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
         "isHot": false
     },
     {
