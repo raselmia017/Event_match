@@ -1,25 +1,5 @@
 [
     {
-        "eventTitle": "BOXING | Monday Night RAW",
-        "matchTime": "2026-12-01 06:01:00",
-        "team1Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "team2Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "team1Title": "WWE RAW",
-        "team2Title": "WWE RAW",
-        "streamLink": "WWE LIVE HD,,https://chatgpt.hereisman.net/playlist/62654/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) WEE RAW HD,,https://chatgpt.hereisman.net/playlist/58315/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) HD QUALITY 2,,https://admin2.formaturamaxi.com.br/wwealt.m3u8,) NXT FHD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) NXT HD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) NXT SD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BOXING | WWE Monday Night RAW",
-        "matchTime": "2026-12-01 06:00:00",
-        "team1Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "team2Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "team1Title": "WWE RAW: The John Cena Classic",
-        "team2Title": "WWE RAW: The John Cena Classic",
-        "streamLink": "WWE LIVE HD,,https://chatgpt.hereisman.net/playlist/62654/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/nnnn.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "AMERICAN FOOTBALL | NFL",
         "matchTime": "2026-11-01 07:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4386/image",
@@ -50,63 +30,13 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Liga MX, Apertura Women's",
-        "matchTime": "2026-12-15 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1939/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1933/image",
-        "team1Title": "CF América W",
-        "team2Title": "Pumas W",
-        "streamLink": "TUDN MEXICO FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|drmScheme=clearkey&drmLicense=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411,) CANAL5 MX+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Women's U19 Asia Cup",
         "matchTime": "2026-12-15 11:00:00",
         "team1Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
         "team2Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
         "team1Title": "Women's U19 Asia Cup",
         "team2Title": "Women's U19 Asia Cup",
-        "streamLink": "WILLOW SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k1xaein7ce/out/v1/0637e31a55074dc3bb585913925d6f91/cenc.mpd|drmScheme=clearkey&drmLicense=7adfc46274647c124f2e6be4f25c200a:b7811cdef969d99998f9fa7e31d026bc,) STARZPLAY FHD,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) T SPORTS HD,,http://103.209.196.22:84/feed1001/index.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-15 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3696/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3692/image",
-        "team1Title": "San Jose Sharks",
-        "team2Title": "Vancouver Canucks",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f7d64826-d275-49fb-b8a5-76e55e1b6880/master.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-15 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3427/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/5539/image",
-        "team1Title": "Los Angeles Lakers",
-        "team2Title": "New Orleans Pelicans",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62671/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY 2,,https://chatgpt.hereisman.net/playlist/62670/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3e63144a-3204-4f37-8671-02dc756129e6/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/LLLLAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-15 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/87428/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34654/image",
-        "team1Title": "Oregon State Beavers",
-        "team2Title": "Arizona State Sun Devils",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2026-12-15 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86766/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/49857/image",
-        "team1Title": "Stanford Cardinal",
-        "team2Title": "Northern Colorado Bears",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62668/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "WILLOW SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nkzdfjtdar/out/v1/d2b05ccba4e24be686167037a3630f02/cenc.mpd|drmScheme=clearkey&drmLicense=c39a14df6405a215f4c01f4871dfd12f:28e4916664bcb3ab6f5726c24ba5f879,) STARZPLAY FHD,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) T SPORTS HD,,http://103.209.196.22:84/feed1001/index.m3u8",
         "isHot": true
     },
     {
@@ -257,6 +187,16 @@
         "team1Title": "ILT20",
         "team2Title": "ILT20",
         "streamLink": "WILLOW SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd|drmScheme=clearkey&drmLicense=9306915bab41f18535fe2f98863609e8:848c28eb429de04795f59657b3cbe89e,) TNT2UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) FANCODE1 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga MX, Apertura Women's",
+        "matchTime": "2026-12-15 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1939/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1933/image",
+        "team1Title": "CF América W",
+        "team2Title": "Pumas W",
+        "streamLink": "TUDN MEXICO FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|drmScheme=clearkey&drmLicense=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411,) CANAL5 MX+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4",
         "isHot": false
     },
     {
@@ -411,6 +351,16 @@
     },
     {
         "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-15 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3696/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3692/image",
+        "team1Title": "San Jose Sharks",
+        "team2Title": "Vancouver Canucks",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f7d64826-d275-49fb-b8a5-76e55e1b6880/master.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
         "matchTime": "2026-12-15 08:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3682/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/530472/image",
@@ -507,6 +457,16 @@
         "team1Title": "Dallas Mavericks",
         "team2Title": "Milwaukee Bucks",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62649/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-15 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3427/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5539/image",
+        "team1Title": "Los Angeles Lakers",
+        "team2Title": "New Orleans Pelicans",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62671/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY 2,,https://chatgpt.hereisman.net/playlist/62670/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3e63144a-3204-4f37-8671-02dc756129e6/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/LLLLAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
@@ -630,6 +590,26 @@
         "isHot": false
     },
     {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-15 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/87428/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34654/image",
+        "team1Title": "Oregon State Beavers",
+        "team2Title": "Arizona State Sun Devils",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NCAA Men's Division I",
+        "matchTime": "2026-12-15 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/86766/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/49857/image",
+        "team1Title": "Stanford Cardinal",
+        "team2Title": "Northern Colorado Bears",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62668/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Liga de Primera",
         "matchTime": "2026-12-15 05:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3151/image",
@@ -637,6 +617,26 @@
         "team1Title": "Universidad Católica",
         "team2Title": "Everton de Viña del Mar",
         "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/HFFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BOXING | WWE Monday Night RAW",
+        "matchTime": "2026-12-01 06:00:00",
+        "team1Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "team2Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "team1Title": "WWE RAW: The John Cena Classic",
+        "team2Title": "WWE RAW: The John Cena Classic",
+        "streamLink": "WWE LIVE HD,,https://chatgpt.hereisman.net/playlist/62654/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/nnnn.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BOXING | Monday Night RAW",
+        "matchTime": "2026-12-01 06:01:00",
+        "team1Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "team2Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "team1Title": "WWE RAW",
+        "team2Title": "WWE RAW",
+        "streamLink": "WWE LIVE HD,,https://chatgpt.hereisman.net/playlist/62654/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) WEE RAW HD,,https://chatgpt.hereisman.net/playlist/58315/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) HD QUALITY 2,,https://admin2.formaturamaxi.com.br/wwealt.m3u8,) NXT FHD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) NXT HD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) NXT SD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
         "isHot": false
     },
     {
