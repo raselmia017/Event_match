@@ -10,6 +10,56 @@
         "isHot": true
     },
     {
+        "eventTitle": "BOXING | Monday Night RAW",
+        "matchTime": "2026-12-15 06:00:00",
+        "team1Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "team2Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "team1Title": "WWE RAW",
+        "team2Title": "WWE RAW",
+        "streamLink": "WEE RAW HD,,https://chatgpt.hereisman.net/playlist/58315/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) HD QUALITY 2,,https://admin2.formaturamaxi.com.br/wwealt.m3u8,) NXT FHD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) NXT HD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) NXT SD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-15 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3699/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3687/image",
+        "team1Title": "Philadelphia Flyers",
+        "team2Title": "Florida Panthers",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-15 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3430/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3433/image",
+        "team1Title": "Charlotte Hornets",
+        "team2Title": "Toronto Raptors",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62637/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-15 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3437/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3420/image",
+        "team1Title": "Orlando Magic",
+        "team2Title": "Philadelphia 76ers",
+        "streamLink": "TSN4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) SERVER+ HD,,https://chatgpt.hereisman.net/playlist/62640/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62643/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-15 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3424/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3436/image",
+        "team1Title": "Detroit Pistons",
+        "team2Title": "Brooklyn Nets",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62642/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD,,https://chatgpt.hereisman.net/playlist/62634/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": true
+    },
+    {
         "eventTitle": "CRICKET | Twenty20 International Women",
         "matchTime": "2026-12-16 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/213120/image",
@@ -57,7 +107,7 @@
         "team1Title": "CF América W",
         "team2Title": "Pumas W",
         "streamLink": "TUDN MEXICO FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|drmScheme=clearkey&drmLicense=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411,) CANAL5 MX+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BOXING | One Friday Fights",
@@ -160,16 +210,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "BOXING | Monday Night RAW",
-        "matchTime": "2026-12-15 06:00:00",
-        "team1Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "team2Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "team1Title": "WWE RAW",
-        "team2Title": "WWE RAW",
-        "streamLink": "WEE RAW HD,,https://chatgpt.hereisman.net/playlist/58315/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) HD QUALITY 2,,https://admin2.formaturamaxi.com.br/wwealt.m3u8,) NXT FHD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) NXT HD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) NXT SD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "HOCKEY | NHL",
         "matchTime": "2026-12-15 06:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3690/image",
@@ -200,52 +240,12 @@
         "isHot": false
     },
     {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2026-12-15 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3699/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3687/image",
-        "team1Title": "Philadelphia Flyers",
-        "team2Title": "Florida Panthers",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-15 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3430/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3433/image",
-        "team1Title": "Charlotte Hornets",
-        "team2Title": "Toronto Raptors",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-15 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3437/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3420/image",
-        "team1Title": "Orlando Magic",
-        "team2Title": "Philadelphia 76ers",
-        "streamLink": "TSN4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-15 07:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3409/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3435/image",
         "team1Title": "Chicago Bulls",
         "team2Title": "Miami Heat",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-15 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3424/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3436/image",
-        "team1Title": "Detroit Pistons",
-        "team2Title": "Brooklyn Nets",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
@@ -256,7 +256,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3431/image",
         "team1Title": "Boston Celtics",
         "team2Title": "Washington Wizards",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62645/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -267,7 +267,7 @@
         "team1Title": "Memphis Grizzlies",
         "team2Title": "Golden State Warriors",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
@@ -287,7 +287,7 @@
         "team1Title": "Dallas Mavericks",
         "team2Title": "Milwaukee Bucks",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBA",
