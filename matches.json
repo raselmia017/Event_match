@@ -1,15 +1,5 @@
 [
     {
-        "eventTitle": "CRICKET | One Day International Women",
-        "matchTime": "2026-12-15 10:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187806/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/213117/image",
-        "team1Title": "Sri Lanka Women",
-        "team2Title": "Australia Women",
-        "streamLink": "FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Big Bash League",
         "matchTime": "2026-12-15 14:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187736/image",
@@ -217,6 +207,16 @@
         "team1Title": "New Zealand Women",
         "team2Title": "Bangladesh Women",
         "streamLink": "PRIME VIDEO - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5z6mbr0iw/out/v1/f5089ec2922a40ebb3fe1fbdaf9c2799/cenc.mpd|drmScheme=clearkey&drmLicense=b567a6934c88fa5420401edfa6a9d6af:5d7eff206e4b4d0dc5568659edf5e7a8,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) SonyLiv,,https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1512/ENG/master.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | One Day International Women",
+        "matchTime": "2026-12-18 10:30:58",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187806/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/213117/image",
+        "team1Title": "Sri Lanka Women",
+        "team2Title": "Australia Women",
+        "streamLink": "FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
         "isHot": false
     },
     {
