@@ -110,16 +110,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-15 07:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3412/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3421/image",
-        "team1Title": "Houston Rockets",
-        "team2Title": "New York Knicks",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62655/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY +,,https://chatgpt.hereisman.net/playlist/62657/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/be1a4ab9-e45c-40da-86be-61b2dab71bd1/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/LLLLAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "BASKETBALL | NCAA Men's Division I",
         "matchTime": "2026-12-15 08:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/303989/image",
@@ -537,6 +527,16 @@
         "team1Title": "Dallas Mavericks",
         "team2Title": "Milwaukee Bucks",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62649/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-15 07:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3412/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3421/image",
+        "team1Title": "Houston Rockets",
+        "team2Title": "New York Knicks",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62655/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY +,,https://chatgpt.hereisman.net/playlist/62657/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/be1a4ab9-e45c-40da-86be-61b2dab71bd1/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/LLLLAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
