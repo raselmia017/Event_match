@@ -1,5 +1,15 @@
 [
     {
+        "eventTitle": "BOXING | Monday Night RAW",
+        "matchTime": "2026-12-01 06:01:00",
+        "team1Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "team2Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
+        "team1Title": "WWE RAW",
+        "team2Title": "WWE RAW",
+        "streamLink": "WWE LIVE HD,,https://chatgpt.hereisman.net/playlist/62654/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) WEE RAW HD,,https://chatgpt.hereisman.net/playlist/58315/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) HD QUALITY 2,,https://admin2.formaturamaxi.com.br/wwealt.m3u8,) NXT FHD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) NXT HD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) NXT SD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "BOXING | WWE Monday Night RAW",
         "matchTime": "2026-12-01 06:00:00",
         "team1Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
@@ -7,6 +17,16 @@
         "team1Title": "WWE RAW: The John Cena Classic",
         "team2Title": "WWE RAW: The John Cena Classic",
         "streamLink": "WWE LIVE HD,,https://chatgpt.hereisman.net/playlist/62654/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/nnnn.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-11-01 07:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4386/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4345/image",
+        "team1Title": "Jacksonville Jaguars",
+        "team2Title": "Pittsburgh Steelers",
+        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) ESPN DEPORTES+ FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) MANNINGCAST + HD,,https://chatgpt.hereisman.net/playlist/62111/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD TV,,https://chatgpt.hereisman.net/playlist/62653/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD 1,,https://chatgpt.hereisman.net/playlist/62633/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD 2,,https://chatgpt.hereisman.net/playlist/62632/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD 3,,https://chatgpt.hereisman.net/playlist/62631/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/KGGGX.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) 2. LOW QUALITY (USE VPN),,http://193.47.62.50/hls/KGGG.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -27,16 +47,6 @@
         "team1Title": "CF América W",
         "team2Title": "Pumas W",
         "streamLink": "TUDN MEXICO FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|drmScheme=clearkey&drmLicense=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411,) CANAL5 MX+ FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|drmScheme=clearkey&drmLicense=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BOXING | Monday Night RAW",
-        "matchTime": "2026-12-15 06:00:00",
-        "team1Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "team2Logo": "https://i.ibb.co/Hmg2K3Q/20260310-201809.png",
-        "team1Title": "WWE RAW",
-        "team2Title": "WWE RAW",
-        "streamLink": "WWE LIVE HD,,https://chatgpt.hereisman.net/playlist/62654/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) WEE RAW HD,,https://chatgpt.hereisman.net/playlist/58315/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY,,https://admin2.formaturamaxi.com.br/wwe.m3u8,) HD QUALITY 2,,https://admin2.formaturamaxi.com.br/wwealt.m3u8,) NXT FHD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) NXT HD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8,) NXT SD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
         "isHot": true
     },
     {
@@ -127,6 +137,16 @@
         "team1Title": "Dallas Mavericks",
         "team2Title": "Milwaukee Bucks",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62649/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.59/hls/OOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-15 07:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3412/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3421/image",
+        "team1Title": "Houston Rockets",
+        "team2Title": "New York Knicks",
+        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62655/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) HD QUALITY +,,https://chatgpt.hereisman.net/playlist/62657/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/be1a4ab9-e45c-40da-86be-61b2dab71bd1/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/LLLLAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -280,16 +300,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "AMERICAN FOOTBALL | NFL",
-        "matchTime": "2026-12-15 07:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4386/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4345/image",
-        "team1Title": "Jacksonville Jaguars",
-        "team2Title": "Pittsburgh Steelers",
-        "streamLink": "TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,) TSN4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) TSN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) TSN1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) ESPN DEPORTES+ FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) SERVER+ HD TV,,https://chatgpt.hereisman.net/playlist/62653/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD 1,,https://chatgpt.hereisman.net/playlist/62633/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD 2,,https://chatgpt.hereisman.net/playlist/62632/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SERVER+ HD 3,,https://chatgpt.hereisman.net/playlist/62631/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) LOW QUALITY (USE VPN),,http://193.47.62.50/hls/KGGGX.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,) 2. LOW QUALITY (USE VPN),,http://193.47.62.50/hls/KGGG.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Women's U19 Asia Cup",
         "matchTime": "2026-12-15 11:00:00",
         "team1Logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
@@ -316,7 +326,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/530472/image",
         "team1Title": "Colorado Avalanche",
         "team2Title": "Utah Mammoth",
-        "streamLink": "PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "streamLink": "PREMIER1 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62661/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
         "isHot": true
     },
     {
@@ -347,16 +357,6 @@
         "team1Title": "Utah Jazz",
         "team2Title": "Minnesota Timberwolves",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/2533fc41-90a5-4798-a534-9e4a3aa9040d/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.41/hls/JJJJAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-15 07:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3412/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3421/image",
-        "team1Title": "Houston Rockets",
-        "team2Title": "New York Knicks",
-        "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,) SPORTSCAST,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/be1a4ab9-e45c-40da-86be-61b2dab71bd1/master.m3u8,) LOW QUALITY (USE VPN),,http://193.47.62.44/hls/LLLLAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -627,6 +627,16 @@
         "team1Title": "Alabama Crimson Tide",
         "team2Title": "West Georgia Wolves",
         "streamLink": "SERVER TV+ HD,,https://chatgpt.hereisman.net/playlist/62621/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Liga de Primera",
+        "matchTime": "2026-12-15 05:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3151/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5032/image",
+        "team1Title": "Universidad Católica",
+        "team2Title": "Everton de Viña del Mar",
+        "streamLink": "SERVER TV+ HD,,http://193.47.62.41/hls/HFFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     },
     {
