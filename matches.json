@@ -50,6 +50,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-16 20:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34313/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/530631/image",
+        "team1Title": "Al-Shabab",
+        "team2Title": "Neom",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | ASEAN Club Championship",
         "matchTime": "2026-12-16 18:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/189945/image",
@@ -57,6 +67,16 @@
         "team1Title": "Borneo",
         "team2Title": "Ratchaburi",
         "streamLink": "SD SERVER,,http://193.47.62.41/hls/JRRRAAAAA.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Taça de Portugal",
+        "matchTime": "2026-12-16 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2999/image",
+        "team1Title": "Gil Vicente",
+        "team2Title": "Braga",
+        "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": true
     },
     {
@@ -77,16 +97,6 @@
         "team1Title": "GOLF EVENTOS",
         "team2Title": "GOLF EVENTOS",
         "streamLink": "SKY GOLF FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,) SKY GOLF ALT,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,) SD SERVER,,http://193.47.62.59/hls/UUUU.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | IPL Auction 2027",
-        "matchTime": "2026-12-16 11:00:12",
-        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
-        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
-        "team1Title": "IPL Auction",
-        "team2Title": "IPL Auction",
-        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd|drmScheme=clearkey&drmLicense=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd|drmScheme=clearkey&drmLicense=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c,) HOTSTAR HIN - IN,,https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd|drmScheme=clearkey&drmLicense=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774,) HOTSTAR ENG - IN,,https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd|drmScheme=clearkey&drmLicense=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a",
         "isHot": true
     },
     {
@@ -180,16 +190,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-16 20:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34313/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/530631/image",
-        "team1Title": "Al-Shabab",
-        "team2Title": "Neom",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | Copa del Rey",
         "matchTime": "2026-12-17 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/263549/image",
@@ -226,16 +226,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/41/image",
         "team1Title": "Crystal Palace",
         "team2Title": "Sunderland",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Taça de Portugal",
-        "matchTime": "2026-12-16 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2999/image",
-        "team1Title": "Gil Vicente",
-        "team2Title": "Braga",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
@@ -947,6 +937,16 @@
         "team1Title": "TNA iMPACT",
         "team2Title": "TNA iMPACT",
         "streamLink": "TNA LIVE HD,,https://word.onnext.site/dailymotion/live/playlist/54.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | IPL Auction 2027",
+        "matchTime": "2026-12-16 11:00:12",
+        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
+        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
+        "team1Title": "IPL Auction",
+        "team2Title": "IPL Auction",
+        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd|drmScheme=clearkey&drmLicense=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd|drmScheme=clearkey&drmLicense=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c,) HOTSTAR HIN - IN,,https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd|drmScheme=clearkey&drmLicense=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774,) HOTSTAR ENG - IN,,https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd|drmScheme=clearkey&drmLicense=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a",
         "isHot": false
     }
 ]
