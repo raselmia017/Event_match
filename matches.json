@@ -40,16 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Eurojackpot KNVB Beker",
-        "matchTime": "2026-12-17 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/35040/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2950/image",
-        "team1Title": "Hoek",
-        "team2Title": "AZ",
-        "streamLink": "LOW QUALITY,,http://193.47.62.43/hls/kkkkAA.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | UEFA Women's Champions League",
         "matchTime": "2026-12-17 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/325685/image",
@@ -977,6 +967,16 @@
         "team1Title": "Girona",
         "team2Title": "Alavés",
         "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1/ed01036b32ae4e92ac85b6f9ba3e6230/cenc.mpd|drmScheme=clearkey&drmLicense=4765f4b9e26188d8ada71324fd98f9b2:a5dda50c9ecb7e3489f030f9199922e8,) SD SERVER,,http://193.47.62.43/hls/HYHYHYAAQQ.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Eurojackpot KNVB Beker",
+        "matchTime": "2026-12-17 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/35040/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2950/image",
+        "team1Title": "Hoek",
+        "team2Title": "AZ",
+        "streamLink": "LOW QUALITY,,http://193.47.62.43/hls/kkkkAA.m3u8",
         "isHot": false
     },
     {
