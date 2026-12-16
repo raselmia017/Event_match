@@ -10,36 +10,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "CRICKET | One Day International",
-        "matchTime": "2026-12-16 14:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187765/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187756/image",
-        "team1Title": "IND",
-        "team2Title": "SL",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd|drmScheme=clearkey&drmLicense=9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060,) TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd|drmScheme=clearkey&drmLicense=9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060,) SKY SPORT NZ FHD,,https://dice-live-oc.akamaized.net/hdntl=exp=1797493721~acl=*dash%2flive%2f2093797%2f219026-341980%2f*!*dash%2flive%2f2093797-b%2f219026-341980-b%2f*!%2fv1%2fdashsegment%2f*~id=4a025df4-733a-4271-beea-812c450cf922~data=hdntl,dWlkPTMzMDE1MHxkY2Uuc2t5bnomc3JjPWRnZSZpcD0xNzIuNjkuMC4xNDYmZXhwPTE3OTc0OTM3NDQmZWlkPTIxOTAyNiZjaWQ9ZGNlLnNreW56Jm9pZD0zMTgmdHlwZT1MSVZFJmRhcD0w~hmac=23f5ab6ab8fc281e3da939fa44882a60d2b2527f89638f4862002e748333fbc1/dash/live/2093797/219026-341980/manifest-d.mpd|drmScheme=clearkey&drmLicense=25e014e933b441c9a96fa35f422be951:7b840be6e72347c484018232ac80a85a,) TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) SD SERVER,,http://193.47.62.59/hls/AAAAqq.m3u8,) HOTSTAR HIN (IND),,https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8,) HOTSTAR ENG (IND),,https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd|drmScheme=clearkey&drmLicense=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1,) HOTSTAR TAM (IND),,https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd|drmScheme=clearkey&drmLicense=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0,) HOTSTAR TEL (IND),,https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd|drmScheme=clearkey&drmLicense=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22,) HOTSTAR KAN (IND),,https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd|drmScheme=clearkey&drmLicense=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e,) FANCODE (IND),,https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8,) SS HINDI FHD (IND),,https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8,) SS TAMIL (IND),,https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8,) SS TELUGU (IND),,https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | IPL Auction 2027",
-        "matchTime": "2026-12-16 11:00:00",
-        "team1Logo": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-        "team2Logo": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
-        "team1Title": "IPL Auction 2027",
-        "team2Title": "IPL Auction 2027",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd|drmScheme=clearkey&drmLicense=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd|drmScheme=clearkey&drmLicense=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7,) SandBrix HD,,https://amssandbrix.sandbrix.live/sandbrix/streams/Vi4nR5skHgvqsptZ759070959985.m3u8,) HOTSTAR HIN (IND),,https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd|drmScheme=clearkey&drmLicense=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774,) HOTSTAR ENG (IND),,https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd|drmScheme=clearkey&drmLicense=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a,) HOTSTAR TAM (IND),,https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd|drmScheme=clearkey&drmLicense=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf,) HOTSTAR TEL (IND),,https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd|drmScheme=clearkey&drmLicense=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc,) HOTSTAR KAN (IND),,https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd|drmScheme=clearkey&drmLicense=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065,) STAR ENGLISH HD,,https://spchown.bondsplive.site/852142/logosp.webp,) STAR HINDI HD,,https://spchown.bondsplive.site/852143/logosp.webp,) WILLOW2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd|drmScheme=clearkey&drmLicense=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c,) SD SERVER,,http://193.47.62.50/hls/PPPP.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | One Day International",
-        "matchTime": "2026-12-16 14:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/213118/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/213119/image",
-        "team1Title": "SA-W",
-        "team2Title": "IND-W",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd|drmScheme=clearkey&drmLicense=51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd|drmScheme=clearkey&drmLicense=51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903,) A SPORTS HD,,https://live.msnetworks.net/a-sports/master.m3u8,) HOTSTAR (IND),,https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd|drmScheme=clearkey&drmLicense=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f,) WILLOW2 HD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) WILLOW2 ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) SD SERVER,,http://193.47.62.59/hls/AAAA.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Saudi Pro League",
         "matchTime": "2026-12-16 22:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/168094/image",
@@ -50,32 +20,12 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-16 20:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34313/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/530631/image",
-        "team1Title": "Al-Shabab",
-        "team2Title": "Neom",
-        "streamLink": "HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel16.m3u8,) SD SERVER,,http://193.47.62.41/hls/HHVV.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Copa del Rey",
         "matchTime": "2026-12-17 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/5067/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/2848/image",
         "team1Title": "Castellón",
         "team2Title": "Albacete",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Taça de Portugal",
-        "matchTime": "2026-12-16 21:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2999/image",
-        "team1Title": "Gil Vicente",
-        "team2Title": "Braga",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": true
     },
@@ -130,16 +80,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-16 20:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/34313/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/530631/image",
-        "team1Title": "Al-Shabab",
-        "team2Title": "Neom SC",
-        "streamLink": "CRICFy LIVE,,https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | FIFA Intercontinental Cup",
         "matchTime": "2026-12-16 22:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/1644/image",
@@ -170,6 +110,26 @@
         "isHot": false
     },
     {
+        "eventTitle": "CRICKET | Big Bash League",
+        "matchTime": "2026-12-17 14:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187759/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187736/image",
+        "team1Title": "HUR",
+        "team2Title": "HEA",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | One Day International",
+        "matchTime": "2026-12-19 14:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187765/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187756/image",
+        "team1Title": "IND",
+        "team2Title": "SL",
+        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd|drmScheme=clearkey&drmLicense=9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060,) TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd|drmScheme=clearkey&drmLicense=9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060,) SKY SPORT NZ FHD,,https://dice-live-oc.akamaized.net/hdntl=exp=1797493721~acl=*dash%2flive%2f2093797%2f219026-341980%2f*!*dash%2flive%2f2093797-b%2f219026-341980-b%2f*!%2fv1%2fdashsegment%2f*~id=4a025df4-733a-4271-beea-812c450cf922~data=hdntl,dWlkPTMzMDE1MHxkY2Uuc2t5bnomc3JjPWRnZSZpcD0xNzIuNjkuMC4xNDYmZXhwPTE3OTc0OTM3NDQmZWlkPTIxOTAyNiZjaWQ9ZGNlLnNreW56Jm9pZD0zMTgmdHlwZT1MSVZFJmRhcD0w~hmac=23f5ab6ab8fc281e3da939fa44882a60d2b2527f89638f4862002e748333fbc1/dash/live/2093797/219026-341980/manifest-d.mpd|drmScheme=clearkey&drmLicense=25e014e933b441c9a96fa35f422be951:7b840be6e72347c484018232ac80a85a,) TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) SD SERVER,,http://193.47.62.59/hls/AAAAqq.m3u8,) HOTSTAR HIN (IND),,https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8,) HOTSTAR ENG (IND),,https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd|drmScheme=clearkey&drmLicense=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1,) HOTSTAR TAM (IND),,https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd|drmScheme=clearkey&drmLicense=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0,) HOTSTAR TEL (IND),,https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd|drmScheme=clearkey&drmLicense=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22,) HOTSTAR KAN (IND),,https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd|drmScheme=clearkey&drmLicense=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e,) FANCODE (IND),,https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8,) SS HINDI FHD (IND),,https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8,) SS TAMIL (IND),,https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8,) SS TELUGU (IND),,https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "CRICKET | One Day International Women",
         "matchTime": "2026-12-18 04:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/213115/image",
@@ -196,6 +156,26 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/213117/image",
         "team1Title": "SL-W",
         "team2Title": "AUS-W",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Big Bash League",
+        "matchTime": "2026-12-18 14:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187762/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187763/image",
+        "team1Title": "STA",
+        "team2Title": "STR",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Big Bash League",
+        "matchTime": "2026-12-19 14:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187758/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187764/image",
+        "team1Title": "THU",
+        "team2Title": "SIX",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
@@ -790,13 +770,23 @@
         "isHot": false
     },
     {
-        "eventTitle": "CRICKET | Big Bash League",
-        "matchTime": "2026-12-16 14:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187758/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187763/image",
-        "team1Title": "THU",
-        "team2Title": "STR",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cr3dslzwft/out/v1/f82f91d32acc42e98bdfc1a92dde36ca/cenc.mpd|drmScheme=clearkey&drmLicense=8c114d6641c688fdab83fe7f9b68f38e:62e4e761a1ecb5cc365776e3a173ad97,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/cr3dslzwft/out/v1/f82f91d32acc42e98bdfc1a92dde36ca/cenc.mpd|drmScheme=clearkey&drmLicense=8c114d6641c688fdab83fe7f9b68f38e:62e4e761a1ecb5cc365776e3a173ad97,) SandBrix HD,,https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) SD SERVER,,http://193.47.62.59/hls/AAAAq.m3u8",
+        "eventTitle": "CRICKET | IPL Auction 2027",
+        "matchTime": "2026-12-16 11:00:00",
+        "team1Logo": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
+        "team2Logo": "https://i.ibb.co/m5P7Gppw/20261216-001828.png",
+        "team1Title": "IPL Auction 2027",
+        "team2Title": "IPL Auction 2027",
+        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd|drmScheme=clearkey&drmLicense=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd|drmScheme=clearkey&drmLicense=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7,) SandBrix HD,,https://amssandbrix.sandbrix.live/sandbrix/streams/Vi4nR5skHgvqsptZ759070959985.m3u8,) HOTSTAR HIN (IND),,https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd|drmScheme=clearkey&drmLicense=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774,) HOTSTAR ENG (IND),,https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd|drmScheme=clearkey&drmLicense=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a,) HOTSTAR TAM (IND),,https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd|drmScheme=clearkey&drmLicense=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf,) HOTSTAR TEL (IND),,https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd|drmScheme=clearkey&drmLicense=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc,) HOTSTAR KAN (IND),,https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd|drmScheme=clearkey&drmLicense=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065,) STAR ENGLISH HD,,https://spchown.bondsplive.site/852142/logosp.webp,) STAR HINDI HD,,https://spchown.bondsplive.site/852143/logosp.webp,) WILLOW2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd|drmScheme=clearkey&drmLicense=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c,) SD SERVER,,http://193.47.62.50/hls/PPPP.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | One Day International",
+        "matchTime": "2026-12-16 14:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/213118/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/213119/image",
+        "team1Title": "SA-W",
+        "team2Title": "IND-W",
+        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd|drmScheme=clearkey&drmLicense=51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd|drmScheme=clearkey&drmLicense=51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903,) A SPORTS HD,,https://live.msnetworks.net/a-sports/master.m3u8,) HOTSTAR (IND),,https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd|drmScheme=clearkey&drmLicense=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f,) WILLOW2 HD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) WILLOW2 ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247,) SD SERVER,,http://193.47.62.59/hls/AAAA.m3u8",
         "isHot": false
     },
     {
@@ -816,7 +806,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/269199/image",
         "team1Title": "Al-Fateh",
         "team2Title": "Al-Kholood",
-        "streamLink": "HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel18.m3u8,) SD SERVER,,http://193.47.62.41/hls/JRRRAAAAAQQQ.m3u8,) CRICFy LIVE,,https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?",
+        "streamLink": "HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel18.m3u8,) SD SERVER,,http://193.47.62.41/hls/JRRRAAAAAQQQ.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-16 20:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34313/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/530631/image",
+        "team1Title": "Al-Shabab",
+        "team2Title": "Neom",
+        "streamLink": "HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel16.m3u8,) SD SERVER,,http://193.47.62.41/hls/HHVV.m3u8",
         "isHot": false
     },
     {
@@ -857,6 +857,16 @@
         "team1Title": "EPL GOAL RUSH",
         "team2Title": "EPL GOAL RUSH",
         "streamLink": "PEACOCK FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0iwgxxpom8/out/v1/49b9096551ac475ea0d69e6705a6e954/cenc.mpd|drmScheme=clearkey&drmLicense=5686b04563fab4da9aca869a375ec72b:51db289bd0ae17d8fa9ca84eaceae3a8,) SKY SPORT DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) PEACOCK ALT,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0iwgxxpom8/out/v1/49b9096551ac475ea0d69e6705a6e954/cenc.mpd|drmScheme=clearkey&drmLicense=5686b04563fab4da9aca869a375ec72b:51db289bd0ae17d8fa9ca84eaceae3a8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Taça de Portugal",
+        "matchTime": "2026-12-16 21:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3010/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2999/image",
+        "team1Title": "Gil Vicente",
+        "team2Title": "Braga",
+        "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
     {
@@ -937,6 +947,16 @@
         "team1Title": "India",
         "team2Title": "Sri Lanka",
         "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd|drmScheme=clearkey&drmLicense=9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd|drmScheme=clearkey&drmLicense=9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) HOTSTAR HIN - IN,,https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?|drmScheme=clearkey&drmLicense=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc,) HOTSTAR ENG - IN,,https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?|drmScheme=clearkey&drmLicense=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1,) FANCODE - IN,,https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-16 20:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/34313/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/530631/image",
+        "team1Title": "Al-Shabab",
+        "team2Title": "Neom SC",
+        "streamLink": "CRICFy LIVE,,https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?",
         "isHot": false
     }
 ]
