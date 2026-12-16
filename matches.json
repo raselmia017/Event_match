@@ -120,16 +120,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "CRICKET | Big Bash League",
-        "matchTime": "2026-12-16 14:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187758/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187763/image",
-        "team1Title": "Sydney Thunder",
-        "team2Title": "Adelaide Strikers",
-        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cr3dslzwft/out/v1/f82f91d32acc42e98bdfc1a92dde36ca/cenc.mpd|drmScheme=clearkey&drmLicense=8c114d6641c688fdab83fe7f9b68f38e:62e4e761a1ecb5cc365776e3a173ad97,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/cr3dslzwft/out/v1/f82f91d32acc42e98bdfc1a92dde36ca/cenc.mpd|drmScheme=clearkey&drmLicense=8c114d6641c688fdab83fe7f9b68f38e:62e4e761a1ecb5cc365776e3a173ad97,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | One Day International",
         "matchTime": "2026-12-16 14:30:18",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187765/image",
