@@ -20,16 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | EFL Cup",
-        "matchTime": "2026-12-17 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/41/image",
-        "team1Title": "Crystal Palace",
-        "team2Title": "Sunderland",
-        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/frrwv8zzai/out/v1/7bb3f873643a453aa87f2e232a48949d/cenc-sd.mpd|drmScheme=clearkey&drmLicense=a45f4cc1c445941401f6b6700739a378:9f6b4344f18cc9c9f3cdc5eddbf98706,) PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeao2myqv9/out/v1/1d8af3b0c51c4ad5a31a1103d83b1115/cenc.mpd|drmScheme=clearkey&drmLicense=e86f6163bf1362b33411fa5c8fa18a76:ba33ce0d5b3162e780c299167c977fd5,) beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) SKY SPORT MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) SPORTSCAST FHD,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9e4f61cf-9e38-415d-baf4-efc2bb03d386/master.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/62735/load-playlist.m3u8,) LOW QUALITY,,http://193.47.62.47/hls/LDDDDA.m3u8,) DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/frrwv8zzai/out/v1/7bb3f873643a453aa87f2e232a48949d/cenc-sd.mpd|drmScheme=clearkey&drmLicense=a45f4cc1c445941401f6b6700739a378:9f6b4344f18cc9c9f3cdc5eddbf98706,) PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeao2myqv9/out/v1/1d8af3b0c51c4ad5a31a1103d83b1115/cenc.mpd|drmScheme=clearkey&drmLicense=e86f6163bf1362b33411fa5c8fa18a76:ba33ce0d5b3162e780c299167c977fd5",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | UEFA Women's Champions League",
         "matchTime": "2026-12-17 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/333128/image",
@@ -180,16 +170,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | UCL Golazo Show",
-        "matchTime": "2026-12-17 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-        "team2Logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-        "team1Title": "The Golazo Show",
-        "team2Title": "The Golazo Show",
-        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wpgujqhbq4/out/v1/f5983012f164444f92d18e9212e8825a/cenc.mpd|drmScheme=clearkey&drmLicense=ac260e7cfed18efa45d25eb32c90e676:369390322300b55587700c68e63d0886,) PARAMOUNT+ ALT,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wpgujqhbq4/out/v1/f5983012f164444f92d18e9212e8825a/cenc.mpd|drmScheme=clearkey&drmLicense=ac260e7cfed18efa45d25eb32c90e676:369390322300b55587700c68e63d0886,) DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/unlu8d3ok9/out/v1/3f60b904091e4c5eab103e43b62685b2/cenc.mpd|drmScheme=clearkey&drmLicense=0a02f4f4a960009e5cdb062f53e4ab1a:4a31a30770398ef6a1ce171941228f25,) SD SERVER,,http://193.47.62.41/hls/KFFFAAAA.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHERS | GOLF EVENTOS",
         "matchTime": "2026-11-06 11:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
@@ -316,7 +296,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/264964/image",
         "team1Title": "Servette FC Chênois Féminin",
         "team2Title": "Paris FC",
-        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uprxozywev/out/v1/b740972806324af6ae5a51f06537639c/cenc.mpd|drmScheme=clearkey&drmLicense=dff636bfc1f8e61f1351602cd182dd4b:d954fd5aee65d7570e690c682c7fab4e",
         "isHot": true
     },
     {
@@ -930,6 +910,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | EFL Cup",
+        "matchTime": "2026-12-17 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/41/image",
+        "team1Title": "Crystal Palace",
+        "team2Title": "Sunderland",
+        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/frrwv8zzai/out/v1/7bb3f873643a453aa87f2e232a48949d/cenc-sd.mpd|drmScheme=clearkey&drmLicense=a45f4cc1c445941401f6b6700739a378:9f6b4344f18cc9c9f3cdc5eddbf98706,) PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeao2myqv9/out/v1/1d8af3b0c51c4ad5a31a1103d83b1115/cenc.mpd|drmScheme=clearkey&drmLicense=e86f6163bf1362b33411fa5c8fa18a76:ba33ce0d5b3162e780c299167c977fd5,) beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd|drmScheme=clearkey&drmLicense=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) SKY SPORT MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) SPORTSCAST FHD,,https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9e4f61cf-9e38-415d-baf4-efc2bb03d386/master.m3u8,) HD SERVER,,https://chatgpt.hereisman.net/playlist/62735/load-playlist.m3u8,) LOW QUALITY,,http://193.47.62.47/hls/LDDDDA.m3u8,) DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/frrwv8zzai/out/v1/7bb3f873643a453aa87f2e232a48949d/cenc-sd.mpd|drmScheme=clearkey&drmLicense=a45f4cc1c445941401f6b6700739a378:9f6b4344f18cc9c9f3cdc5eddbf98706,) PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeao2myqv9/out/v1/1d8af3b0c51c4ad5a31a1103d83b1115/cenc.mpd|drmScheme=clearkey&drmLicense=e86f6163bf1362b33411fa5c8fa18a76:ba33ce0d5b3162e780c299167c977fd5",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | ASEAN Club Championship",
         "matchTime": "2026-12-16 17:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/33120/image",
@@ -1007,6 +997,16 @@
         "team1Title": "Reus",
         "team2Title": "Real Sociedad",
         "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/crhl4o4raj/out/v1/98a7523f64984f9f980ada00be762e8f/cenc.mpd|drmScheme=clearkey&drmLicense=d388e8aad5463d5b73b61bffc8d7a5d7:869436e452c09b73b98f328c98540066,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) SD SERVER,,http://193.47.62.43/hls/HYHYHYAAQQQ.m3u8,) HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel24.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UCL Golazo Show",
+        "matchTime": "2026-12-17 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+        "team2Logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+        "team1Title": "The Golazo Show",
+        "team2Title": "The Golazo Show",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wpgujqhbq4/out/v1/f5983012f164444f92d18e9212e8825a/cenc.mpd|drmScheme=clearkey&drmLicense=ac260e7cfed18efa45d25eb32c90e676:369390322300b55587700c68e63d0886,) PARAMOUNT+ ALT,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wpgujqhbq4/out/v1/f5983012f164444f92d18e9212e8825a/cenc.mpd|drmScheme=clearkey&drmLicense=ac260e7cfed18efa45d25eb32c90e676:369390322300b55587700c68e63d0886,) DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/unlu8d3ok9/out/v1/3f60b904091e4c5eab103e43b62685b2/cenc.mpd|drmScheme=clearkey&drmLicense=0a02f4f4a960009e5cdb062f53e4ab1a:4a31a30770398ef6a1ce171941228f25,) SD SERVER,,http://193.47.62.41/hls/KFFFAAAA.m3u8",
         "isHot": false
     },
     {
