@@ -20,16 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-17 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/21895/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/168090/image",
-        "team1Title": "Al-Hilal",
-        "team2Title": "Abha",
-        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) FOX SOCCER+ HD,,https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd|drmScheme=clearkey&drmLicense=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f,) HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel2.m3u8,) CRICFy LIVE,,https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Copa del Rey",
         "matchTime": "2026-12-18 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/324871/image",
@@ -77,6 +67,26 @@
         "team1Title": "ILT T20",
         "team2Title": "ILT T20",
         "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd|drmScheme=clearkey&drmLicense=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd|drmScheme=clearkey&drmLicense=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) ZEE ZEST - IN,,https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd|drmScheme=clearkey&drmLicense=ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735,) UNITE8 SPORTS - IN,,https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd|drmScheme=clearkey&drmLicense=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-18 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4488/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2852/image",
+        "team1Title": "Cádiz",
+        "team2Title": "Sporting Gijón",
+        "streamLink": "HD,,https://live1.quickscoreboardz.com/live/channel29/playlist.m3u8?wsSecret=2adb059e17c8b5597f4273c6504fdb64&wsABSTime=1797573248?",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-18 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/324871/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2822/image",
+        "team1Title": "FC Andorra",
+        "team2Title": "CD Tenerife",
+        "streamLink": "HD,,https://live3979.zundrixmediapipeline.com/live/channel10.m3u8?",
         "isHot": true
     },
     {
@@ -530,36 +540,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-18 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4488/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2852/image",
-        "team1Title": "Cádiz",
-        "team2Title": "Sporting Gijón",
-        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-18 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/324871/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2822/image",
-        "team1Title": "FC Andorra",
-        "team2Title": "CD Tenerife",
-        "streamLink": "HD,,https://live3979.zundrixmediapipeline.com/live/channel10.m3u8?",
-        "isHot": false
-    },
-    {
-        "eventTitle": "CRICKET | Twenty20 International Women",
-        "matchTime": "2026-12-18 00:00:23",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/213120/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187808/image",
-        "team1Title": "West Indies Women",
-        "team2Title": "Pakistan Women",
-        "streamLink": "FANCODE 1 - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) FANCODE 2 - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | UEFA Conference League",
         "matchTime": "2026-12-18 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2953/image",
@@ -810,6 +790,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
+        "matchTime": "2026-12-18 14:00:33",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
+        "team1Title": "South Africa",
+        "team2Title": "England",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "CRICKET | Big Bash League",
         "matchTime": "2026-12-18 14:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187762/image",
@@ -957,6 +947,16 @@
         "team1Title": "SA",
         "team2Title": "ENG",
         "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd|drmScheme=clearkey&drmLicense=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd|drmScheme=clearkey&drmLicense=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8,) TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) SD SERVER,,http://193.47.62.44/hls/KKKKA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-17 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/21895/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/168090/image",
+        "team1Title": "Al-Hilal",
+        "team2Title": "Abha",
+        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,) FOX SOCCER+ HD,,https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd|drmScheme=clearkey&drmLicense=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f,) HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
         "isHot": false
     },
     {
