@@ -1,6 +1,16 @@
 [
     {
         "eventTitle": "CRICKET | One Day International Women",
+        "matchTime": "2026-12-18 04:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/213115/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187809/image",
+        "team1Title": "NZ-W",
+        "team2Title": "BAN-W",
+        "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+        "isHot": true
+    },
+    {
+        "eventTitle": "CRICKET | One Day International Women",
         "matchTime": "2026-12-18 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/213120/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/187808/image",
@@ -500,16 +510,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "CRICKET | One Day International Women",
-        "matchTime": "2026-12-18 04:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/213115/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187809/image",
-        "team1Title": "NZ-W",
-        "team2Title": "BAN-W",
-        "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-        "isHot": false
-    },
-    {
         "eventTitle": "CRICKET | One Day International",
         "matchTime": "2026-12-19 18:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/213118/image",
@@ -616,7 +616,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4389/image",
         "team1Title": "Chargers",
         "team2Title": "49ers",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN SPORTS 3 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) SKY TOP EVENT FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SporTV BR FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b",
         "isHot": false
     },
     {
@@ -646,7 +646,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3423/image",
         "team1Title": "Nuggets",
         "team2Title": "Hawks",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
         "isHot": false
     },
     {
@@ -666,7 +666,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3414/image",
         "team1Title": "Pacers",
         "team2Title": "Trail Blazers",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "5 STARS HD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8",
         "isHot": false
     },
     {
@@ -967,26 +967,6 @@
         "team1Title": "TNA iMPACT",
         "team2Title": "TNA iMPACT",
         "streamLink": "TNA LIVE HD,,https://word.onnext.site/dailymotion/live/playlist/54.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-18 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4488/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2852/image",
-        "team1Title": "Cádiz",
-        "team2Title": "Sporting Gijón",
-        "streamLink": "HD,,https://live1.quickscoreboardz.com/live/channel29/playlist.m3u8?wsSecret=2adb059e17c8b5597f4273c6504fdb64&wsABSTime=1797573248?",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-18 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/324871/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2822/image",
-        "team1Title": "FC Andorra",
-        "team2Title": "CD Tenerife",
-        "streamLink": "HD,,https://live3979.zundrixmediapipeline.com/live/channel10.m3u8?",
         "isHot": false
     }
 ]
