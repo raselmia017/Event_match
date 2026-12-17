@@ -20,6 +20,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-17 20:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/168088/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34315/image",
+        "team1Title": "Al-Riyadh",
+        "team2Title": "Al-Ittihad",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Indian Super League",
         "matchTime": "2026-12-17 17:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
@@ -166,16 +176,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/853574/image",
         "team1Title": "Al-Khaleej",
         "team2Title": "Diriyah",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-17 20:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/168088/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34315/image",
-        "team1Title": "Al-Riyadh",
-        "team2Title": "Al-Ittihad",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
