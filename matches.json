@@ -30,16 +30,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-17 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3422/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3431/image",
-        "team1Title": "Celtics",
-        "team2Title": "Wizards",
-        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62765/load-playlist.m3u8,) NBA LIVE HD,,https://chatgpt.hereisman.net/playlist/62751/load-playlist.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHERS | GOLF EVENTOS",
         "matchTime": "2026-11-06 11:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
@@ -61,26 +51,6 @@
     },
     {
         "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-17 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3430/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3425/image",
-        "team1Title": "Hornets",
-        "team2Title": "Clippers",
-        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62756/load-playlist.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-17 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3437/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3432/image",
-        "team1Title": "Magic",
-        "team2Title": "Cavaliers",
-        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62755/load-playlist.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-17 06:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3436/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3411/image",
@@ -91,32 +61,12 @@
     },
     {
         "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-17 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3419/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3428/image",
-        "team1Title": "Pacers",
-        "team2Title": "Warriors",
-        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62750/load-playlist.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-17 07:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/5539/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3421/image",
         "team1Title": "Pelicans",
         "team2Title": "Knicks",
         "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-17 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3424/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3416/image",
-        "team1Title": "Pistons",
-        "team2Title": "Suns",
-        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62753/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -890,6 +840,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-17 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3422/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3431/image",
+        "team1Title": "Celtics",
+        "team2Title": "Wizards",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62765/load-playlist.m3u8,) NBA LIVE HD,,https://chatgpt.hereisman.net/playlist/62751/load-playlist.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "OTHER | DARTS PDC",
         "matchTime": "2026-11-22 01:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
@@ -900,6 +860,26 @@
         "isHot": false
     },
     {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-17 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3430/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3425/image",
+        "team1Title": "Hornets",
+        "team2Title": "Clippers",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62756/load-playlist.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-17 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3437/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3432/image",
+        "team1Title": "Magic",
+        "team2Title": "Cavaliers",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62755/load-playlist.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "AMERICAN FOOTBALL | NFL REDZONE",
         "matchTime": "2026-12-14 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
@@ -907,6 +887,26 @@
         "team1Title": "NFL",
         "team2Title": "NFL",
         "streamLink": "RedZone - Week 14,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wm6be9rlaf/out/v1/f21eaa67a788443db0b41bfbac749207/cenc.mpd|drmScheme=clearkey&drmLicense=05e0b82c50a7f189adc88878bd0df59f:4b4d454f8eb8b93092a91d600a65961e,) RedZone FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd|drmScheme=clearkey&drmLicense=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b,) SKY MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) SKY MIX FHD (2),,https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8,) RedZone FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd|drmScheme=clearkey&drmLicense=f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857,) NFL REDZONE HD,,https://chatgpt.hereisman.net/playlist/61966/load-playlist,) NFL REDZONE S2,,https://chatgpt.hereisman.net/playlist/61965/load-playlist,) NFL REDZONE S3,,https://chatgpt.hereisman.net/playlist/61967/load-playlist,) NFL REDZONE S4,,https://chatgpt.hereisman.net/playlist/61968/load-playlist,) SD SERVER,,http://193.47.62.50/hls/JOOOAAA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-17 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3419/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3428/image",
+        "team1Title": "Pacers",
+        "team2Title": "Warriors",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62750/load-playlist.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-17 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3424/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3416/image",
+        "team1Title": "Pistons",
+        "team2Title": "Suns",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62753/load-playlist.m3u8",
         "isHot": false
     },
     {
