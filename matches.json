@@ -50,6 +50,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Taça de Portugal",
+        "matchTime": "2026-12-18 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3000/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3002/image",
+        "team1Title": "Leiria",
+        "team2Title": "Porto",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "OTHERS | GOLF EVENTOS",
         "matchTime": "2026-11-06 11:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
@@ -300,16 +310,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Taça de Portugal",
-        "matchTime": "2026-12-18 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3000/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3002/image",
-        "team1Title": "Leiria",
-        "team2Title": "Porto",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | UEFA Conference League",
         "matchTime": "2026-12-18 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2443/image",
@@ -536,7 +536,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2852/image",
         "team1Title": "Cádiz",
         "team2Title": "Sporting Gijón",
-        "streamLink": "",
+        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
         "isHot": false
     },
     {
@@ -546,7 +546,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2822/image",
         "team1Title": "FC Andorra",
         "team2Title": "CD Tenerife",
-        "streamLink": "",
+        "streamLink": "HD,,https://live3979.zundrixmediapipeline.com/live/channel10.m3u8?",
         "isHot": false
     },
     {
@@ -966,7 +966,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/34315/image",
         "team1Title": "Al-Riyadh",
         "team2Title": "Al-Ittihad",
-        "streamLink": "HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8,) LOW QUALITY,,http://193.47.62.59/hls/VEEEQQQQAA.m3u8,) CRICFy LIVE,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
+        "streamLink": "HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8,) LOW QUALITY,,http://193.47.62.59/hls/VEEEQQQQAA.m3u8",
         "isHot": false
     },
     {
