@@ -30,16 +30,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BOXING | UFC",
-        "matchTime": "2026-12-17 03:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/461458/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/470057/image",
-        "team1Title": "Y. Rodriguez",
-        "team2Title": "S. Garcia",
-        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/61pvjlznzc/out/v1/46f0da09d2bc42fead033b5743218008/cenc.mpd|drmScheme=clearkey&drmLicense=89254126d4d791c60652a59e70dcffe4:223bde6ccce31b260323c36bd4cb751f,) PARAMOUNT+ ES,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zv4fnkrrix/out/v1/5cb72377d0834bb68d7bd178dc413118/cenc.mpd|drmScheme=clearkey&drmLicense=c5c9f6210768fee5b7488b0922bc3cb9:09b37aa6525f7d5c7509dda304f11c19,) PARAMOUNT+ POR,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59tpvr5uek/out/v1/594a532439af49de99b724b76ef5e12e/cenc.mpd|drmScheme=clearkey&drmLicense=aa5816b8fef37a0cbc58cab8180efe20:ad63fea8e70ac6b4c269bc3589dea84a,) TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) PARAMOUNT+ HD,,https://chatgpt.hereisman.net/playlist/62473/load-playlist,) UFC LIVE FHD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8,) PARAMOUNT+2 HD,,https://chatgpt.hereisman.net/playlist/62466/load-playlist,) PARAMOUNT+3 HD,,https://chatgpt.hereisman.net/playlist/62471/load-playlist,) PARAMOUNT+4 HD,,https://chatgpt.hereisman.net/playlist/62472/load-playlist,) SD SERVER,,http://193.47.62.55/hls/lllll.m3u8,) UFC TV FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd|drmScheme=clearkey&drmLicense=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47",
-        "isHot": true
-    },
-    {
         "eventTitle": "CRICKET | Trans-Tasman Trophy",
         "matchTime": "2026-12-17 06:30:53",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
@@ -170,6 +160,176 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2953/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2859/image",
+        "team1Title": "Ajax",
+        "team2Title": "Getafe",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-17 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/21895/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/168090/image",
+        "team1Title": "Al-Hilal",
+        "team2Title": "Abha",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-18 19:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/167228/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/853574/image",
+        "team1Title": "Al-Khaleej",
+        "team2Title": "Diriyah",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-17 20:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/168088/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/34315/image",
+        "team1Title": "Al-Riyadh",
+        "team2Title": "Al-Ittihad",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-18 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/324871/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2822/image",
+        "team1Title": "Andorra",
+        "team2Title": "Tenerife",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2686/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1783/image",
+        "team1Title": "Atalanta",
+        "team2Title": "Mjällby",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Taça de Portugal",
+        "matchTime": "2026-12-18 02:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3006/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/38396/image",
+        "team1Title": "Benfica",
+        "team2Title": "Tondela",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5235/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/162368/image",
+        "team1Title": "Borac",
+        "team2Title": "Riga",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2999/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/264619/image",
+        "team1Title": "Braga",
+        "team2Title": "Egnatia",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | League Two",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/19/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/37998/image",
+        "team1Title": "Crewe",
+        "team2Title": "Salford",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5149/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3051/image",
+        "team1Title": "Crvena zvezda",
+        "team2Title": "Trabzonspor",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3275/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2454/image",
+        "team1Title": "CSKA Sofia",
+        "team2Title": "Thun",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-18 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4488/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2852/image",
+        "team1Title": "Cádiz",
+        "team2Title": "Sporting",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | EFL Cup",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/23959/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/48/image",
+        "team1Title": "Fleetwood",
+        "team2Title": "Everton",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2903/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1159/image",
+        "team1Title": "Gent",
+        "team2Title": "Brann",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/33779/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2825/image",
+        "team1Title": "Granada",
+        "team2Title": "Athletic Club",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/37946/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1291/image",
+        "team1Title": "Inter",
+        "team2Title": "AGF",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Indian Super League",
         "matchTime": "2026-12-17 17:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
@@ -180,6 +340,146 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2205/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/116312/image",
+        "team1Title": "Jablonec",
+        "team2Title": "Iberia",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/80741/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2538/image",
+        "team1Title": "Kauno Žalgiris",
+        "team2Title": "Freiburg",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Taça de Portugal",
+        "matchTime": "2026-12-18 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3000/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3002/image",
+        "team1Title": "Leiria",
+        "team2Title": "Porto",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2443/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2895/image",
+        "team1Title": "Lugano",
+        "team2Title": "Sint-Truiden",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1289/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2036/image",
+        "team1Title": "Midtjylland",
+        "team2Title": "Hajduk",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1653/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/126304/image",
+        "team1Title": "Monaco",
+        "team2Title": "Lincoln RI",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1292/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2244/image",
+        "team1Title": "Nordsjælland",
+        "team2Title": "KuPS",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/171626/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2353/image",
+        "team1Title": "Pafos",
+        "team2Title": "Hearts",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3248/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/30/image",
+        "team1Title": "Panathinaikos",
+        "team2Title": "Brighton",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/77859/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2829/image",
+        "team1Title": "Real Ávila",
+        "team2Title": "Real Madrid",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | A-League Men",
+        "matchTime": "2026-12-18 14:40:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5971/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2945/image",
+        "team1Title": "Sydney FC",
+        "team2Title": "Perth Glory",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2955/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/5172/image",
+        "team1Title": "Twente",
+        "team2Title": "Kairat",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | UEFA Conference League",
+        "matchTime": "2026-12-18 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/116223/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1284/image",
+        "team1Title": "U. Craiova",
+        "team2Title": "København",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-18 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3420/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3411/image",
+        "team1Title": "76ers",
+        "team2Title": "Mavericks",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "BOXING | AEW Dynamite",
         "matchTime": "2026-12-24 06:00:00",
         "team1Logo": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
@@ -187,6 +487,16 @@
         "team1Title": "AEW",
         "team2Title": "AEW",
         "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,) FOX SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd|drmScheme=clearkey&drmLicense=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426,) AEW LIVE HD,,https://chatgpt.hereisman.net/playlist/54227/load-playlist.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NFL",
+        "matchTime": "2026-12-18 07:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4429/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4389/image",
+        "team1Title": "Chargers",
+        "team2Title": "49ers",
+        "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
     {
@@ -210,6 +520,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-18 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3417/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3423/image",
+        "team1Title": "Nuggets",
+        "team2Title": "Hawks",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "BOXING | One Friday Fights",
         "matchTime": "2026-12-18 18:00:00",
         "team1Logo": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
@@ -217,6 +537,16 @@
         "team1Title": "One Friday Fights",
         "team2Title": "One Friday Fights",
         "streamLink": "One Fight FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-18 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3419/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3414/image",
+        "team1Title": "Pacers",
+        "team2Title": "Trail Blazers",
+        "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
     {
@@ -250,6 +580,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BOXING | UFC",
+        "matchTime": "2027-01-17 03:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/461458/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/470057/image",
+        "team1Title": "Y. Rodriguez",
+        "team2Title": "S. Garcia",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/61pvjlznzc/out/v1/46f0da09d2bc42fead033b5743218008/cenc.mpd|drmScheme=clearkey&drmLicense=89254126d4d791c60652a59e70dcffe4:223bde6ccce31b260323c36bd4cb751f,) PARAMOUNT+ ES,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zv4fnkrrix/out/v1/5cb72377d0834bb68d7bd178dc413118/cenc.mpd|drmScheme=clearkey&drmLicense=c5c9f6210768fee5b7488b0922bc3cb9:09b37aa6525f7d5c7509dda304f11c19,) PARAMOUNT+ POR,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59tpvr5uek/out/v1/594a532439af49de99b724b76ef5e12e/cenc.mpd|drmScheme=clearkey&drmLicense=aa5816b8fef37a0cbc58cab8180efe20:ad63fea8e70ac6b4c269bc3589dea84a,) TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) PARAMOUNT+ HD,,https://chatgpt.hereisman.net/playlist/62473/load-playlist,) UFC LIVE FHD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8,) PARAMOUNT+2 HD,,https://chatgpt.hereisman.net/playlist/62466/load-playlist,) PARAMOUNT+3 HD,,https://chatgpt.hereisman.net/playlist/62471/load-playlist,) PARAMOUNT+4 HD,,https://chatgpt.hereisman.net/playlist/62472/load-playlist,) SD SERVER,,http://193.47.62.55/hls/lllll.m3u8,) UFC TV FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd|drmScheme=clearkey&drmLicense=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47",
+        "isHot": false
+    },
+    {
         "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
         "matchTime": "2026-12-17 14:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
@@ -267,26 +607,6 @@
         "team1Title": "ILT T20",
         "team2Title": "ILT T20",
         "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd|drmScheme=clearkey&drmLicense=24b8bcb5d7e3e611bf37b2456a84aa62:c3d719d8ba91f446b9adcb172ec71dc3,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd|drmScheme=clearkey&drmLicense=24b8bcb5d7e3e611bf37b2456a84aa62:c3d719d8ba91f446b9adcb172ec71dc3,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) ZEE ZEST - IN,,https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd|drmScheme=clearkey&drmLicense=ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735,) UNITE8 SPORTS - IN,,https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd|drmScheme=clearkey&drmLicense=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-17 20:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/168088/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/34315/image",
-        "team1Title": "Al-Riyadh",
-        "team2Title": "Al-Ittihad",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-17 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/21895/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/168090/image",
-        "team1Title": "Al-Hilal",
-        "team2Title": "Abha",
-        "streamLink": "",
         "isHot": false
     },
     {
@@ -446,16 +766,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/48/image",
         "team1Title": "Fleetwood Town",
         "team2Title": "Everton",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-18 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/33779/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2825/image",
-        "team1Title": "Granada",
-        "team2Title": "Athletic Club",
         "streamLink": "",
         "isHot": false
     },
@@ -737,16 +1047,6 @@
         "team1Title": "NFL",
         "team2Title": "NFL",
         "streamLink": "RedZone - Week 14,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wm6be9rlaf/out/v1/f21eaa67a788443db0b41bfbac749207/cenc.mpd|drmScheme=clearkey&drmLicense=05e0b82c50a7f189adc88878bd0df59f:4b4d454f8eb8b93092a91d600a65961e,) RedZone FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd|drmScheme=clearkey&drmLicense=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b,) SKY MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) SKY MIX FHD (2),,https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8,) RedZone FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd|drmScheme=clearkey&drmLicense=f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857,) NFL REDZONE HD,,https://chatgpt.hereisman.net/playlist/61966/load-playlist,) NFL REDZONE S2,,https://chatgpt.hereisman.net/playlist/61965/load-playlist,) NFL REDZONE S3,,https://chatgpt.hereisman.net/playlist/61967/load-playlist,) NFL REDZONE S4,,https://chatgpt.hereisman.net/playlist/61968/load-playlist,) SD SERVER,,http://193.47.62.50/hls/JOOOAAA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-17 07:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3412/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3410/image",
-        "team1Title": "Rockets",
-        "team2Title": "Bucks",
-        "streamLink": "",
         "isHot": false
     },
     {
