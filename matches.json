@@ -40,16 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Indian Super League",
-        "matchTime": "2026-12-17 17:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "team1Title": "ISL",
-        "team2Title": "ISL",
-        "streamLink": "SonyLiv (ENG),,https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive1712/ENG/master.m3u8,) SonyLiv (HIN),,https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/Footlive1712/HIN/master.m3u8,) SD SERVER,,http://193.47.62.59/hls/VEEEQQQQ.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHERS | GOLF EVENTOS",
         "matchTime": "2026-11-06 11:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
@@ -57,16 +47,6 @@
         "team1Title": "GOLF EVENTOS",
         "team2Title": "GOLF EVENTOS",
         "streamLink": "SKY GOLF FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,) SKY GOLF ALT,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,) SD SERVER,,http://193.47.62.59/hls/UUUU.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
-        "matchTime": "2026-12-17 14:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
-        "team1Title": "South Africa",
-        "team2Title": "England",
-        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd|drmScheme=clearkey&drmLicense=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
         "isHot": true
     },
     {
@@ -1010,6 +990,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Indian Super League",
+        "matchTime": "2026-12-17 17:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+        "team1Title": "ISL",
+        "team2Title": "ISL",
+        "streamLink": "SonyLiv (ENG),,https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive1712/ENG/master.m3u8,) SonyLiv (HIN),,https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/Footlive1712/HIN/master.m3u8,) SD SERVER,,http://193.47.62.59/hls/VEEEQQQQ.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | UCL Golazo Show",
         "matchTime": "2026-12-17 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
@@ -1067,6 +1057,16 @@
         "team1Title": "TNA iMPACT",
         "team2Title": "TNA iMPACT",
         "streamLink": "TNA LIVE HD,,https://word.onnext.site/dailymotion/live/playlist/54.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
+        "matchTime": "2026-12-17 14:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
+        "team1Title": "South Africa",
+        "team2Title": "England",
+        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd|drmScheme=clearkey&drmLicense=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
         "isHot": false
     }
 ]
