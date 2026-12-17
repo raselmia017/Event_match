@@ -16,7 +16,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187736/image",
         "team1Title": "HUR",
         "team2Title": "HEA",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "FANCODE AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
         "isHot": true
     },
     {
@@ -586,7 +586,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
         "team1Title": "South Africa",
         "team2Title": "England",
-        "streamLink": "",
+        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd|drmScheme=clearkey&drmLicense=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Big Bash League",
+        "matchTime": "2026-12-17 14:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187759/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187736/image",
+        "team1Title": "Hobart Hurricanes",
+        "team2Title": "Brisbane Heat",
+        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
         "isHot": false
     },
     {
@@ -867,6 +877,16 @@
         "team1Title": "Asia Cup",
         "team2Title": "Asia Cup",
         "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d6zt2okqzg/out/v1/667a947d3c014535b5da31de7afcea61/cenc.mpd|drmScheme=clearkey&drmLicense=d56f1a8deb6c90044c22adfc8efce24e:69ea1bc6782dd56542d5b72f46795cb8,) STARZPLAY - AQ,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/d6zt2okqzg/out/v1/667a947d3c014535b5da31de7afcea61/cenc.mpd|drmScheme=clearkey&drmLicense=d56f1a8deb6c90044c22adfc8efce24e:69ea1bc6782dd56542d5b72f46795cb8,) SonyLiv,,https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/criclive1612/ENG/master.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Big Bash League",
+        "matchTime": "2026-12-18 14:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187762/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187763/image",
+        "team1Title": "Melbourne Stars",
+        "team2Title": "Adelaide Strikers",
+        "streamLink": "",
         "isHot": false
     },
     {
