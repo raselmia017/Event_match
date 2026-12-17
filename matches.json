@@ -10,13 +10,13 @@
         "isHot": true
     },
     {
-        "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
-        "matchTime": "2026-12-17 14:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
-        "team1Title": "SA",
-        "team2Title": "ENG",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd|drmScheme=clearkey&drmLicense=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd|drmScheme=clearkey&drmLicense=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8,) TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) SD SERVER,,http://193.47.62.44/hls/KKKKA.m3u8",
+        "eventTitle": "CRICKET | One Day International Women",
+        "matchTime": "2026-12-18 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/213120/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187808/image",
+        "team1Title": "WI-W",
+        "team2Title": "PAK-W",
+        "streamLink": "FANCODE FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) TNT SPORTS 3,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) SD SERVER,,http://162.251.160.53:8089/PAKvsWIWomen/index.m3u8",
         "isHot": true
     },
     {
@@ -37,6 +37,26 @@
         "team1Title": "Al-Riyadh",
         "team2Title": "Al-Ittihad",
         "streamLink": "HD QUALITY,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8,) LOW QUALITY,,http://193.47.62.59/hls/VEEEQQQQAA.m3u8,) CRICFy LIVE,,https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-18 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/324871/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2822/image",
+        "team1Title": "Andorra",
+        "team2Title": "Tenerife",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Copa del Rey",
+        "matchTime": "2026-12-18 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4488/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2852/image",
+        "team1Title": "Cádiz",
+        "team2Title": "Sporting",
+        "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": true
     },
     {
@@ -140,16 +160,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "CRICKET | One Day International Women",
-        "matchTime": "2026-12-18 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/213120/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187808/image",
-        "team1Title": "WI-W",
-        "team2Title": "PAK-W",
-        "streamLink": "FANCODE FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) TNT SPORTS 3,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) SD SERVER,,http://162.251.160.53:8089/PAKvsWIWomen/index.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | UEFA Conference League",
         "matchTime": "2026-12-18 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2953/image",
@@ -166,16 +176,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/853574/image",
         "team1Title": "Al-Khaleej",
         "team2Title": "Diriyah",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-18 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/324871/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2822/image",
-        "team1Title": "Andorra",
-        "team2Title": "Tenerife",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
@@ -246,16 +246,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2454/image",
         "team1Title": "CSKA Sofia",
         "team2Title": "Thun",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Copa del Rey",
-        "matchTime": "2026-12-18 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4488/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2852/image",
-        "team1Title": "Cádiz",
-        "team2Title": "Sporting",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
@@ -970,6 +960,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
+        "matchTime": "2026-12-17 14:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
+        "team1Title": "SA",
+        "team2Title": "ENG",
+        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd|drmScheme=clearkey&drmLicense=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd|drmScheme=clearkey&drmLicense=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8,) TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) SD SERVER,,http://193.47.62.44/hls/KKKKA.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | Bundesliga Conference",
         "matchTime": "2026-12-12 20:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
@@ -1057,16 +1057,6 @@
         "team1Title": "TNA iMPACT",
         "team2Title": "TNA iMPACT",
         "streamLink": "TNA LIVE HD,,https://word.onnext.site/dailymotion/live/playlist/54.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
-        "matchTime": "2026-12-17 14:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
-        "team1Title": "South Africa",
-        "team2Title": "England",
-        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd|drmScheme=clearkey&drmLicense=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
         "isHot": false
     }
 ]
