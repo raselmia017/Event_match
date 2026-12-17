@@ -6,7 +6,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187755/image",
         "team1Title": "AUS",
         "team2Title": "NZ",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/63zkowywac/out/v1/ac4b041175cf47a395e65598a9c8b2b3/cenc.mpd|drmScheme=clearkey&drmLicense=2ac9be49f23b9852faec01d7cfb2ca8f:8aff3a6c7dea7c0ad9c7f5ced99d9064,) TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/63zkowywac/out/v1/ac4b041175cf47a395e65598a9c8b2b3/cenc.mpd|drmScheme=clearkey&drmLicense=2ac9be49f23b9852faec01d7cfb2ca8f:8aff3a6c7dea7c0ad9c7f5ced99d9064,) TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8,) PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) SD SERVER,,http://193.47.62.44/hls/kyyyAA.m3u8",
+        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd|drmScheme=clearkey&drmLicense=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e,) TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd|drmScheme=clearkey&drmLicense=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e,) TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8,) PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) SD SERVER,,http://193.47.62.44/hls/kyyyAA.m3u8",
         "isHot": true
     },
     {
@@ -26,7 +26,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3434/image",
         "team1Title": "Bulls",
         "team2Title": "Jazz",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -36,7 +36,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3431/image",
         "team1Title": "Celtics",
         "team2Title": "Wizards",
-        "streamLink": "",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62765/load-playlist.m3u8,) NBA LIVE HD,,https://chatgpt.hereisman.net/playlist/62751/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -56,7 +56,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3435/image",
         "team1Title": "Grizzlies",
         "team2Title": "Heat",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -66,7 +66,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3425/image",
         "team1Title": "Hornets",
         "team2Title": "Clippers",
-        "streamLink": "",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62756/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -76,7 +76,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3432/image",
         "team1Title": "Magic",
         "team2Title": "Cavaliers",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62755/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -86,7 +86,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3411/image",
         "team1Title": "Nets",
         "team2Title": "Mavericks",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62768/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -96,7 +96,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3428/image",
         "team1Title": "Pacers",
         "team2Title": "Warriors",
-        "streamLink": "",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62750/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -106,7 +106,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3421/image",
         "team1Title": "Pelicans",
         "team2Title": "Knicks",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -116,7 +116,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3416/image",
         "team1Title": "Pistons",
         "team2Title": "Suns",
-        "streamLink": "",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62753/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -126,7 +126,17 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3429/image",
         "team1Title": "Raptors",
         "team2Title": "Spurs",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN SPORTS 3 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37,) TSN SPORTS 4 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,) NBA HD,,https://chatgpt.hereisman.net/playlist/62769/load-playlist.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-17 07:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3412/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3410/image",
+        "team1Title": "Rockets",
+        "team2Title": "Bucks",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -136,7 +146,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3413/image",
         "team1Title": "Thunder",
         "team2Title": "Kings",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -297,16 +307,6 @@
         "team1Title": "One Friday Fights",
         "team2Title": "One Friday Fights",
         "streamLink": "One Fight FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-17 07:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3412/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3410/image",
-        "team1Title": "Rockets",
-        "team2Title": "Bucks",
-        "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
     {
