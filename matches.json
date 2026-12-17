@@ -16,7 +16,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2859/image",
         "team1Title": "Ajax",
         "team2Title": "Getafe",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xqu752nomk/out/v1/b39b765edaaa4d4d99e7dcb9eeff32f6/cenc.mpd|drmScheme=clearkey&drmLicense=1dae2ae1befc2a00f366700246f3f0af:503c2a613834db9cf50376d7fe256fc3,) TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) HD SERVER,,https://chatgpt.hereisman.net/playlist/62805/load-playlist.m3u8,) LOW QUALITY,,http://193.47.62.55/hls/FGGGAAA.m3u8",
         "isHot": true
     },
     {
@@ -36,6 +36,16 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1783/image",
         "team1Title": "Atalanta",
         "team2Title": "Mjällby",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4u0t9rkq3/out/v1/cfe9d99cde9b4ae19eb6185ead2ef681/cenc.mpd|drmScheme=clearkey&drmLicense=a0f43f87dcc4025db673e55b4a3a3cbe:2c4130ad3482eb18c77c4dc092e81678,) SPORT 1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) LOW QUALITY,,http://193.47.62.50/hls/LEEEQQQ.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Taça de Portugal",
+        "matchTime": "2026-12-18 02:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3006/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/38396/image",
+        "team1Title": "Benfica",
+        "team2Title": "Tondela",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": true
     },
@@ -46,7 +56,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/162368/image",
         "team1Title": "Borac",
         "team2Title": "Riga",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/43atxasnch/out/v1/63bc36d71e754c539d7edd9d9023980b/cenc.mpd|drmScheme=clearkey&drmLicense=b9ace79c97ff7f242a620941644720be:42e9b65379ad14a56208007cdaa2b71d,) LOW QUALITY,,http://193.47.62.44/hls/KIKIKI.m3u8",
         "isHot": true
     },
     {
@@ -56,7 +66,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/264619/image",
         "team1Title": "Braga",
         "team2Title": "Egnatia",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p8waj832cx/out/v1/fa4e0286eff54a1b89b7bd6426b944b0/cenc.mpd|drmScheme=clearkey&drmLicense=4f1acf89722d1cd946b2795354350b8c:a18d393110e9879e64e1410d64054f94,) LOW QUALITY,,http://193.47.62.44/hls/KIKIKIQ.m3u8",
         "isHot": true
     },
     {
@@ -76,7 +86,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3051/image",
         "team1Title": "Crvena zvezda",
         "team2Title": "Trabzonspor",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kgeeqt1tfn/out/v1/5a46a6655d104813900a3ceb0e7b2db8/cenc.mpd|drmScheme=clearkey&drmLicense=e5e737ff16cd235833d1ff421d8f6c11:7064f25b8add2468358ef1f28c1ab4b7,) LOW QUALITY,,http://193.47.62.44/hls/KIKIKIQQ.m3u8",
         "isHot": true
     },
     {
@@ -86,7 +96,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2454/image",
         "team1Title": "CSKA Sofia",
         "team2Title": "Thun",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mwbksveqz4/out/v1/90528f65a7a74b7cbac588636b981a1a/cenc.mpd|drmScheme=clearkey&drmLicense=6b71720850f00c244119f4f93288d270:d2d70dd5cc421a3b858e8fffdd80edfb,) LOW QUALITY,,http://193.47.62.59/hls/UDDD.m3u8",
         "isHot": true
     },
     {
@@ -106,7 +116,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/48/image",
         "team1Title": "Fleetwood",
         "team2Title": "Everton",
-        "streamLink": "beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SKY SPORT PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) NOVA SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7hm1wghz7f/out/v1/507085484d8446a4b82f797602db49db/cenc.mpd|drmScheme=clearkey&drmLicense=8de63169a27f710505a3147c9b653f8f:d821c22f5902f458b0ab64eeab3a2b76,) beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SKY SPORT PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) NOVA SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) HD SERVER,,https://chatgpt.hereisman.net/playlist/62806/load-playlist.m3u8,) LOW QUALITY,,http://193.47.62.41/hls/JDDD.m3u8",
         "isHot": true
     },
     {
@@ -116,7 +126,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1159/image",
         "team1Title": "Gent",
         "team2Title": "Brann",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p1zsjsq0pb/out/v1/3c8fded9890d41dcbbe3e244116bd2fc/cenc.mpd|drmScheme=clearkey&drmLicense=a49a694e26c1bc9aba746361b1d60ac7:8b7e03d3b38e5d287abd245ffe81ee78,) LOW QUALITY,,http://193.47.62.50/hls/LEEEQQ.m3u8",
         "isHot": true
     },
     {
@@ -126,7 +136,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2825/image",
         "team1Title": "Granada",
         "team2Title": "Athletic Club",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "DAZN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hqlyhqimyo/out/v1/ea8db9aabaf6440e88fc46d3dab63689/cenc.mpd|drmScheme=clearkey&drmLicense=a63fc4185168d63b5e133e4cf7263405:f56cc85fa302cf206a18077aa025835d,) LOW QUALITY,,http://193.47.62.41/hls/VDDDD.m3u8,) DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hqlyhqimyo/out/v1/ea8db9aabaf6440e88fc46d3dab63689/cenc.mpd|drmScheme=clearkey&drmLicense=a63fc4185168d63b5e133e4cf7263405:f56cc85fa302cf206a18077aa025835d",
         "isHot": true
     },
     {
@@ -136,7 +146,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1291/image",
         "team1Title": "Inter",
         "team2Title": "AGF",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jhkvhzfw7q/out/v1/0635e661d27e418aa7ef056d046aaacb/cenc.mpd|drmScheme=clearkey&drmLicense=4ef483b7fd8aa03caf20860119568821:001f35256d25b3502bba9af164066659,) LOW QUALITY,,http://193.47.62.50/hls/LEEE.m3u8",
         "isHot": true
     },
     {
@@ -146,7 +156,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/116312/image",
         "team1Title": "Jablonec",
         "team2Title": "Iberia",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zdzgjneupn/out/v1/aa0525201a644b278a9bf77f0420a281/cenc.mpd|drmScheme=clearkey&drmLicense=09e679437559d79ad8f0d9cba4c3f4d7:ed1ff295bdcac2af7649fc2aa71380dc,) LOW QUALITY,,http://193.47.62.55/hls/FGGG.m3u8",
         "isHot": true
     },
     {
@@ -156,7 +166,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2538/image",
         "team1Title": "Kauno Žalgiris",
         "team2Title": "Freiburg",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y3gqoz2lmx/out/v1/d0697904f0674514be7f68a0c3c948f4/cenc.mpd|drmScheme=clearkey&drmLicense=99fcf2f230b27383e341ed823f1f48f3:48e174bb0d07e490393caf80c292aec3,) LOW QUALITY,,http://193.47.62.59/hls/UDDDQ.m3u8",
         "isHot": true
     },
     {
@@ -176,7 +186,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2895/image",
         "team1Title": "Lugano",
         "team2Title": "Sint-Truiden",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rq7lsscou8/out/v1/789c784a752e40d88f9dd607328f53cb/cenc.mpd|drmScheme=clearkey&drmLicense=cefe3c25d65ffd49b3e2272cf4e38364:c7f40ca5f6cbc30e8036524620c30190,) LOW QUALITY,,http://193.47.62.50/hls/LEEEQ.m3u8",
         "isHot": true
     },
     {
@@ -186,7 +196,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2036/image",
         "team1Title": "Midtjylland",
         "team2Title": "Hajduk",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uuqgvhns5n/out/v1/2cb2f697388c426aaee50ab275d55f8f/cenc.mpd|drmScheme=clearkey&drmLicense=8d6c5bfc2c3a42d780c770d6ee4b49c0:2f4f5d4c4c42f4919e0e786d8cd32880,) SPORT 2 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) LOW QUALITY,,http://193.47.62.55/hls/FGGGA.m3u8",
         "isHot": true
     },
     {
@@ -196,7 +206,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/126304/image",
         "team1Title": "Monaco",
         "team2Title": "Lincoln RI",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kvgteutj8p/out/v1/52578da1ec084aab828dd50b4358a514/cenc.mpd|drmScheme=clearkey&drmLicense=58f012e185077362d903a2d8a7ab5fed:4ae5a01952dbd8431d97dd39106241db,) LOW QUALITY,,http://193.47.62.55/hls/FGGGAA.m3u8",
         "isHot": true
     },
     {
@@ -206,7 +216,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2244/image",
         "team1Title": "Nordsjælland",
         "team2Title": "KuPS",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vh86ceylyy/out/v1/1d8adb6d72464737a887a2e002f8f73f/cenc.mpd|drmScheme=clearkey&drmLicense=82d4998faafa30695baad3ce00a8c019:e065966a658488025c00ab5e76afa755,) LOW QUALITY,,http://193.47.62.59/hls/UDDDQQ.m3u8",
         "isHot": true
     },
     {
@@ -216,7 +226,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2353/image",
         "team1Title": "Pafos",
         "team2Title": "Hearts",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/myaqkndcc8/out/v1/a585ac96ae964e9e9bb761e966edc96e/cenc.mpd|drmScheme=clearkey&drmLicense=bdbdc41b2c1cde97d5184e60517b4594:4bafdff4612f4c896ff60d928a9cf7dd,) TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) LOW QUALITY,,http://193.47.62.44/hls/KIKIKIQQQQ.m3u8",
         "isHot": true
     },
     {
@@ -226,7 +236,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/30/image",
         "team1Title": "Panathinaikos",
         "team2Title": "Brighton",
-        "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) PREMIER SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ol5bk3gkwu/out/v1/52ec26b138c8467ba72ddb053bd7f3a6/cenc.mpd|drmScheme=clearkey&drmLicense=227557e3b116800210f86978ddd98c5c:744d69509f047240056688fe7b71c021,) TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) PREMIER SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) HD SERVER,,https://chatgpt.hereisman.net/playlist/62808/load-playlist.m3u8,) LOW QUALITY,,http://193.47.62.59/hls/UDDDQQQQ.m3u8",
         "isHot": true
     },
     {
@@ -236,7 +246,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2829/image",
         "team1Title": "Real Ávila",
         "team2Title": "Real Madrid",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PREMIER SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gea9bdvff1/out/v1/270030ca5b2747078e0dcd8431b59a3f/cenc.mpd|drmScheme=clearkey&drmLicense=0a3a53852489855cd4acae2728800d53:898d45eb47775998e5beff59196885ee,) ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) HD SERVER,,https://chatgpt.hereisman.net/playlist/62804/load-playlist.m3u8,) LOW QUALITY,,http://193.47.62.56/hls/ZIII.m3u8",
         "isHot": true
     },
     {
@@ -246,7 +256,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5172/image",
         "team1Title": "Twente",
         "team2Title": "Kairat",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l9zborarfl/out/v1/cd71c2e6134448bd9442988ae1c57b05/cenc.mpd|drmScheme=clearkey&drmLicense=4f0d4eacba3e88954f8dbff3693dc31e:d2bcf9310ec2d0c77f5535271c31fdec,) LOW QUALITY,,http://193.47.62.44/hls/KIKIKIQQQ.m3u8",
         "isHot": true
     },
     {
@@ -256,7 +266,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1284/image",
         "team1Title": "U. Craiova",
         "team2Title": "København",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/phkfsudg7w/out/v1/9a6d496d85864df4b019a3daafb5a6c5/cenc.mpd|drmScheme=clearkey&drmLicense=c667d73756a4714722cf476b4ef503e7:adb2fae4b3a6ab64ef3ee9b285083ba7,) LOW QUALITY,,http://193.47.62.59/hls/UDDDQQQ.m3u8",
         "isHot": true
     },
     {
@@ -376,16 +386,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/853574/image",
         "team1Title": "Al-Khaleej",
         "team2Title": "Diriyah",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Taça de Portugal",
-        "matchTime": "2026-12-18 02:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3006/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/38396/image",
-        "team1Title": "Benfica",
-        "team2Title": "Tondela",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
@@ -526,7 +526,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2859/image",
         "team1Title": "AFC Ajax",
         "team2Title": "Getafe",
-        "streamLink": "",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xqu752nomk/out/v1/b39b765edaaa4d4d99e7dcb9eeff32f6/cenc.mpd|drmScheme=clearkey&drmLicense=1dae2ae1befc2a00f366700246f3f0af:503c2a613834db9cf50376d7fe256fc3,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
         "isHot": false
     },
     {
@@ -536,7 +536,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/126304/image",
         "team1Title": "AS Monaco",
         "team2Title": "Lincoln Red Imps",
-        "streamLink": "",
+        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
         "isHot": false
     },
     {
@@ -546,7 +546,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1783/image",
         "team1Title": "Atalanta",
         "team2Title": "Mjällby AIF",
-        "streamLink": "",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4u0t9rkq3/out/v1/cfe9d99cde9b4ae19eb6185ead2ef681/cenc.mpd|drmScheme=clearkey&drmLicense=a0f43f87dcc4025db673e55b4a3a3cbe:2c4130ad3482eb18c77c4dc092e81678,) SPORT 1 CZ - AQ,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
         "isHot": false
     },
     {
@@ -556,7 +556,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2454/image",
         "team1Title": "CSKA Sofia",
         "team2Title": "FC Thun",
-        "streamLink": "",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mwbksveqz4/out/v1/90528f65a7a74b7cbac588636b981a1a/cenc.mpd|drmScheme=clearkey&drmLicense=6b71720850f00c244119f4f93288d270:d2d70dd5cc421a3b858e8fffdd80edfb",
         "isHot": false
     },
     {
@@ -566,7 +566,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2895/image",
         "team1Title": "FC Lugano",
         "team2Title": "Sint-Truidense VV",
-        "streamLink": "",
+        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
         "isHot": false
     },
     {
@@ -576,7 +576,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2036/image",
         "team1Title": "FC Midtjylland",
         "team2Title": "HNK Hajduk Split",
-        "streamLink": "",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uuqgvhns5n/out/v1/2cb2f697388c426aaee50ab275d55f8f/cenc.mpd|drmScheme=clearkey&drmLicense=8d6c5bfc2c3a42d780c770d6ee4b49c0:2f4f5d4c4c42f4919e0e786d8cd32880,) SPORT 2 CZ - AQ,,https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
         "isHot": false
     },
     {
@@ -586,7 +586,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2244/image",
         "team1Title": "FC Nordsjælland",
         "team2Title": "Kuopion Palloseura",
-        "streamLink": "",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vh86ceylyy/out/v1/1d8adb6d72464737a887a2e002f8f73f/cenc.mpd|drmScheme=clearkey&drmLicense=82d4998faafa30695baad3ce00a8c019:e065966a658488025c00ab5e76afa755",
         "isHot": false
     },
     {
@@ -596,7 +596,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5172/image",
         "team1Title": "FC Twente",
         "team2Title": "FC Kairat Almaty",
-        "streamLink": "",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l9zborarfl/out/v1/cd71c2e6134448bd9442988ae1c57b05/cenc.mpd|drmScheme=clearkey&drmLicense=4f0d4eacba3e88954f8dbff3693dc31e:d2bcf9310ec2d0c77f5535271c31fdec",
         "isHot": false
     },
     {
@@ -606,7 +606,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/162368/image",
         "team1Title": "FK Borac Banja Luka",
         "team2Title": "Riga FC",
-        "streamLink": "",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/43atxasnch/out/v1/63bc36d71e754c539d7edd9d9023980b/cenc.mpd|drmScheme=clearkey&drmLicense=b9ace79c97ff7f242a620941644720be:42e9b65379ad14a56208007cdaa2b71d",
         "isHot": false
     },
     {
@@ -616,7 +616,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3051/image",
         "team1Title": "FK Crvena zvezda",
         "team2Title": "Trabzonspor",
-        "streamLink": "",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kgeeqt1tfn/out/v1/5a46a6655d104813900a3ceb0e7b2db8/cenc.mpd|drmScheme=clearkey&drmLicense=e5e737ff16cd235833d1ff421d8f6c11:7064f25b8add2468358ef1f28c1ab4b7",
         "isHot": false
     },
     {
@@ -626,7 +626,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/116312/image",
         "team1Title": "FK Jablonec",
         "team2Title": "FC Iberia 1999",
-        "streamLink": "",
+        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
         "isHot": false
     },
     {
@@ -636,7 +636,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2538/image",
         "team1Title": "FK Kauno Žalgiris",
         "team2Title": "SC Freiburg",
-        "streamLink": "",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y3gqoz2lmx/out/v1/d0697904f0674514be7f68a0c3c948f4/cenc.mpd|drmScheme=clearkey&drmLicense=99fcf2f230b27383e341ed823f1f48f3:48e174bb0d07e490393caf80c292aec3",
         "isHot": false
     },
     {
@@ -646,7 +646,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/48/image",
         "team1Title": "Fleetwood Town",
         "team2Title": "Everton",
-        "streamLink": "",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7hm1wghz7f/out/v1/507085484d8446a4b82f797602db49db/cenc.mpd|drmScheme=clearkey&drmLicense=8de63169a27f710505a3147c9b653f8f:d821c22f5902f458b0ab64eeab3a2b76,) beIN ENGLISH - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SKY SPORT PL - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) CBS SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) NOVA SPORTS - AQ,,https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
         "isHot": false
     },
     {
@@ -656,7 +656,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1291/image",
         "team1Title": "Inter Club d'Escaldes",
         "team2Title": "AGF",
-        "streamLink": "",
+        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
         "isHot": false
     },
     {
@@ -666,7 +666,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1159/image",
         "team1Title": "KAA Gent",
         "team2Title": "SK Brann",
-        "streamLink": "",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p1zsjsq0pb/out/v1/3c8fded9890d41dcbbe3e244116bd2fc/cenc.mpd|drmScheme=clearkey&drmLicense=a49a694e26c1bc9aba746361b1d60ac7:8b7e03d3b38e5d287abd245ffe81ee78",
         "isHot": false
     },
     {
@@ -676,7 +676,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2353/image",
         "team1Title": "Pafos FC",
         "team2Title": "Heart of Midlothian",
-        "streamLink": "",
+        "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
         "isHot": false
     },
     {
@@ -686,7 +686,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/30/image",
         "team1Title": "Panathinaikos FC",
         "team2Title": "Brighton & Hove Albion",
-        "streamLink": "",
+        "streamLink": "TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) PREMIER SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
         "isHot": false
     },
     {
@@ -696,7 +696,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2829/image",
         "team1Title": "Real Ávila CF",
         "team2Title": "Real Madrid",
-        "streamLink": "",
+        "streamLink": "PREMIER SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) DAZN DE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gea9bdvff1/out/v1/270030ca5b2747078e0dcd8431b59a3f/cenc.mpd|drmScheme=clearkey&drmLicense=0a3a53852489855cd4acae2728800d53:898d45eb47775998e5beff59196885ee,) ESPN DEPORTES - AQ,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
         "isHot": false
     },
     {
@@ -706,7 +706,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/264619/image",
         "team1Title": "Sporting Braga",
         "team2Title": "KF Egnatia",
-        "streamLink": "",
+        "streamLink": "PARAMOUNT+ - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p8waj832cx/out/v1/fa4e0286eff54a1b89b7bd6426b944b0/cenc.mpd|drmScheme=clearkey&drmLicense=4f1acf89722d1cd946b2795354350b8c:a18d393110e9879e64e1410d64054f94",
         "isHot": false
     },
     {
@@ -716,7 +716,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1284/image",
         "team1Title": "Universitatea Craiova",
         "team2Title": "FC København",
-        "streamLink": "",
+        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
         "isHot": false
     },
     {
