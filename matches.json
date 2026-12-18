@@ -10,43 +10,13 @@
         "isHot": true
     },
     {
-        "eventTitle": "CRICKET | One Day International Women",
-        "matchTime": "2026-12-18 10:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187806/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/213117/image",
-        "team1Title": "SL-W",
-        "team2Title": "AUS-W",
-        "streamLink": "FANCODE FHD,,https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | Big Bash League",
-        "matchTime": "2026-12-18 14:15:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187762/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187763/image",
-        "team1Title": "STA",
-        "team2Title": "STR",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd|drmScheme=clearkey&drmLicense=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd|drmScheme=clearkey&drmLicense=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74,) TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | Women's U19 Asia Cup",
-        "matchTime": "2026-12-18 15:00:00",
-        "team1Logo": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
-        "team2Logo": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
-        "team1Title": "U19 Asia Cup",
-        "team2Title": "U19 Asia Cup",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd|drmScheme=clearkey&drmLicense=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1,) STARZPLAY FHD,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd|drmScheme=clearkey&drmLicense=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1,) SonyLiv (Asia),,https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8,) T SPORTS HD,,https://spchx.bondsplive.site/167590/logosp.webp,) T SPORTS HD,,http://103.209.196.22:84/feed1001/index.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Saudi Pro League",
         "matchTime": "2026-12-18 19:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/167228/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/853574/image",
         "team1Title": "Al-Khaleej",
         "team2Title": "Diriyah",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "Link 1,,https://no_link.m3u8,) CRICFy LIVE,,https://live3979.zundrixmediapipeline.com/live/channel15.m3u8?",
         "isHot": true
     },
     {
@@ -77,16 +47,6 @@
         "team1Title": "South Africa",
         "team2Title": "England",
         "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd|drmScheme=clearkey&drmLicense=f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd|drmScheme=clearkey&drmLicense=f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | Women's U19 Asia Cup",
-        "matchTime": "2026-12-18 15:00:07",
-        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "team1Title": "Asia Cup",
-        "team2Title": "Asia Cup",
-        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd|drmScheme=clearkey&drmLicense=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1,) STARZPLAY - AQ,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd|drmScheme=clearkey&drmLicense=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1,) SonyLiv,,https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8",
         "isHot": true
     },
     {
@@ -146,6 +106,16 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187764/image",
         "team1Title": "THU",
         "team2Title": "SIX",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-18 20:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/56021/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/56035/image",
+        "team1Title": "Al-Taawoun",
+        "team2Title": "Al Faisaly",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
@@ -237,16 +207,6 @@
         "team1Title": "ILT T20",
         "team2Title": "ILT T20",
         "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd|drmScheme=clearkey&drmLicense=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd|drmScheme=clearkey&drmLicense=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) ZEE ZEST - IN,,https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd|drmScheme=clearkey&drmLicense=ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735,) UNITE8 SPORTS - IN,,https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd|drmScheme=clearkey&drmLicense=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-18 20:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/56021/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/56035/image",
-        "team1Title": "Al-Taawoun",
-        "team2Title": "Al Faisaly",
-        "streamLink": "",
         "isHot": false
     },
     {
@@ -460,6 +420,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "CRICKET | Women's U19 Asia Cup",
+        "matchTime": "2026-12-20 15:00:47",
+        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "team1Title": "Asia Cup",
+        "team2Title": "Asia Cup",
+        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd|drmScheme=clearkey&drmLicense=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1,) STARZPLAY - AQ,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd|drmScheme=clearkey&drmLicense=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1,) SonyLiv,,https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "CRICKET | Twenty20 International Women",
         "matchTime": "2026-12-21 04:00:46",
         "team1Logo": "https://img.sofascore.com/api/v1/team/213115/image",
@@ -557,6 +527,36 @@
         "team1Title": "NZ-W",
         "team2Title": "BAN-W",
         "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | One Day International Women",
+        "matchTime": "2026-12-18 10:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187806/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/213117/image",
+        "team1Title": "SL-W",
+        "team2Title": "AUS-W",
+        "streamLink": "FANCODE FHD,,https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Big Bash League",
+        "matchTime": "2026-12-18 14:15:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187762/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187763/image",
+        "team1Title": "STA",
+        "team2Title": "STR",
+        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd|drmScheme=clearkey&drmLicense=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd|drmScheme=clearkey&drmLicense=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74,) TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Women's U19 Asia Cup",
+        "matchTime": "2026-12-18 15:00:00",
+        "team1Logo": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
+        "team2Logo": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
+        "team1Title": "U19 Asia Cup",
+        "team2Title": "U19 Asia Cup",
+        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd|drmScheme=clearkey&drmLicense=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1,) STARZPLAY FHD,,https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd|drmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd|drmScheme=clearkey&drmLicense=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1,) SonyLiv (Asia),,https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8,) T SPORTS HD,,https://spchx.bondsplive.site/167590/logosp.webp,) T SPORTS HD,,http://103.209.196.22:84/feed1001/index.m3u8",
         "isHot": false
     },
     {
