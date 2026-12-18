@@ -20,6 +20,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-19 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6914/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1684/image",
+        "team1Title": "Aviron Bayonnais",
+        "team2Title": "Angers",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Bundesliga",
         "matchTime": "2026-12-19 01:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2672/image",
@@ -27,6 +37,26 @@
         "team1Title": "Bayern",
         "team2Title": "Bremen",
         "streamLink": "beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281,) SporTV BR FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|drmScheme=clearkey&drmLicense=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b,) SKY TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | League One",
+        "matchTime": "2026-12-19 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/63/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/133/image",
+        "team1Title": "Cambridge",
+        "team2Title": "Stevenage",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-19 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1680/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/52874/image",
+        "team1Title": "Clermont",
+        "team2Title": "Red Star",
+        "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": true
     },
     {
@@ -60,6 +90,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-19 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2689/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2697/image",
+        "team1Title": "Lecce",
+        "team2Title": "Inter",
+        "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT 1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Coupe de France",
         "matchTime": "2026-12-18 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/1661/image",
@@ -81,6 +121,26 @@
     },
     {
         "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-19 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/237364/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1659/image",
+        "team1Title": "Oberlauterbach Eberbach",
+        "team2Title": "Strasbourg",
+        "streamLink": "SportDigital Fussball FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-19 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/59241/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1678/image",
+        "team1Title": "Pontarlier",
+        "team2Title": "Saint-Étienne",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Coupe de France",
         "matchTime": "2026-12-18 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/1682/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/4493/image",
@@ -90,12 +150,42 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-19 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/59247/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1656/image",
+        "team1Title": "S. Bordelais",
+        "team2Title": "Lorient",
+        "streamLink": "beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) beIN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
         "matchTime": "2026-12-19 01:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2972/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/2961/image",
         "team1Title": "Telstar",
         "team2Title": "Willem II",
+        "streamLink": "LOW QUALITY,,http://193.47.62.50/hls/K8888QQQQ.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-19 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/39126/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1647/image",
+        "team1Title": "Versailles",
+        "team2Title": "Nantes",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-19 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/8/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/15/image",
+        "team1Title": "West Brom",
+        "team2Title": "Sheffield Utd",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": true
     },
@@ -107,16 +197,6 @@
         "team1Title": "Alabama",
         "team2Title": "Cincinnati",
         "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-        "isHot": true
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
-        "matchTime": "2026-12-18 22:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/188055/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4382/image",
-        "team1Title": "Florida Atlantic",
-        "team2Title": "Connecticut",
-        "streamLink": "TSN SPORTS 3,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
         "isHot": true
     },
     {
@@ -240,42 +320,12 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Coupe de France",
-        "matchTime": "2026-12-19 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6914/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1684/image",
-        "team1Title": "Aviron Bayonnais",
-        "team2Title": "Angers",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | A-League Men",
         "matchTime": "2026-12-19 12:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/5968/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/72926/image",
         "team1Title": "Brisbane Roar",
         "team2Title": "Western Sydney",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | League One",
-        "matchTime": "2026-12-19 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/63/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/133/image",
-        "team1Title": "Cambridge",
-        "team2Title": "Stevenage",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Coupe de France",
-        "matchTime": "2026-12-19 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1680/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/52874/image",
-        "team1Title": "Clermont",
-        "team2Title": "Red Star",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
@@ -290,16 +340,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Serie A",
-        "matchTime": "2026-12-19 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2689/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2697/image",
-        "team1Title": "Lecce",
-        "team2Title": "Inter",
-        "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) SPORT 1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | A-League Men",
         "matchTime": "2026-12-19 14:40:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/42210/image",
@@ -307,36 +347,6 @@
         "team1Title": "Melbourne City",
         "team2Title": "Melbourne Victory",
         "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Coupe de France",
-        "matchTime": "2026-12-19 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/237364/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1659/image",
-        "team1Title": "Oberlauterbach Eberbach",
-        "team2Title": "Strasbourg",
-        "streamLink": "SportDigital Fussball FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Coupe de France",
-        "matchTime": "2026-12-19 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/59241/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1678/image",
-        "team1Title": "Pontarlier",
-        "team2Title": "Saint-Étienne",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Coupe de France",
-        "matchTime": "2026-12-19 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/59247/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1656/image",
-        "team1Title": "S. Bordelais",
-        "team2Title": "Lorient",
-        "streamLink": "beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,) beIN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|drmScheme=clearkey&drmLicense=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c",
         "isHot": false
     },
     {
@@ -350,32 +360,12 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Coupe de France",
-        "matchTime": "2026-12-19 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/39126/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1647/image",
-        "team1Title": "Versailles",
-        "team2Title": "Nantes",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | A-League Men",
         "matchTime": "2026-12-19 10:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/7568/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/800224/image",
         "team1Title": "Wellington",
         "team2Title": "Auckland",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Championship",
-        "matchTime": "2026-12-19 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/8/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/15/image",
-        "team1Title": "West Brom",
-        "team2Title": "Sheffield Utd",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
@@ -586,7 +576,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2961/image",
         "team1Title": "SC Telstar",
         "team2Title": "Willem II Tilburg",
-        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -596,16 +586,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2534/image",
         "team1Title": "FC Bayern München",
         "team2Title": "SV Werder Bremen",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Coupe de France",
-        "matchTime": "2026-12-19 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/39126/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1647/image",
-        "team1Title": "FC Versailles 78",
-        "team2Title": "Nantes",
         "streamLink": "",
         "isHot": false
     },
@@ -1407,6 +1387,16 @@
         "team1Title": "DARTS PDC",
         "team2Title": "DARTS PDC",
         "streamLink": "SPORT 1 DE FHD,,https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|drmScheme=clearkey&drmLicense=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0,) NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SD SERVER,,http://193.47.62.59/hls/BEEEAAA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-18 22:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/188055/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4382/image",
+        "team1Title": "Florida Atlantic",
+        "team2Title": "Connecticut",
+        "streamLink": "TSN SPORTS 3,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
         "isHot": false
     },
     {
