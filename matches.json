@@ -30,13 +30,63 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-18 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/207011/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3054/image",
+        "team1Title": "Amedspor",
+        "team2Title": "Göztepe",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-18 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6063/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3052/image",
+        "team1Title": "Kasımpaşa",
+        "team2Title": "Fenerbahçe",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-18 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1661/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1681/image",
+        "team1Title": "Nice",
+        "team2Title": "Toulouse",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-18 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1663/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1755/image",
+        "team1Title": "Nîmes",
+        "team2Title": "Cannes",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-18 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1682/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4493/image",
+        "team1Title": "Reims",
+        "team2Title": "Rouen",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
         "matchTime": "2026-12-18 22:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/188055/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/4382/image",
         "team1Title": "Florida Atlantic",
         "team2Title": "Connecticut",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "TSN SPORTS 3,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
         "isHot": true
     },
     {
@@ -160,16 +210,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
-        "matchTime": "2026-12-18 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/207011/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3054/image",
-        "team1Title": "Amedspor",
-        "team2Title": "Göztepe",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | Coupe de France",
         "matchTime": "2026-12-19 01:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/6914/image",
@@ -250,16 +290,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
-        "matchTime": "2026-12-18 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/6063/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3052/image",
-        "team1Title": "Kasımpaşa",
-        "team2Title": "Fenerbahçe",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | Serie A",
         "matchTime": "2026-12-19 01:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2689/image",
@@ -276,26 +306,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5970/image",
         "team1Title": "Melbourne City",
         "team2Title": "Melbourne Victory",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Coupe de France",
-        "matchTime": "2026-12-18 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1661/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1681/image",
-        "team1Title": "Nice",
-        "team2Title": "Toulouse",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Coupe de France",
-        "matchTime": "2026-12-18 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1663/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1755/image",
-        "team1Title": "Nîmes",
-        "team2Title": "Cannes",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
@@ -326,16 +336,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1678/image",
         "team1Title": "Pontarlier",
         "team2Title": "Saint-Étienne",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Coupe de France",
-        "matchTime": "2026-12-18 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1682/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4493/image",
-        "team1Title": "Reims",
-        "team2Title": "Rouen",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
