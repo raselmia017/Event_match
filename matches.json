@@ -40,16 +40,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | A-League Men",
-        "matchTime": "2026-12-18 14:40:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/5971/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2945/image",
-        "team1Title": "Sydney FC",
-        "team2Title": "Perth Glory",
-        "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) SportDigital Fussball,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHERS | GOLF EVENTOS",
         "matchTime": "2026-11-06 11:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
@@ -57,6 +47,16 @@
         "team1Title": "GOLF EVENTOS",
         "team2Title": "GOLF EVENTOS",
         "streamLink": "SKY GOLF FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,) SKY GOLF ALT,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,) SD SERVER,,http://193.47.62.59/hls/UUUU.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BOXING | One Friday Fights",
+        "matchTime": "2026-12-18 18:00:00",
+        "team1Logo": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
+        "team2Logo": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
+        "team1Title": "One Friday Fights",
+        "team2Title": "One Friday Fights",
+        "streamLink": "One Fight FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d",
         "isHot": true
     },
     {
@@ -197,16 +197,6 @@
         "team1Title": "MotoGP",
         "team2Title": "MotoGP",
         "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca,) SKY SPORT MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) SKY TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) MotoGP FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd|drmScheme=clearkey&drmLicense=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de,) FANCODE SD,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd|drmScheme=clearkey&drmLicense=286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f,) SD SERVER,,http://193.47.62.50/hls/HHHHRAAA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BOXING | One Friday Fights",
-        "matchTime": "2026-12-18 18:00:00",
-        "team1Logo": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
-        "team2Logo": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
-        "team1Title": "One Friday Fights",
-        "team2Title": "One Friday Fights",
-        "streamLink": "One Fight FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d",
         "isHot": false
     },
     {
@@ -607,6 +597,16 @@
         "team1Title": "EPL GOAL RUSH",
         "team2Title": "EPL GOAL RUSH",
         "streamLink": "PEACOCK FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0iwgxxpom8/out/v1/49b9096551ac475ea0d69e6705a6e954/cenc.mpd|drmScheme=clearkey&drmLicense=5686b04563fab4da9aca869a375ec72b:51db289bd0ae17d8fa9ca84eaceae3a8,) SKY SPORT DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,) PEACOCK ALT,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0iwgxxpom8/out/v1/49b9096551ac475ea0d69e6705a6e954/cenc.mpd|drmScheme=clearkey&drmLicense=5686b04563fab4da9aca869a375ec72b:51db289bd0ae17d8fa9ca84eaceae3a8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | A-League Men",
+        "matchTime": "2026-12-18 14:40:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5971/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2945/image",
+        "team1Title": "Sydney FC",
+        "team2Title": "Perth Glory",
+        "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) SportDigital Fussball,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
         "isHot": false
     },
     {
