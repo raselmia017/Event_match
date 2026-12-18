@@ -10,23 +10,13 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-18 20:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/56021/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/56035/image",
-        "team1Title": "Al-Taawoun",
-        "team2Title": "Al Faisaly",
-        "streamLink": "HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel12.m3u8,) SD SERVER,,http://193.47.62.55/hls/LOLOLOAAAQQQQ.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Trendyol Süper Lig",
         "matchTime": "2026-12-18 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/207011/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3054/image",
         "team1Title": "Amedspor",
         "team2Title": "Göztepe",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "SD SERVER,,http://193.47.62.41/hls/IEEEAAAQQA.m3u8",
         "isHot": true
     },
     {
@@ -36,7 +26,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2573/image",
         "team1Title": "Cottbus",
         "team2Title": "Kiel",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd|drmScheme=clearkey&drmLicense=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f,) SD SERVER,,ih,) SIMULCAST FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd|drmScheme=clearkey&drmLicense=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966",
         "isHot": true
     },
     {
@@ -46,7 +36,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2699/image",
         "team1Title": "Frosinone",
         "team2Title": "Lazio",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,) SPORT 1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,) SD SERVER,,http://193.47.62.41/hls/ynnn.m3u8",
         "isHot": true
     },
     {
@@ -56,7 +46,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3052/image",
         "team1Title": "Kasımpaşa",
         "team2Title": "Fenerbahçe",
-        "streamLink": "Link 1,,https://no_link.m3u8,) beIN SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN SPANISH - AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
+        "streamLink": "beIN SPORTS FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN Español FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c,) SD SERVER,,http://193.47.62.41/hls/IEEEAAAQQQA.m3u8,) beIN SPORTS - AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|drmScheme=clearkey&drmLicense=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe,) beIN SPANISH - AQ,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|drmScheme=clearkey&drmLicense=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
         "isHot": true
     },
     {
@@ -66,17 +56,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1681/image",
         "team1Title": "Nice",
         "team2Title": "Toulouse",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Coupe de France",
-        "matchTime": "2026-12-18 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1663/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1755/image",
-        "team1Title": "Nîmes",
-        "team2Title": "Cannes",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "SportDigital Fussball,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,) beIN SPORTS XTRA,,https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8,) SD SERVER,,http://193.47.62.41/hls/IEEEA.m3u8",
         "isHot": true
     },
     {
@@ -86,7 +66,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2581/image",
         "team1Title": "Nürnberg",
         "team2Title": "Osnabrück",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd|drmScheme=clearkey&drmLicense=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e,) SKY TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) SD SERVER,,ok,) SIMULCAST FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd|drmScheme=clearkey&drmLicense=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966",
         "isHot": true
     },
     {
@@ -137,6 +117,16 @@
         "team1Title": "ILT T20",
         "team2Title": "ILT T20",
         "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rb9xkz9har/out/v1/67cca60fb2ca4eb7a249a15dd5e48e26/cenc.mpd|drmScheme=clearkey&drmLicense=fb34cd96891eab2614370413fef0c152:4c547b936569b72d327299beedd3f283,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rb9xkz9har/out/v1/67cca60fb2ca4eb7a249a15dd5e48e26/cenc.mpd|drmScheme=clearkey&drmLicense=fb34cd96891eab2614370413fef0c152:4c547b936569b72d327299beedd3f283,) ZEE5 HINDI - AQ,,https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-181226_HIN/master.m3u8?hdntl=exp=1797689307~acl=%2f*~id=0-1-6z51111267_DF060DB4-0033-4A5F-A1B0-A060E2AF87F3~data=hdntl,2109038,ILT20S5-M01-181226,HIN,5276fce618cf90502e2542f0a69f75dfd88b9782177da8c3bee0a20661d5524d~hmac=0e35a1c7201f6d6d9e65415e4a63d66b210809c9fa4cc9244bc67c460a0021a0,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) UNITE8 SPORTS - IN,,https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd|drmScheme=clearkey&drmLicense=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-18 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1661/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1681/image",
+        "team1Title": "OGC Nice",
+        "team2Title": "Toulouse",
+        "streamLink": "SportDigital Fussball,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
         "isHot": true
     },
     {
@@ -396,7 +386,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4316/image",
         "team1Title": "Alabama",
         "team2Title": "Cincinnati",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
         "isHot": false
     },
     {
@@ -416,7 +406,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4375/image",
         "team1Title": "BYU",
         "team2Title": "Indiana",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
         "isHot": false
     },
     {
@@ -590,23 +580,13 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Coupe de France",
-        "matchTime": "2026-12-18 23:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/1661/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/1681/image",
-        "team1Title": "OGC Nice",
-        "team2Title": "Toulouse",
-        "streamLink": "SportDigital Fussball,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | 2. Bundesliga",
         "matchTime": "2026-12-18 23:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2523/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/2581/image",
         "team1Title": "1. FC Nürnberg",
         "team2Title": "VfL Osnabrück",
-        "streamLink": "",
+        "streamLink": "SKY TOP EVENT - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
         "isHot": false
     },
     {
@@ -616,7 +596,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2573/image",
         "team1Title": "Energie Cottbus",
         "team2Title": "Holstein Kiel",
-        "streamLink": "",
+        "streamLink": "CRICFy LIVE,,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
         "isHot": false
     },
     {
@@ -1377,6 +1357,16 @@
         "team1Title": "Al-Khaleej",
         "team2Title": "Diriyah",
         "streamLink": "HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel15.m3u8,) SD SERVER,,http://193.47.62.55/hls/LOLOLOAAAQQ.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-18 20:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/56021/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/56035/image",
+        "team1Title": "Al-Taawoun",
+        "team2Title": "Al Faisaly",
+        "streamLink": "HD SERVER,,https://live3979.zundrixmediapipeline.com/live/channel12.m3u8,) SD SERVER,,http://193.47.62.55/hls/LOLOLOAAAQQQQ.m3u8",
         "isHot": false
     },
     {
