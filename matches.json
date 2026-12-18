@@ -20,16 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-18 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3420/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3411/image",
-        "team1Title": "76ers",
-        "team2Title": "Mavericks",
-        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62832/load-playlist.m3u8,) NBA LIVE HD,,https://chatgpt.hereisman.net/playlist/62839/load-playlist.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "AMERICAN FOOTBALL | NFL",
         "matchTime": "2026-12-18 07:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4429/image",
@@ -57,16 +47,6 @@
         "team1Title": "Nuggets",
         "team2Title": "Hawks",
         "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-18 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3419/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3414/image",
-        "team1Title": "Pacers",
-        "team2Title": "Trail Blazers",
-        "streamLink": "5 STARS HD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8,) NBA HD,,https://chatgpt.hereisman.net/playlist/62833/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -730,6 +710,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-18 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3420/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3411/image",
+        "team1Title": "76ers",
+        "team2Title": "Mavericks",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62832/load-playlist.m3u8,) NBA LIVE HD,,https://chatgpt.hereisman.net/playlist/62839/load-playlist.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "TENNIS | ATP 250 & WTA",
         "matchTime": "2026-11-22 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/2404/image",
@@ -757,6 +747,16 @@
         "team1Title": "NFL",
         "team2Title": "NFL",
         "streamLink": "RedZone - Week 14,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wm6be9rlaf/out/v1/f21eaa67a788443db0b41bfbac749207/cenc.mpd|drmScheme=clearkey&drmLicense=05e0b82c50a7f189adc88878bd0df59f:4b4d454f8eb8b93092a91d600a65961e,) RedZone FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd|drmScheme=clearkey&drmLicense=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b,) SKY MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) SKY MIX FHD (2),,https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8,) RedZone FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd|drmScheme=clearkey&drmLicense=f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857,) NFL REDZONE HD,,https://chatgpt.hereisman.net/playlist/61966/load-playlist,) NFL REDZONE S2,,https://chatgpt.hereisman.net/playlist/61965/load-playlist,) NFL REDZONE S3,,https://chatgpt.hereisman.net/playlist/61967/load-playlist,) NFL REDZONE S4,,https://chatgpt.hereisman.net/playlist/61968/load-playlist,) SD SERVER,,http://193.47.62.50/hls/JOOOAAA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-18 06:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3419/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3414/image",
+        "team1Title": "Pacers",
+        "team2Title": "Trail Blazers",
+        "streamLink": "5 STARS HD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8,) NBA HD,,https://chatgpt.hereisman.net/playlist/62833/load-playlist.m3u8",
         "isHot": false
     },
     {
