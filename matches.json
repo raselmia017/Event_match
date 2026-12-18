@@ -320,6 +320,146 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-18 20:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/56021/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/56035/image",
+        "team1Title": "Al-Taawoun",
+        "team2Title": "Al Faisaly",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-18 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/207011/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3054/image",
+        "team1Title": "Amedspor",
+        "team2Title": "Göztepe",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Trendyol Süper Lig",
+        "matchTime": "2026-12-18 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/6063/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3052/image",
+        "team1Title": "Kasımpaşa",
+        "team2Title": "Fenerbahçe",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-18 23:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/1661/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1681/image",
+        "team1Title": "OGC Nice",
+        "team2Title": "Toulouse",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | 2. Bundesliga",
+        "matchTime": "2026-12-18 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2523/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2581/image",
+        "team1Title": "1. FC Nürnberg",
+        "team2Title": "VfL Osnabrück",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | 2. Bundesliga",
+        "matchTime": "2026-12-18 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2532/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2573/image",
+        "team1Title": "Energie Cottbus",
+        "team2Title": "Holstein Kiel",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-18 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2801/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2699/image",
+        "team1Title": "Frosinone",
+        "team2Title": "Lazio",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | VriendenLoterij Eredivisie",
+        "matchTime": "2026-12-19 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2972/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2961/image",
+        "team1Title": "SC Telstar",
+        "team2Title": "Willem II Tilburg",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-19 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2672/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2534/image",
+        "team1Title": "FC Bayern München",
+        "team2Title": "SV Werder Bremen",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-19 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/39126/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1647/image",
+        "team1Title": "FC Versailles 78",
+        "team2Title": "Nantes",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-19 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2689/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2697/image",
+        "team1Title": "Lecce",
+        "team2Title": "Inter",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-19 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/59247/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1656/image",
+        "team1Title": "Stade Bordelais",
+        "team2Title": "Lorient",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Coupe de France",
+        "matchTime": "2026-12-19 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/237364/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/1659/image",
+        "team1Title": "US Oberlauterbach Eberbach",
+        "team2Title": "RC Strasbourg",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Championship",
+        "matchTime": "2026-12-19 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/8/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/15/image",
+        "team1Title": "West Bromwich Albion",
+        "team2Title": "Sheffield United",
+        "streamLink": "",
+        "isHot": false
+    },
+    {
         "eventTitle": "CRICKET | One Day International",
         "matchTime": "2026-12-19 14:30:30",
         "team1Logo": "https://img.sofascore.com/api/v1/team/187765/image",
