@@ -40,6 +40,26 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | 2. Bundesliga",
+        "matchTime": "2026-12-18 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2532/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2573/image",
+        "team1Title": "Cottbus",
+        "team2Title": "Kiel",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Serie A",
+        "matchTime": "2026-12-18 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2801/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2699/image",
+        "team1Title": "Frosinone",
+        "team2Title": "Lazio",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Trendyol Süper Lig",
         "matchTime": "2026-12-18 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/6063/image",
@@ -66,6 +86,16 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1755/image",
         "team1Title": "Nîmes",
         "team2Title": "Cannes",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | 2. Bundesliga",
+        "matchTime": "2026-12-18 23:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2523/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2581/image",
+        "team1Title": "Nürnberg",
+        "team2Title": "Osnabrück",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": true
     },
@@ -107,16 +137,6 @@
         "team1Title": "One Friday Fights",
         "team2Title": "One Friday Fights",
         "streamLink": "One Fight FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d",
-        "isHot": true
-    },
-    {
-        "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
-        "matchTime": "2026-12-18 14:00:33",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
-        "team1Title": "South Africa",
-        "team2Title": "England",
-        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd|drmScheme=clearkey&drmLicense=f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd|drmScheme=clearkey&drmLicense=f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
         "isHot": true
     },
     {
@@ -260,26 +280,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | 2. Bundesliga",
-        "matchTime": "2026-12-18 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2532/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2573/image",
-        "team1Title": "Cottbus",
-        "team2Title": "Kiel",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Serie A",
-        "matchTime": "2026-12-18 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2801/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2699/image",
-        "team1Title": "Frosinone",
-        "team2Title": "Lazio",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | Indian Super League",
         "matchTime": "2026-12-20 17:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
@@ -306,16 +306,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/5970/image",
         "team1Title": "Melbourne City",
         "team2Title": "Melbourne Victory",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | 2. Bundesliga",
-        "matchTime": "2026-12-18 23:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2523/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2581/image",
-        "team1Title": "Nürnberg",
-        "team2Title": "Osnabrück",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
@@ -1447,6 +1437,16 @@
         "team1Title": "TNA iMPACT",
         "team2Title": "TNA iMPACT",
         "streamLink": "TNA LIVE HD,,https://word.onnext.site/dailymotion/live/playlist/54.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
+        "matchTime": "2026-12-18 14:00:33",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
+        "team1Title": "South Africa",
+        "team2Title": "England",
+        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd|drmScheme=clearkey&drmLicense=f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd|drmScheme=clearkey&drmLicense=f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET - AQ,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
         "isHot": false
     }
 ]
