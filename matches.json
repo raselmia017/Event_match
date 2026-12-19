@@ -30,16 +30,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4330/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4375/image",
-        "team1Title": "BYU",
-        "team2Title": "Indiana",
-        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHERS | GOLF EVENTOS",
         "matchTime": "2026-11-06 11:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
@@ -47,16 +37,6 @@
         "team1Title": "GOLF EVENTOS",
         "team2Title": "GOLF EVENTOS",
         "streamLink": "SKY GOLF FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,) SKY GOLF ALT,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,) SD SERVER,,http://193.47.62.59/hls/UUUU.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BOXING | Friday Night SmackDown",
-        "matchTime": "2026-12-19 06:00:00",
-        "team1Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
-        "team2Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
-        "team1Title": "SmackDown",
-        "team2Title": "SmackDown",
-        "streamLink": "USA TV FHD,,https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd|drmScheme=clearkey&drmLicense=66aa6165514229672eab79ab362334ef:7450daee7d7344e9fc7bcdb9b551298f,) SMACK HD,,https://chatgpt.hereisman.net/playlist/61171/load-playlist,) SD SERVER,,http://193.47.62.44/hls/kyyyA.m3u8,) WWE LIVE - AQ,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) CRICFy WWE,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) SD,,https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?,) HD,,https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?",
         "isHot": true
     },
     {
@@ -78,6 +58,16 @@
         "team2Title": "Pakistan vs Thailand - 11 Dec 2026",
         "streamLink": "",
         "isHot": true
+    },
+    {
+        "eventTitle": "CRICKET | International League T20 2026",
+        "matchTime": "2026-12-20 20:30:00",
+        "team1Logo": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
+        "team2Logo": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
+        "team1Title": "ILT20",
+        "team2Title": "ILT20",
+        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rb9xkz9har/out/v1/67cca60fb2ca4eb7a249a15dd5e48e26/cenc.mpd|drmScheme=clearkey&drmLicense=fb34cd96891eab2614370413fef0c152:4c547b936569b72d327299beedd3f283,) TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rb9xkz9har/out/v1/67cca60fb2ca4eb7a249a15dd5e48e26/cenc.mpd|drmScheme=clearkey&drmLicense=fb34cd96891eab2614370413fef0c152:4c547b936569b72d327299beedd3f283,) ZEE5 HINDI FHD,,https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-181226_HIN/master.m3u8,) TAMASHA FHD,,https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8,) SandBrix HD,,https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8,) UNITE SPORTS (IND),,https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd|drmScheme=clearkey&drmLicense=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060",
+        "isHot": false
     },
     {
         "eventTitle": "CRICKET | One Day International",
@@ -107,6 +97,16 @@
         "team1Title": "NZ-W",
         "team2Title": "BAN-W",
         "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+        "isHot": false
+    },
+    {
+        "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
+        "matchTime": "2026-12-19 14:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
+        "team1Title": "SA",
+        "team2Title": "ENG",
+        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd|drmScheme=clearkey&drmLicense=395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd|drmScheme=clearkey&drmLicense=395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8,) TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) SD SERVER,,http://193.47.62.44/hls/KKKKA.m3u8",
         "isHot": false
     },
     {
@@ -180,6 +180,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2026-12-20 09:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3692/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3696/image",
+        "team1Title": "Canucks",
+        "team2Title": "Sharks",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "MOTORSPORT | Formula 1",
         "matchTime": "2027-03-12 17:00:00",
         "team1Logo": "https://cdn-icons-png.flaticon.com/512/2418/2418779.png",
@@ -197,6 +207,26 @@
         "team1Title": "MotoGP",
         "team2Title": "MotoGP",
         "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca,) SKY SPORT MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) SKY TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) MotoGP FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd|drmScheme=clearkey&drmLicense=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de,) FANCODE SD,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd|drmScheme=clearkey&drmLicense=286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f,) SD SERVER,,http://193.47.62.50/hls/HHHHRAAA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BOXING | One Friday Fights",
+        "matchTime": "2026-12-25 18:00:00",
+        "team1Logo": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
+        "team2Logo": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
+        "team1Title": "One Friday Fights",
+        "team2Title": "One Friday Fights",
+        "streamLink": "One Fight FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BOXING | Friday Night SmackDown",
+        "matchTime": "2026-12-26 06:00:00",
+        "team1Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+        "team2Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+        "team1Title": "SmackDown",
+        "team2Title": "SmackDown",
+        "streamLink": "USA TV FHD,,https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd|drmScheme=clearkey&drmLicense=66aa6165514229672eab79ab362334ef:7450daee7d7344e9fc7bcdb9b551298f,) SMACK HD,,https://chatgpt.hereisman.net/playlist/61171/load-playlist,) SD SERVER,,http://193.47.62.44/hls/kyyyA.m3u8,) WWE LIVE - AQ,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) CRICFy WWE,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) SD,,https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?,) HD,,https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?",
         "isHot": false
     },
     {
@@ -900,26 +930,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "CRICKET | International League T20 2026",
-        "matchTime": "2026-12-18 20:30:00",
-        "team1Logo": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-        "team2Logo": "https://i.ibb.co/fzz9JVjC/20261121-190150.png",
-        "team1Title": "ILT20",
-        "team2Title": "ILT20",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rb9xkz9har/out/v1/67cca60fb2ca4eb7a249a15dd5e48e26/cenc.mpd|drmScheme=clearkey&drmLicense=fb34cd96891eab2614370413fef0c152:4c547b936569b72d327299beedd3f283,) TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rb9xkz9har/out/v1/67cca60fb2ca4eb7a249a15dd5e48e26/cenc.mpd|drmScheme=clearkey&drmLicense=fb34cd96891eab2614370413fef0c152:4c547b936569b72d327299beedd3f283,) ZEE5 HINDI FHD,,https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-181226_HIN/master.m3u8,) TAMASHA FHD,,https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8,) SandBrix HD,,https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8,) UNITE8 HIN HD,,http://103.205.132.29:8081/Unite8-sports-1/index.m3u8,) UNITE SPORTS (IND),,https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd|drmScheme=clearkey&drmLicense=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060",
-        "isHot": false
-    },
-    {
-        "eventTitle": "CRICKET | Basil D'Oliveira Trophy",
-        "matchTime": "2026-12-18 14:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187747/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187757/image",
-        "team1Title": "SA",
-        "team2Title": "ENG",
-        "streamLink": "WILLOW FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd|drmScheme=clearkey&drmLicense=395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966,) WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd|drmScheme=clearkey&drmLicense=395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,) SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8,) TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,) SD SERVER,,http://193.47.62.44/hls/KKKKA.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "CRICKET | One Day International Women",
         "matchTime": "2026-12-18 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/213120/image",
@@ -970,13 +980,13 @@
         "isHot": false
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
         "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3410/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3416/image",
-        "team1Title": "Bucks",
-        "team2Title": "Suns",
-        "streamLink": "",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4330/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4375/image",
+        "team1Title": "BYU",
+        "team2Title": "Indiana",
+        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
         "isHot": false
     },
     {
@@ -990,26 +1000,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3415/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3412/image",
-        "team1Title": "Grizzlies",
-        "team2Title": "Rockets",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3435/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3425/image",
-        "team1Title": "Heat",
-        "team2Title": "Clippers",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
         "eventTitle": "AMERICAN FOOTBALL | NFL REDZONE",
         "matchTime": "2026-12-14 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
@@ -1017,46 +1007,6 @@
         "team1Title": "NFL",
         "team2Title": "NFL",
         "streamLink": "RedZone - Week 14,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wm6be9rlaf/out/v1/f21eaa67a788443db0b41bfbac749207/cenc.mpd|drmScheme=clearkey&drmLicense=05e0b82c50a7f189adc88878bd0df59f:4b4d454f8eb8b93092a91d600a65961e,) RedZone FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd|drmScheme=clearkey&drmLicense=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b,) SKY MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) SKY MIX FHD (2),,https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8,) RedZone FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd|drmScheme=clearkey&drmLicense=f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857,) NFL REDZONE HD,,https://chatgpt.hereisman.net/playlist/61966/load-playlist,) NFL REDZONE S2,,https://chatgpt.hereisman.net/playlist/61965/load-playlist,) NFL REDZONE S3,,https://chatgpt.hereisman.net/playlist/61967/load-playlist,) NFL REDZONE S4,,https://chatgpt.hereisman.net/playlist/61968/load-playlist,) SD SERVER,,http://193.47.62.50/hls/JOOOAAA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BOXING | One Friday Fights",
-        "matchTime": "2026-12-18 18:00:00",
-        "team1Logo": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
-        "team2Logo": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
-        "team1Title": "One Friday Fights",
-        "team2Title": "One Friday Fights",
-        "streamLink": "One Fight FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/5539/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3413/image",
-        "team1Title": "Pelicans",
-        "team2Title": "Kings",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3429/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3409/image",
-        "team1Title": "Spurs",
-        "team2Title": "Bulls",
-        "streamLink": "",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3426/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3427/image",
-        "team1Title": "Timberwolves",
-        "team2Title": "Lakers",
-        "streamLink": "",
         "isHot": false
     },
     {
