@@ -20,6 +20,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | A-League Men",
+        "matchTime": "2026-12-19 10:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7568/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/800224/image",
+        "team1Title": "Wellington",
+        "team2Title": "Auckland",
+        "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+        "isHot": true
+    },
+    {
         "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-19 07:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3410/image",
@@ -37,16 +47,6 @@
         "team1Title": "BYU",
         "team2Title": "Indiana",
         "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 06:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3422/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3434/image",
-        "team1Title": "Celtics",
-        "team2Title": "Jazz",
-        "streamLink": "SERVER 2,,https://chatgpt.hereisman.net/playlist/62891/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -81,32 +81,12 @@
     },
     {
         "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 06:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3436/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3437/image",
-        "team1Title": "Nets",
-        "team2Title": "Magic",
-        "streamLink": "SERVER 2,,https://chatgpt.hereisman.net/playlist/62893/load-playlist.m3u8,) SERVER 3,,https://chatgpt.hereisman.net/playlist/62889/load-playlist.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-19 07:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/5539/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3413/image",
         "team1Title": "Pelicans",
         "team2Title": "Kings",
         "streamLink": "",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 06:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3424/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3432/image",
-        "team1Title": "Pistons",
-        "team2Title": "Cavaliers",
-        "streamLink": "SERVER 2,,https://chatgpt.hereisman.net/playlist/62890/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -146,7 +126,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187755/image",
         "team1Title": "Australia",
         "team2Title": "New Zealand",
-        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd|drmScheme=clearkey&drmLicense=dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd|drmScheme=clearkey&drmLicense=dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd|drmScheme=clearkey&drmLicense=dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd|drmScheme=clearkey&drmLicense=dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8",
         "isHot": true
     },
     {
@@ -247,16 +227,6 @@
         "team1Title": "Melbourne City",
         "team2Title": "Melbourne Victory",
         "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | A-League Men",
-        "matchTime": "2026-12-19 10:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7568/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/800224/image",
-        "team1Title": "Wellington",
-        "team2Title": "Auckland",
-        "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
         "isHot": false
     },
     {
@@ -1270,6 +1240,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-19 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3422/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3434/image",
+        "team1Title": "Celtics",
+        "team2Title": "Jazz",
+        "streamLink": "SERVER 2,,https://chatgpt.hereisman.net/playlist/62891/load-playlist.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "OTHER | DARTS PDC",
         "matchTime": "2026-11-22 01:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
@@ -1300,6 +1280,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-19 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3436/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3437/image",
+        "team1Title": "Nets",
+        "team2Title": "Magic",
+        "streamLink": "SERVER 2,,https://chatgpt.hereisman.net/playlist/62893/load-playlist.m3u8,) SERVER 3,,https://chatgpt.hereisman.net/playlist/62889/load-playlist.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "AMERICAN FOOTBALL | NFL REDZONE",
         "matchTime": "2026-12-14 00:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
@@ -1317,6 +1307,16 @@
         "team1Title": "One Friday Fights",
         "team2Title": "One Friday Fights",
         "streamLink": "One Fight FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|drmScheme=clearkey&drmLicense=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-19 06:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3424/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3432/image",
+        "team1Title": "Pistons",
+        "team2Title": "Cavaliers",
+        "streamLink": "SERVER 2,,https://chatgpt.hereisman.net/playlist/62890/load-playlist.m3u8",
         "isHot": false
     },
     {
