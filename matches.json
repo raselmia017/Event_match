@@ -10,6 +10,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | MLS",
+        "matchTime": "2026-12-19 08:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/22010/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2511/image",
+        "team1Title": "Vancouver",
+        "team2Title": "New England",
+        "streamLink": "TSN SPORTS 1,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN SPORTS 5,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+        "isHot": true
+    },
+    {
         "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-19 07:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3410/image",
@@ -160,6 +170,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "CRICKET | Trans-Tasman Trophy",
+        "matchTime": "2026-12-19 06:30:07",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/187755/image",
+        "team1Title": "Australia",
+        "team2Title": "New Zealand",
+        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd|drmScheme=clearkey&drmLicense=3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd|drmScheme=clearkey&drmLicense=3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "SPORTS | Watch Pakistan take on Thailand in the DP World Women's U19 Asia Cup 2026, LIVE only on Sony LIV.",
         "matchTime": "10:20 AM BDT",
         "team1Logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.21ccbaf4-404d-4e7a-90a9-71df4870de41/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
@@ -260,16 +280,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | MLS",
-        "matchTime": "2026-12-19 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/22010/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2511/image",
-        "team1Title": "Vancouver",
-        "team2Title": "New England",
-        "streamLink": "TSN SPORTS 1,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN SPORTS 5,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | A-League Men",
         "matchTime": "2026-12-19 10:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/7568/image",
@@ -337,16 +347,6 @@
         "team1Title": "Y. Rodriguez",
         "team2Title": "S. Garcia",
         "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/61pvjlznzc/out/v1/46f0da09d2bc42fead033b5743218008/cenc.mpd|drmScheme=clearkey&drmLicense=89254126d4d791c60652a59e70dcffe4:223bde6ccce31b260323c36bd4cb751f,) PARAMOUNT+ ES,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zv4fnkrrix/out/v1/5cb72377d0834bb68d7bd178dc413118/cenc.mpd|drmScheme=clearkey&drmLicense=c5c9f6210768fee5b7488b0922bc3cb9:09b37aa6525f7d5c7509dda304f11c19,) PARAMOUNT+ POR,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59tpvr5uek/out/v1/594a532439af49de99b724b76ef5e12e/cenc.mpd|drmScheme=clearkey&drmLicense=aa5816b8fef37a0cbc58cab8180efe20:ad63fea8e70ac6b4c269bc3589dea84a,) TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) PARAMOUNT+ HD,,https://chatgpt.hereisman.net/playlist/62473/load-playlist,) UFC LIVE FHD,,https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8,) PARAMOUNT+2 HD,,https://chatgpt.hereisman.net/playlist/62466/load-playlist,) PARAMOUNT+3 HD,,https://chatgpt.hereisman.net/playlist/62471/load-playlist,) PARAMOUNT+4 HD,,https://chatgpt.hereisman.net/playlist/62472/load-playlist,) SD SERVER,,http://193.47.62.55/hls/lllll.m3u8,) UFC TV FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd|drmScheme=clearkey&drmLicense=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47",
-        "isHot": false
-    },
-    {
-        "eventTitle": "CRICKET | Trans-Tasman Trophy",
-        "matchTime": "2026-12-19 06:30:07",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187746/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187755/image",
-        "team1Title": "Australia",
-        "team2Title": "New Zealand",
-        "streamLink": "WILLOW - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd|drmScheme=clearkey&drmLicense=3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158,) TNT SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) WILLOW - ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd|drmScheme=clearkey&drmLicense=3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158,) TAPMAD - AQ,,https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8,) TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,) PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8",
         "isHot": false
     },
     {
