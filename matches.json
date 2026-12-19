@@ -16,7 +16,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3416/image",
         "team1Title": "Bucks",
         "team2Title": "Suns",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -56,7 +56,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3412/image",
         "team1Title": "Grizzlies",
         "team2Title": "Rockets",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -66,7 +66,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3425/image",
         "team1Title": "Heat",
         "team2Title": "Clippers",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -86,7 +86,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3437/image",
         "team1Title": "Nets",
         "team2Title": "Magic",
-        "streamLink": "",
+        "streamLink": "SERVER 2,,https://chatgpt.hereisman.net/playlist/62893/load-playlist.m3u8,) SERVER 3,,https://chatgpt.hereisman.net/playlist/62889/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -96,7 +96,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3413/image",
         "team1Title": "Pelicans",
         "team2Title": "Kings",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -106,7 +106,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3432/image",
         "team1Title": "Pistons",
         "team2Title": "Cavaliers",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "SERVER 2,,https://chatgpt.hereisman.net/playlist/62890/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -136,7 +136,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3409/image",
         "team1Title": "Spurs",
         "team2Title": "Bulls",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -146,7 +146,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3427/image",
         "team1Title": "Timberwolves",
         "team2Title": "Lakers",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "",
         "isHot": true
     },
     {
@@ -266,7 +266,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2511/image",
         "team1Title": "Vancouver",
         "team2Title": "New England",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "TSN SPORTS 1,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,) TSN SPORTS 5,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
         "isHot": false
     },
     {
@@ -276,7 +276,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/800224/image",
         "team1Title": "Wellington",
         "team2Title": "Auckland",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
         "isHot": false
     },
     {
