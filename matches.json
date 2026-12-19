@@ -11,12 +11,32 @@
     },
     {
         "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-19 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3410/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3416/image",
+        "team1Title": "Bucks",
+        "team2Title": "Suns",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2026-12-19 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4330/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4375/image",
+        "team1Title": "BYU",
+        "team2Title": "Indiana",
+        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-19 06:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3422/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3434/image",
         "team1Title": "Celtics",
         "team2Title": "Jazz",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "SERVER 2,,https://chatgpt.hereisman.net/playlist/62891/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -31,12 +51,32 @@
     },
     {
         "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-19 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3415/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3412/image",
+        "team1Title": "Grizzlies",
+        "team2Title": "Rockets",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-19 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3435/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3425/image",
+        "team1Title": "Heat",
+        "team2Title": "Clippers",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2026-12-19 06:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3430/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3418/image",
         "team1Title": "Hornets",
         "team2Title": "Thunder",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "NBA HD,,https://chatgpt.hereisman.net/playlist/62875/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -46,6 +86,16 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3437/image",
         "team1Title": "Nets",
         "team2Title": "Magic",
+        "streamLink": "",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-19 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/5539/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3413/image",
+        "team1Title": "Pelicans",
+        "team2Title": "Kings",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": true
     },
@@ -66,7 +116,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3428/image",
         "team1Title": "Raptors",
         "team2Title": "Warriors",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "SERVER 2,,https://chatgpt.hereisman.net/playlist/62881/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -76,7 +126,27 @@
         "team2Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
         "team1Title": "SmackDown",
         "team2Title": "SmackDown",
-        "streamLink": "USA TV FHD,,https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd|drmScheme=clearkey&drmLicense=66aa6165514229672eab79ab362334ef:7450daee7d7344e9fc7bcdb9b551298f,) SMACK HD,,https://chatgpt.hereisman.net/playlist/61171/load-playlist,) SD SERVER,,http://193.47.62.44/hls/kyyyA.m3u8",
+        "streamLink": "USA TV FHD,,https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd|drmScheme=clearkey&drmLicense=66aa6165514229672eab79ab362334ef:7450daee7d7344e9fc7bcdb9b551298f,) SMACK HD,,https://chatgpt.hereisman.net/playlist/61171/load-playlist,) SD SERVER,,http://193.47.62.44/hls/kyyyA.m3u8,) WWE LIVE - AQ,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8,) CRICFy WWE,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8,) SD,,https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?,) HD,,https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-19 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3429/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3409/image",
+        "team1Title": "Spurs",
+        "team2Title": "Bulls",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2026-12-19 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3426/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3427/image",
+        "team1Title": "Timberwolves",
+        "team2Title": "Lakers",
+        "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": true
     },
     {
@@ -86,7 +156,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3421/image",
         "team1Title": "Wizards",
         "team2Title": "Knicks",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "SERVER 2,,https://chatgpt.hereisman.net/playlist/62882/load-playlist.m3u8,) SERVER 5,,https://chatgpt.hereisman.net/playlist/62884/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -220,26 +290,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3410/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3416/image",
-        "team1Title": "Bucks",
-        "team2Title": "Suns",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4330/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4375/image",
-        "team1Title": "BYU",
-        "team2Title": "Indiana",
-        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|drmScheme=clearkey&drmLicense=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-        "isHot": false
-    },
-    {
         "eventTitle": "MOTORSPORT | Formula 1",
         "matchTime": "2027-03-12 17:00:00",
         "team1Logo": "https://cdn-icons-png.flaticon.com/512/2418/2418779.png",
@@ -250,26 +300,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3415/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3412/image",
-        "team1Title": "Grizzlies",
-        "team2Title": "Rockets",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3435/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3425/image",
-        "team1Title": "Heat",
-        "team2Title": "Clippers",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "MOTORSPORT | MotoGP",
         "matchTime": "2027-03-05 09:45:00",
         "team1Logo": "https://i.ibb.co/6chYXnTd/mgpp.png",
@@ -277,36 +307,6 @@
         "team1Title": "MotoGP",
         "team2Title": "MotoGP",
         "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|drmScheme=clearkey&drmLicense=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca,) SKY SPORT MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,) SKY TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,) MotoGP FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd|drmScheme=clearkey&drmLicense=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de,) FANCODE SD,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash-sd/enc/iwpchve3wl/out/v1/946019f85dc64ae99ff9ce64a9727a62/cenc-sd.mpd|drmScheme=clearkey&drmLicense=286eb7dc538143790fa9913639531920:e3f5cb08d14d9e9c08438c673819540f,) SD SERVER,,http://193.47.62.50/hls/HHHHRAAA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/5539/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3413/image",
-        "team1Title": "Pelicans",
-        "team2Title": "Kings",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3429/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3409/image",
-        "team1Title": "Spurs",
-        "team2Title": "Bulls",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-19 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3426/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3427/image",
-        "team1Title": "Timberwolves",
-        "team2Title": "Lakers",
-        "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
     {
