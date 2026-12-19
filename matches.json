@@ -40,6 +40,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-19 20:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2600/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2561/image",
+        "team1Title": "Augsburg",
+        "team2Title": "Paderborn",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | Trendyol Süper Lig",
         "matchTime": "2026-12-19 19:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3086/image",
@@ -90,6 +100,16 @@
         "isHot": true
     },
     {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-19 20:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2598/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2676/image",
+        "team1Title": "Elversberg",
+        "team2Title": "HSV",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
         "eventTitle": "FOOTBALL | 2. Bundesliga",
         "matchTime": "2026-12-19 18:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2553/image",
@@ -97,6 +117,26 @@
         "team1Title": "Karlsruhe",
         "team2Title": "Dresden",
         "streamLink": "SKY BUNDESLIGA FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd|drmScheme=clearkey&drmLicense=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f,) SD SERVER,,http://193.47.62.41/hls/J555AAA.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-19 20:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2681/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2674/image",
+        "team1Title": "Leverkusen",
+        "team2Title": "Frankfurt",
+        "streamLink": "Link 1,,https://no_link.m3u8",
+        "isHot": true
+    },
+    {
+        "eventTitle": "FOOTBALL | Bundesliga",
+        "matchTime": "2026-12-19 20:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2556/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2671/image",
+        "team1Title": "Mainz 05",
+        "team2Title": "Köln",
+        "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": true
     },
     {
@@ -126,7 +166,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2690/image",
         "team1Title": "Sassuolo",
         "team2Title": "Parma",
-        "streamLink": "Link 1,,https://no_link.m3u8",
+        "streamLink": "SPORT1 CZ FHD,,https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
         "isHot": true
     },
     {
@@ -136,7 +176,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2835/image",
         "team1Title": "Sevilla",
         "team2Title": "Racing Club",
-        "streamLink": "D SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) Laliga HD,,https://chatgpt.hereisman.net/playlist/62911/load-playlist-multi,) SD SERVER,,http://193.47.62.59/hls/FMMMAA.m3u8",
+        "streamLink": "DAZN Multi Commentary,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd|drmScheme=clearkey&drmLicense=1c99633d3841cea5e8325435a36ee75c:ba16499bbbb3be1ee57de490d07c72ba,) FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) D SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,) Laliga HD,,https://chatgpt.hereisman.net/playlist/62911/load-playlist-multi,) SD SERVER,,http://193.47.62.59/hls/FMMMAA.m3u8",
         "isHot": true
     },
     {
@@ -296,7 +336,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/2835/image",
         "team1Title": "Sevilla",
         "team2Title": "Real Racing Club",
-        "streamLink": "D SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) ESPN DEPORTES - AQ,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+        "streamLink": "DAZN SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tkvi8i5vrq/out/v1/b6b7b7cedee64808802e3779784872fa/cenc.mpd|drmScheme=clearkey&drmLicense=1c99633d3841cea5e8325435a36ee75c:ba16499bbbb3be1ee57de490d07c72ba,) FANCODE - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,) D SPORTS - AQ,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|drmScheme=clearkey&drmLicense=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3,) ESPN DEPORTES - AQ,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
         "isHot": true
     },
     {
@@ -430,16 +470,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-12-19 20:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2600/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2561/image",
-        "team1Title": "Augsburg",
-        "team2Title": "Paderborn",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | LaLiga",
         "matchTime": "2026-12-20 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/2817/image",
@@ -546,16 +576,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/92/image",
         "team1Title": "Derby",
         "team2Title": "Lincoln",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-12-19 20:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2598/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2676/image",
-        "team1Title": "Elversberg",
-        "team2Title": "HSV",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
@@ -670,16 +690,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-12-19 20:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2681/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2674/image",
-        "team1Title": "Leverkusen",
-        "team2Title": "Frankfurt",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | Premier League",
         "matchTime": "2026-12-19 23:30:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/44/image",
@@ -696,16 +706,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/1675/image",
         "team1Title": "Lyon",
         "team2Title": "Nancy",
-        "streamLink": "Link 1,,https://no_link.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | Bundesliga",
-        "matchTime": "2026-12-19 20:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2556/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2671/image",
-        "team1Title": "Mainz 05",
-        "team2Title": "Köln",
         "streamLink": "Link 1,,https://no_link.m3u8",
         "isHot": false
     },
